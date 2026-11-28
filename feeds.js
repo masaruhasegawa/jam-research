@@ -1,5 +1,246 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-11-29",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、10本。きょう11/29は二正面——雪のCXワールドカップは製鉄所跡オストラヴァからターボルへ第2戦、そしてポガチャルがブエルタ落車以来3か月ぶりにモナコで復帰戦。昨夜はモナコで『ヴェロドール』もポガチャル4度目。年末セールは今週末が底、2027開幕レースは早くも綱渡りです。",
+    "cards": [
+      {
+        "id": "20261129-cx-tabor-r2",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://www.ucicyclocrossworldcup.com/storage/articles/image/188/nys-claims-third-world-cup-victory-of-his-career.jpg?t=1763915095",
+        "headline": "【🔥今日の一本・レース／本日11/29第2戦】CXワールドカップはターボルへ——開幕オストラヴァはティボー・ナイスが雪のナイターを制し開幕V、女王ブランドは『凍ってペダルがはまらず』苦戦、きょうは地元チェコで連戦の第2ラウンド",
+        "layer1": "シクロクロス・ワールドカップ第2戦が、きょう日曜11/29に『ターボル』（チェコ）で開催される。製鉄所跡オストラヴァでの照明ナイター開幕戦（11/27）に続く中2日の連戦で、UCIいわく昨季このターボルを制したのはナイスとブランド——同じ顔ぶれが地元連勝を狙う。",
+        "layer2": "開幕オストラヴァの主役はエリート男子ティボー・ナイス（全12戦フル参戦を公言するティボル・デル・グロッソが2位）。一方、女王ルシンダ・ブランドは雪の寒さで『シューズがペダルにはまらない』メカトラに苦しみ、女子はマリー・シュライバーが独走した（既報11/28）。ターボルは“砂と凍結と出力”の総合コース。注目はファンデルポールの参戦有無で、本人は復帰を『クリスマス頃どこかで』とまだ濁している。",
+        "sources": [
+          {
+            "t": "UCI Cyclo-cross World Cup（第2戦ターボル告知）",
+            "u": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/tabor-5",
+            "d": "2026-11"
+          },
+          {
+            "t": "Escape Collective（Daily News・オストラヴァ結果）",
+            "u": "https://escapecollective.com/category/daily-news-digest/",
+            "d": "2026-11-27"
+          }
+        ],
+        "status": "確定＝第2戦は11/29ターボル・昨季同地優勝はナイス/ブランド。開幕オストラヴァ男子ナイス優勝・女子シュライバー優勝は既報。MVDP参戦可否は未定。"
+      },
+      {
+        "id": "20261129-velodor-2026",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://domestique-cycling.b-cdn.net/production/CORVOS_00038835-819.jpg?width=832&height=468&format=jpg&crop=5463%2C3073%2C0%2C284",
+        "headline": "【トレンド・年間表彰／昨夜決着・11/28】2026『ヴェロドール』はポガチャルが4度目——歴代単独最多コンタドールに並ぶ、女子はヴォラーリングが2度目。ネットでは『人気か実績か』の恒例論争も（Xは裏取り必須）",
+        "layer1": "昨夜11/28モナコで行われた仏発の年間最優秀賞『ヴェロドール』は、男子ポガチャル・女子デミ・ヴォラーリングが受賞。ポガチャルは2021・2024・2025に続く4度目で、1992年創設以来の単独最多だったコンタドール（4回）に並んだ。",
+        "layer2": "ポガチャルは今季ツール5勝目・フランドル・リエージュ・サンレモなどを制した“怪物シーズン”での戴冠。クラシック賞も男女ともポガチャル/ヴォラーリング、スプリンター賞ティム・メルリエ＆ローレナ・ウィーベス、最優秀仏人セイシャス＆ジェリー、新設ルーキー賞セイシャス＆ブラシ、パラ選手ジュアニー、ジーノ・メダー賞オセアン・マエ。ファン界隈では毎年のように『ジロ・パリ〜ニース・カタルーニャを勝ったヴィンゲゴーが報われない＝人気投票では』という不満がXで噴くが、これは入口であり、賞自体はL'Equipe系の投票に基づく確定情報。",
+        "sources": [
+          {
+            "t": "Domestique Cycling",
+            "u": "https://www.domestiquecycling.com/en/news/pogacar-and-vollering-win-velo-dor-awards-after-success-of-2026-season/",
+            "d": "2026-11-28"
+          },
+          {
+            "t": "CyclismActu（ポガチャル4度目）",
+            "u": "https://www.cyclismactu.net/news-cyclisme-velo-d-or-tadej-pogacar-remporte-velo-d-or-masculin-2026-son-4e-96979.html",
+            "d": "2026-11-28"
+          }
+        ],
+        "status": "確定＝受賞者と各賞（Domestique・CyclismActu）。曖昧＝『ヴィンゲゴー不遇』論はファンの反応で、受賞結果そのものは確定（Xの不満は入口・要裏取り対象ではない）。"
+      },
+      {
+        "id": "20261129-pogacar-beking-monaco",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://domestique-cycling.b-cdn.net/production/2026/Men/UAE-Team-Emirates-XRG/CORVOS_00039261-326.jpg?width=832&height=468&format=jpg&crop=6000%2C3375%2C0%2C312",
+        "headline": "【レース・人間ドラマ／本日11/29復帰】ポガチャルがブエルタ落車以来3か月ぶりに走る——モナコのチャリティ・クリテ『BeKing』で今季初レース、パートナーのジガートも顎骨折から復帰",
+        "layer1": "ポガチャルがきょう11/29、モナコのチャリティ・クリテリウム『BeKing』で今季の走り納め兼“復帰戦”に臨む。8月末のブエルタ落車（椎骨骨折）で早期にシーズンを終えて以来、およそ3か月ぶりの実戦。",
+        "layer2": "BeKingはUCIカレンダー上のプロ・クリテ扱いで、プロアマ混成チーム戦も同コースで実施される慈善イベント（過去はシャルレーヌ公妃財団やスカルポーニ財団へ寄付）。パートナーのウルシュカ・ジガートも、9月ツール・ド・フランス・ファムでの顎骨折以来の復帰。ポガチャルは2024年大会を雨で短縮された中で制している（＝勝ち負けより“感覚を取り戻す場”）。来季2027の始動方針はこの冬の走りで見えてくる。",
+        "sources": [
+          {
+            "t": "Domestique Cycling（復帰日程）",
+            "u": "https://www.domestiquecycling.com/en/news/pogacar-sets-date-for-first-outing-since-la-vuelta-crash/",
+            "d": "2026-10-17"
+          },
+          {
+            "t": "Cyclingnews（BeKing出走者）",
+            "u": "https://www.cyclingnews.com/news/pogacar-sagan-roglic-deignan-to-ride-november-27-beking-monaco-criterium",
+            "d": "2026-11"
+          }
+        ],
+        "status": "確定＝11/29モナコBeKing出走・ブエルタ落車以来の復帰。レース結果は本日のため未確定。"
+      },
+      {
+        "id": "20261129-vanaert-cx-comeback",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fit/watermark:Picture%3A%20Proshots/width:1920/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/cyclinguptodatecom/images/2025-12/woutvanaertcyclocross-694d6561c295e.jpg@webp",
+        "headline": "【レース・冬／復帰の設計・11月】ファンアールトが今冬CX復帰へ、母国世界選(1/31オステンデ)は『排除しない』——スペイン合宿(12/8)前後に初戦、“ビッグ3”同時出走は霧の中",
+        "layer1": "ファンアールトがロード世界選の後、この冬シクロクロスに復帰する意向を明言。ただ始動はまだ確定しておらず、チームのスペイン合宿（12/8開始）前後に初戦を置くとみられ、母国オステンデでの世界選（1/31）も『完全には排除しない』と含みを残す。",
+        "layer2": "本人は「走りたい欲が出てきた」としつつ、直後に控える2027ロードシーズンを守るため拙速な復帰は避ける構え（コーチは『テレビで全レースを見るのは彼には耐えられない』と冬参戦の必要性を説明）。一方、絶対王者ファンデルポールは1月に第一子誕生を控え参戦可否が不透明、ピドコックは今季CX不参戦を表明済み。“ビッグ3”が同じ泥で相まみえる保証はまだない。",
+        "sources": [
+          {
+            "t": "CyclingUpToDate（復帰意向・世界選）",
+            "u": "https://cyclinguptodate.com/cyclocross/im-starting-to-get-the-itch-wout-van-aert-speaks-about-cyclocross-return-and-confirms-world-championships-ambitions",
+            "d": "2026-10-30"
+          },
+          {
+            "t": "Escape Collective（Daily News・11/28）",
+            "u": "https://escapecollective.com/category/daily-news-digest/",
+            "d": "2026-11-28"
+          }
+        ],
+        "status": "確定＝今冬CX復帰の意向・合宿12/8・ピドコック不参戦。曖昧＝初戦日程と世界選出場、MVDPの参戦可否は未確定。"
+      },
+      {
+        "id": "20261129-chinacarbon-deadline",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://www.cyclistshub.com/wp-content/uploads/2024/11/Best-Chinese-Carbon-Black-Friday-Deals-1.jpg?og=1",
+        "headline": "【経営メモ・市場／セールの底は今週・締切続々】中華カーボン直販の年末底値が“閉まる週”——ファーズポーツ/エリートホイールズは12/1、パーティクル/スーパーチームは11/30、ウィンスペースは12/4まで。実額はHYPER 3 D45が約$1,169",
+        "layer1": "中華カーボン直販のブラックフライデー→サイバーマンデーが今週末で続々と締切を迎える。年末“底値”を押さえるならこの数日が最後。買う側が実際に払う額（コード適用後）を把握しておきたい。",
+        "layer2": "最新の実額（CyclistsHub・11/20更新）：ウィンスペースHYPER 3 D45 約$1,169／HYPER 5(50mm) 約$1,259（〜12/4、コードで追加10%）、パーティクルGCX約$1,403（〜11/30）、エリートホイールズDRIVE SL CS約$1,119（〜12/1）、スーパーチームUltra H2約$1,055（〜11/30）、ICAN AERO38 II $499（コード先着）。ファーズポーツは12/1まで（ホイールバッグ無料・ヴィットリア装着は先着+$18）。経営目線では、“同じ価格帯に西側ブランドも降りてきた”今、うちが売るのは価格ではなく保証・補修・駆け込み先という安心。パーティクル/ファーズポーツは取扱視点でも動向を押さえておきたい相手。",
+        "sources": [
+          {
+            "t": "CyclistsHub（中華カーボンBFまとめ・実額）",
+            "u": "https://www.cyclistshub.com/chinese-carbon-black-friday-deals",
+            "d": "2026-11-20"
+          }
+        ],
+        "status": "確定＝各ブランドの締切日とコード後実額（CyclistsHub・11/20更新）。価格は販売店側で変動しうるため購入直前に公式で要確認。"
+      },
+      {
+        "id": "20261129-calendar-2027-opener",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://domestique-cycling.b-cdn.net/production/CORVOS_00039056-149-1.jpg",
+        "headline": "【経営メモ・市場／業界の潮目・11月】2027シーズンの“開幕戦”が早くも綱渡り——新設カナリア諸島ステージレース(1/14-17開幕戦)が2028へ延期、メキシコの新レース2つも出走チーム不透明",
+        "layer1": "2027年の開幕レースとして新設されるはずだったスペインの『ヴエルタ・ア・カナリアス』（2.1・1/14-17）が、運営・輸送・安全の保証が整わず2028年へ延期。シーズン最初の一戦が“消えた”形で、ロード開幕の脆さが露わになった。",
+        "layer2": "延期で欧州ロードの2027開幕は1/23の『GPカステリョン』に。豪州ツアー・ダウンアンダー（1/19-24）がワールドツアー開幕。一方、デルトロ人気を背に新設されたメキシコの『クラシカ・デ・ラ・レプブリカ』(1/17)と『MEXツアー』(1/19-23)も、どのチームが行くか不透明（UAE/デルトロの出場は未確定、MEXツアー延期の報も＝※要裏取り）。“ロードは縮み、開催地図は流動的”——どこで需要と話題が生まれるかは店の仕入れ・情報発信にも効く。",
+        "sources": [
+          {
+            "t": "Domestique Cycling（カナリア延期）",
+            "u": "https://www.domestiquecycling.com/en/news/inaugural-canary-islands-stage-race-postponed-until-january-2028/",
+            "d": "2026-11-17"
+          },
+          {
+            "t": "Domestique Cycling（メキシコ新レース）",
+            "u": "https://www.domestiquecycling.com/en/news/new-races-in-mexico-to-shake-up-2027-early-season-but-del-toro-still-to-confirm/",
+            "d": "2026-10-01"
+          }
+        ],
+        "status": "確定＝カナリア諸島レースの2028延期・GPカステリョンが欧州初戦。曖昧＝MEXツアー延期の有無とメキシコ各レースの出走チーム（※要裏取り）。"
+      },
+      {
+        "id": "20261129-winter-tyres",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/R98a34qJhu4w2h4Xo2i5PX-1600-80.jpg",
+        "headline": "【初中級・自己防衛／雪のCXと年末セールに乗せて】冬は『速さ』より『止まる・刺さらない』——プロも凍結で転ぶ季節、初中級が冬タイヤで外さない3点",
+        "layer1": "ワールドカップのプロでも氷点下はシューズがペダルにはまらず転ぶ（既報オストラヴァ）。路面が一番読めないこの時期、初中級がまず替えて効くのはタイヤ。road.ccの『2026ベスト冬タイヤ』も“耐パンク×全天候グリップ”を軸に選んでいる。",
+        "layer2": "押さえる3点：①耐パンク（冬は異物が刺さりやすい＝コンチネンタルGP5000系や4Season、ハッチンソン等の“全天候/耐久”系が定番）②グリップとウェット性能（ピレリ・チントゥラート、グッドイヤー・ベクター等が高評価、ただし細め・滑りやすい個体差に注意）③チューブレスなら前後のシーラント量と空気圧を冬仕様に（下げ過ぎず・入れ過ぎず）。『夏の軽量決戦タイヤのまま冬に突っ込む』のが一番危ない。年末セールはタイヤ更新の好機でもある。",
+        "sources": [
+          {
+            "t": "Cyclingnews（Best winter road bike tyres 2026）",
+            "u": "https://www.cyclingnews.com/features/best-winter-road-bike-tyres/",
+            "d": "2026-11"
+          },
+          {
+            "t": "road.cc（冬タイヤ・レビュー群）",
+            "u": "https://road.cc/content/review/goodyear-vector-sport-tubeless-road-tyre-312931",
+            "d": "2026-11"
+          }
+        ],
+        "status": "確定＝冬タイヤ選定の考え方と評価の高いモデル群（メディアのガイド/レビュー）。個々の銘柄の最終判断は体重・路面・リム内幅で要調整。"
+      },
+      {
+        "id": "20261129-poc-amidal",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/6Y9YEjhXsMifPyfH6CN6y4.png",
+        "headline": "【パーツ・被視認性／road.ccが再評価・11/27】POCの新ヘルメット『Amidal』——専用Knogリアライト対応・Mips搭載で“どこでも使える1個”、$270/£220（ライトは別売$45/£40）",
+        "layer1": "road.ccが11/27にPOCの新型オールラウンド・ヘルメット『Amidal』を取り上げた。都市の早朝通勤から市街地クリテ、田舎のロングまで“1個で賄う”設計がうたい文句で、冬の被視認性に効く専用リアライト対応が特徴。",
+        "layer2": "要点：専用Knogリアライトは後頭部の専用マウントに装着（30ルーメン・4モード、エコで最大24時間、USB-A充電、約+17g）だが別売$45/£40。回転衝撃対策はMips Air Node＋EPS。重量は公称Mサイズで欧州版310g・北米版350g。“ロードとグラベルの折衷でアーロも換気もほどほど”という評も。日没が早く青切符の時代、初中級〜通勤層に『ライト一体で考えるヘルメット』という選択肢は刺さりやすい。",
+        "sources": [
+          {
+            "t": "road.cc（Tech news・Amidalレビュー掲載日）",
+            "u": "https://road.cc/technews",
+            "d": "2026-11-27"
+          },
+          {
+            "t": "Cycling Weekly（Amidal詳細・価格/ライト）",
+            "u": "https://www.cyclingweekly.com/products/wear-it-where-you-want-to-pocs-new-amidal-helmet-is-designed-to-work-for-any-occasion",
+            "d": "2026-04-15"
+          }
+        ],
+        "status": "確定＝価格・Knogリアライト別売・Mips・重量（Cycling Weekly）。再評価掲載は11/27 road.cc。"
+      },
+      {
+        "id": "20261129-xlab-rs5",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://gograva.com/cdn/shop/files/x-lab-rs5-shimano-105-mechanical-wavebreaker-white-warm-background-f6efe9_1800x1800.png?v=1791892522",
+        "headline": "【トレンド・中華の台頭／road.ccが評・11/22】アスタナに機材供給する中国XDSの新ブランド『X-LAB』、$1,399で105＋パワーメーター内蔵の入門機RS5——“中華が最初の1台”の時代",
+        "layer1": "road.ccが11/22、X-LAB『RS5』（$1,399）を好意的にレビュー。X-LABはワールドツアーのアスタナに機材を供給する中国XDSのロード向けブランドで、入門価格帯にシマノ105(R7100・12速機械式)とパワーメーター内蔵クランクを載せてきた。",
+        "layer2": "仕様：XDS X6アルミフレーム＋カーボンフォーク、自社Brantaアルミクランクにパワメ内蔵（Apple『探す』の盗難対策タグまで内蔵）、38mmタイヤクリアランス、セミ内装コクピット、実測約9.5kg。“完成度の高い仕上げと価格”が評価点で、トレードオフも指摘あり。要は『プロ機材を作る中華が、入門機でもパワメ標準』という流れ——初めての中華カーボン＝ホイールだけでなく“完成車ごと”に広がりつつある。うち（8LIEN/CRW/PARTICLE等）の立ち位置を考える上でも要観察。",
+        "sources": [
+          {
+            "t": "road.cc（Tech news・RS5レビュー掲載日）",
+            "u": "https://road.cc/technews",
+            "d": "2026-11-22"
+          },
+          {
+            "t": "Go Grava（RS5仕様・価格）",
+            "u": "https://gograva.com/products/x-lab-rs5-road-bike-105-12-speed-power-meter",
+            "d": "2026-11"
+          }
+        ],
+        "status": "確定＝価格$1,399・105機械式・パワメ内蔵クランク・9.5kg（販売店/road.cc）。『X-LAB＝XDSのブランド』は部品がXDS製で強く示唆されるが社名直接明記は未確認（※要裏取り）。"
+      },
+      {
+        "id": "20261129-shimano-r9300-leak",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/R98a34qJhu4w2h4Xo2i5PX-1600-80.jpg",
+        "headline": "【パーツ・機材最前線／リーク総括・継続中】“次期デュラエース”13速『R9300』が世界選でもMVDPの足元に——13枚カセット・新フリーハブ・セミワイヤレスが確実視、2027投入が有力（※公式未発表）",
+        "layer1": "シマノの次期最上級『R9300（通称）』のプロトタイプ目撃が続いている。夏のブエルタでアルペシンの一部機材に、その後の世界選ではファンデルポールの足元にも13速らしき姿。公式はなお沈黙だが、13速化は“ほぼ既定路線”として語られている。",
+        "layer2": "リークの要点：①13枚カセット（＝現行ロード・フリーハブからの変更が必要になる見込み）②後ディレイラーへはケーブルが残る“セミワイヤレス”③新型パワーメーター（画像のファイル名から型番は『FC-R9300-P』とも）。今年投入の新型デュラエース・ホイール『WH-R9370』が初めて“9300系”の型番を冠したことも、次期コンポの布石と読まれている。投入時期は2027シーズンが有力視だが、価格・ギア構成・発売日はいずれも未発表＝断定は禁物。うちの客にも『来年は13速が来るかも、今の買い方どうする?』は刺さる話題。",
+        "sources": [
+          {
+            "t": "Cycling Weekly（世界選でMVDPが13速プロト）",
+            "u": "https://www.cyclingweekly.com/news/mathieu-van-der-poel-rides-13-speed-dura-ace-prototype-at-uci-world-championships",
+            "d": "2026"
+          },
+          {
+            "t": "Cyclingnews（ブエルタでR9300目撃）",
+            "u": "https://www.cyclingnews.com/cycling-tech-components/groupsets/new-dura-ace-spotted/",
+            "d": "2026-09"
+          }
+        ],
+        "status": "曖昧＝すべてリーク/目撃ベース。13速・セミワイヤレス・新フリーハブは複数筋で一致するが、名称・時期・価格はシマノ公式未発表（※要裏取り）。"
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、8本。昨夜のオストラヴァは雪のナイターでシュライバーが『失格の雪辱』、裏ではイネオス移籍がドーピングで白紙に、女子チームの看板も動きました。昨日今日の“本物”を厳選しています。",
     "cards": [
