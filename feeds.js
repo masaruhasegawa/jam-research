@@ -1,5 +1,246 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-11-30",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、10本。昨日11/29のCXワールドカップ第2戦ターボルは、男子ナイスが『開幕2連勝・無敗』、女子はイタリアのカサソラが世界女王ブランドをまた撃破。そのナイスは連勝直後にクロスを離れてスペインのロード合宿へ。年末セールは中華直販が今日明日で“底値”締切ラッシュ、国内も商戦のピーク。室内のワフーは過去最安でサイバーマンデー本日まで。氷点下は女王のクリートさえ凍らせます。",
+    "cards": [
+      {
+        "id": "20261130-cx-tabor-nys",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/kq3AQWarVKW7JjbqYx6HoK-2500-80.jpg",
+        "headline": "【🔥今日の一本・レース／昨日11/29決着】CXワールドカップ第2戦ターボル、ティボー・ナイスが先頭を一度も譲らず『開幕2連勝・無敗』——氷点下の雪で『寒さが肺を直撃、タンクが空になっていった』、2位ワイゼール+9秒",
+        "layer1": "昨日11/29、雪と氷のターボル（チェコ）でシクロクロス・ワールドカップ第2戦。ティボー・ナイス（Baloise Trek Lions）がスタートからゴールまで独走し1:05:59、2位ヨラン・ワイゼール+9秒、3位ミヒャエル・ファントルノウト+17秒、4位キャメロン・メイソン+20秒。開幕オストラヴァ（11/27）に続く中2日の連勝で、今季のCXをここまで無敗で通した。",
+        "layer2": "最大26秒まで広げたリードは最終周手前で22秒に縮んだが、ナイスは『寒さが本当に肺を直撃して、少しずつタンクが空になっていった』『シーズンの完璧な滑り出しだ』と語った。見かけの楽勝の裏で氷点下の消耗は深い。そしてこの“無敗の男”は、次のカードの通り連勝の直後にCXをいったん離れる——ロードとクロスを両立する現代トップ選手の象徴だ。",
+        "sources": [
+          {
+            "t": "Cyclingnews（Lyne Lamoureux）",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/world-cup-tabor-thibau-nys-secures-back-to-back-victories-in-elite-mens-race-after-dominating-opening-rounds-in-wintry-czech-republic/",
+            "d": "2026-11-29"
+          },
+          {
+            "t": "ProCyclingUK（ターボル男子エリート）",
+            "u": "https://procyclinguk.com/thibau-nys-wins-2026-uci-cyclo-cross-world-cup-tabor-men-elite/",
+            "d": "2026-11-29"
+          },
+          {
+            "t": "IDL ProCycling（ナイスの無敗・デルグロッソ落車）",
+            "u": "https://www.idlprocycling.com/cyclo-cross/tibor-del-grossos-crash-does-nothing-to-detract-from-thibau-nyss-much-desired-van-der-poel-esque-victory",
+            "d": "2026-11"
+          }
+        ],
+        "status": "確定＝順位・タイム・ナイス2連勝（cyclingnews/procyclinguk一致）。"
+      },
+      {
+        "id": "20261130-cx-tabor-casasola",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://procyclinguk.com/wp-content/uploads/2025/10/Superprestige-Overijse-Sara-Casasola-takes-glory-ahead-of-Lucinda-Brand-1.jpg",
+        "headline": "【レース・女子／昨日11/29・“女王”また沈む】ターボル女子はイタリアのサラ・カサソラが世界女王ブランドを撃破して今季3勝目——落車から立て直し46:57、ブランドは『またクリートが凍って』5位、3位に21歳バックステッド",
+        "layer1": "女子エリートは昨日11/29、サラ・カサソラ（Crelan-Corendon）が初周のオフキャンバーで落車しながらも立て直して46:57で優勝。2位マリー・シュライバー+10秒、3位ゾーイ・バックステッド+16秒。連覇中のルシンダ・ブランドは5位+27秒に沈んだ。",
+        "layer2": "カサソラは今季ロケレン・ベリンゲンに続きまたブランドを下した“新しい刺客”。一方ブランドは序盤で前に出られず、『クリートがまた凍る』メカトラ——11/27オストラヴァでもペダル不調で15位に沈んでおり、“寒さに泣く女王”が連続している。シリーズ首位はオストラヴァ勝者シュライバーが堅持。元MTBのカサソラ、カニオン-SRAMのバックステッドら新世代が、ブランド＆ファンエンペルの二強時代に割って入りつつある。",
+        "sources": [
+          {
+            "t": "ProCyclingUK（ターボル女子エリート・全順位）",
+            "u": "https://procyclinguk.com/sara-casasola-wins-2026-uci-cyclo-cross-world-cup-tabor-women-elite/",
+            "d": "2026-11-29"
+          }
+        ],
+        "status": "確定＝順位・カサソラ優勝・ブランド5位（procyclinguk）。写真は昨季Overijseでカサソラがブランドを下した場面（代表写真）。"
+      },
+      {
+        "id": "20261130-nys-road-camp",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fwww.indeleiderstrui.nl%2Fimages%2F2026-11%2Fdel-grosso-nys.png",
+        "headline": "【トレンド・ロードvsクロスの綱引き／Xでも議論・11/29】“CX無敗”のナイス、連勝の直後にクロスを離脱——スペインでリドル・トレックのロード合宿へ、『標高から戻るといつも調子がいい』",
+        "layer1": "ターボルで開幕2連勝を決めたティボー・ナイスは、この勢いのままクロスを続けず、いったんレースを離れてスペインでロードチーム（リドル・トレック）の合宿に入る。本人は『標高合宿から戻ると、いつも良い状態になる』と、冬のあいだにロードの土台を作る狙いを明かしている。",
+        "layer2": "無敗の男がなぜ稼ぎ時のクロスを手放すのか——ナイスはロードでリドル・トレック、CXでBaloise Trek Lionsに所属する“二刀流”で、2025年にツール・ド・フランスを走った新世代。クロスはあくまで冬のトレーニング兼ショーで、本命はロードのグランツール。ファンの間では毎年のように『せっかくの連勝がもったいない』『いや賢い』と“ロードvsクロス”論争が起きる。彼のCXシーズン自体はターボル世界選まで続く見込みで、復帰後にまた無敗を伸ばせるかが焦点だ。",
+        "sources": [
+          {
+            "t": "Cyclingnews（ナイス・スペイン合宿へ）",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/world-cup-tabor-thibau-nys-secures-back-to-back-victories-in-elite-mens-race-after-dominating-opening-rounds-in-wintry-czech-republic/",
+            "d": "2026-11-29"
+          },
+          {
+            "t": "IDL ProCycling",
+            "u": "https://www.idlprocycling.com/cyclo-cross/tibor-del-grossos-crash-does-nothing-to-detract-from-thibau-nyss-much-desired-van-der-poel-esque-victory",
+            "d": "2026-11"
+          }
+        ],
+        "status": "確定＝スペインのロード合宿入り（cyclingnews本文）。曖昧＝離脱の具体日数・戦数は流動的。※Xの論争は入口、裏はcyclingnews本文。"
+      },
+      {
+        "id": "20261130-china-wheels-lastcall",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://www.cyclistshub.com/wp-content/uploads/2024/11/Best-Chinese-Carbon-Black-Friday-Deals-1.jpg?og=1",
+        "headline": "【経営メモ・市場／“底値”が今日明日で閉まる・11/30】中華カーボン直販の年末セールがいよいよ締切ラッシュ——スーパーチームは本日11/30、ファーズポーツ/エリートは12/1、ウィンスペース12/4、YOELEO12/5が区切り",
+        "layer1": "中華カーボンホイール直販各社の年末ブラックフライデー〜サイバーマンデーが、今日から数日で相次いで締め切りを迎える。海外レビューサイトcyclistshubの2026年版まとめでは、Elitewheelsのセールは11/10〜12/1、スーパーチーム・パーティクル・ファーズポーツ等も同週に区切り。買い時の“窓”が閉じる直前のタイミングだ。",
+        "layer2": "実額の目安は既報のとおりHYPER 3 D45がコード込み約$1,169、Elitewheels DRIVE SL CSが約$1,119、ICAN AERO38 IIは$499まで。ただし日本から買う場合は送料・関税・保証の扱いが別途乗る（Elitewheelsは『中国からの送料別』表示あり＝$999でも手元は+1〜2万円が普通）。オーナー目線では、客が“直販の表示価格”だけ見て来店するこの週に、『実額と手間とサポート』で会話を作れるかが勝負どころ。",
+        "sources": [
+          {
+            "t": "Cyclists Hub（中華カーボンBF 2026まとめ）",
+            "u": "https://www.cyclistshub.com/chinese-carbon-black-friday-deals",
+            "d": "2026-11"
+          },
+          {
+            "t": "HotUKDeals（Elitewheels期間・送料別表記）",
+            "u": "https://www.hotukdeals.com/deals/elitewheels-700c-road-carbon-wheels-ud-finish-uci-quality-carbon-rim-tubeless-ready-pillar-nipple-1423-spokes-racing-wheelset-5024954",
+            "d": "2026-11"
+          }
+        ],
+        "status": "確定＝各社セール締切週・送料別（cyclistshub/各公式）。実額は既報の裏取り値。※Xの『結局どこが買い』系は入口、実額は要確認。"
+      },
+      {
+        "id": "20261130-jp-blackfriday",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://prcdn.freetls.fastly.net/release_image/189875/3/189875-3-aa98244766f746b1bb301b0409a86bf3-1200x630.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+        "headline": "【経営メモ・市場／国内商戦の今・開催中】国内も“型落ち処分×BF”が同時進行——ワイズロードは全国＋オンラインで3,000点超（〜12/7）、バイチャリもBF、Bike Plusオータムは本日11/29が最終日",
+        "layer1": "国内のスポーツ自転車商戦も年末のピーク。ワイズロードは「2026 BLACK FRIDAY SALE」をオンライン11/12〜12/7・店舗11/13〜12/6で開催し、ロード/クロス/フレーム/ホイール/ウェアなど3,000点超を値下げ（最大36回“無金利”ローン・まとめ買い5%OFF付き）。バイチャリも「BLACK FRIDAY SALE 2026」、Bike Plusのオータムセール（Trek最大30%OFF）は昨日11/29が最終日だった。",
+        "layer2": "経営メモとしての要点は2つ。①国内は“新型発表→1〜2か月後に旧型を型落ち処分”の時期に入り、海外直販のBFと同じ週に国内値引きが重なる＝客は『海外直販 vs 国内セール』を天秤にかける。②ワイズロードはオンライン限定タイムセールの開始を公式Xで小出しに告知する運用で、“X発の瞬間風速”で在庫が動く。値引き額だけでなく『無金利ローン・即納・保証・振れ取り』で戦える国内店の強みを、今週こそ前面に出したい。",
+        "sources": [
+          {
+            "t": "サイクルスポーツ（ワイズロードBF2026）",
+            "u": "https://www.cyclesports.jp/news/shop/171658/",
+            "d": "2026-11"
+          },
+          {
+            "t": "PR TIMES（ワイズロード公式リリース）",
+            "u": "https://prtimes.jp/main/html/rd/p/000000003.000189875.html",
+            "d": "2026-11-02"
+          },
+          {
+            "t": "バイチャリ（BLACK FRIDAY SALE 2026）",
+            "u": "https://buychari.com/collections/black-friday-sale-2026",
+            "d": "2026-11"
+          }
+        ],
+        "status": "確定＝各セールは開催中（各公式）。日付はセール期間（ワイズロード公式リリースは11/2）。※タイムセールの具体品は公式X告知待ち。"
+      },
+      {
+        "id": "20261130-hunt-bf-wheels",
+        "genre": "wheel",
+        "genreLabel": "WHEEL",
+        "genreJa": "ホイール",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/8QRQxwqkjcVHSgybSMcWPE-2560-80.jpg",
+        "headline": "【ホイール・年末実売／“基準機”が最安級・11/17〜】ハントのカーボンホイールがBFで最大40%オフ、『他をこれで測る基準』50 Carbon Discが£539級——西側ブランドが中華価格帯まで降りる",
+        "layer1": "西側の人気直販ハント（HUNT）が、ブラックフライデーでカーボンホイール最大40%オフの“保証付き最安”を提示（cyclingnews, 11/17）。看板の50 Carbon Discは£899→£539級で、BikeRadarの評者が『2024年のレビュー以来、他のホイールを測る基準であり続けている』と呼ぶ定番だ。",
+        "layer2": "評者いわく『£539と£1,500機の差はごくわずか』——エアロ・軽さ・剛性・乗り味のバランスで“値段以上”。ワイドリムやカーボンスポークはこの価格では載らないが、入門〜中級の実戦投入には十分という評価。中華直販（HYPER 3やDRIVE SL）と同じ$1,100前後の土俵に、西側ブランドがセールで降りてきた構図で、『中華か西側か』を“底値どうし”で比べられる年末になった。保証・補修窓口の近さを重く見るなら、西側直販の底値は十分に対抗馬だ。",
+        "sources": [
+          {
+            "t": "Cyclingnews（ハントBF最大40%オフ）",
+            "u": "https://www.cyclingnews.com/cycling-tech-components/get-up-to-40-percent-off-top-hunt-wheelsets-at-the-guaranteed-best-black-friday-price/",
+            "d": "2026-11-17"
+          },
+          {
+            "t": "BikeRadar（Hunt 50 Carbon Disc・“基準機”）",
+            "u": "https://www.bikeradar.com/news/hunt-50-carbon-disc-black-friday-2026",
+            "d": "2026-11-10"
+          }
+        ],
+        "status": "確定＝ハントBF最大40%オフ・50 Carbon Disc£539級（cyclingnews/bikeradar）。※価格表記に£539/£539.60の軽微な揺れあり。"
+      },
+      {
+        "id": "20261130-wahoo-kickr-core2",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/cvPWWX24DZc34mBZkrxzSi-1600-80.jpg",
+        "headline": "【パーツ・冬の室内／“過去最安”・本日サイバーマンデーまで・11/29更新】ワフーの定番スマートトレーナー Kickr Core 2 が“これまでで最安”——$150オフの$399.99、サイバーマンデー11/30が実質の底",
+        "layer1": "ZwiftのBFセールで、ワフーのスマートトレーナー「Kickr Core 2（Zwift Cog & Click付き）」が過去最安に（cyclingnews, 11/29）。米$549.99→$399.99（$150オフ）、英£399.99、EU€399.99。『サイバーマンデー（11/30）を通して継続し、これ以上は安くならない』とZwift筋。",
+        "layer2": "日が短く寒い今、“外に出られない日”の受け皿としてスマトレは費用対効果が高い投資。Kickr Core 2はcyclingnews/cyclingweeklyが『同価格帯で最も賢い買い物／新たな基準』と評する中核機で、ダイレクトドライブ・静音・主要アプリ対応。ショップ目線でも、ホイールやコンポより“冬に確実に毎日使う”提案として初中級に刺さりやすい。締切は本日サイバーマンデー、迷っている客の背中を押すなら今日だ。",
+        "sources": [
+          {
+            "t": "Cyclingnews（Kickr Core 2 過去最安・CMまで）",
+            "u": "https://www.cyclingnews.com/cycling-tech-components/smart-trainers/zwift-black-friday-sale-sends-wahoo-kickr-core-2-indoor-trainer-to-its-lowest-ever-price-with-usd150-off",
+            "d": "2026-11-29"
+          }
+        ],
+        "status": "確定＝過去最安$399.99・サイバーマンデー11/30まで継続（cyclingnews）。"
+      },
+      {
+        "id": "20261130-first-china-carbon",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://ctyeh.com/media/articles/covers/article_611_cover.jpg",
+        "headline": "【初中級・買い方／“底値ラッシュ”に乗せて】初めての中華カーボンは『表示価格』で飛びつかない——締切直前の今、送料・関税・保証・補修で冬に泣かない4つの確認",
+        "layer1": "中華直販の締切が今日明日に迫り（スーパーチーム11/30・ファーズポーツ/エリート12/1ほか）、『安い今が買い時』の空気が強い。だが初めての1本は、表示価格の$999に飛びつく前に“手元に届くまでの実額と、買った後”を見るのが鉄則だ。",
+        "layer2": "確認は4つ。①実額＝表示＋送料＋関税/消費税（海外直販は『中国からの送料別』が普通で、$999でも手元は+1〜2万円が多い）。②保証＝年数と“誰が窓口か”（直販は英語メール・部品待ちが基本）。③補修部品＝スポーク/ニップル/フリーボディの入手性（独自規格は冬に泣く）。④用途＝レースなら公認モデルか、普段使いなら重量より耐久と“振れ取りのしやすさ”。『安い＝速い』は実走ではほぼ幻想（既報の実測でも差はごくわずか）——初中級ほど“買った後に走り続けられるか”で選ぶと、年末のセールで損をしない。",
+        "sources": [
+          {
+            "t": "Cyclists Hub（中華カーボンBF 2026・締切）",
+            "u": "https://www.cyclistshub.com/chinese-carbon-black-friday-deals",
+            "d": "2026-11"
+          },
+          {
+            "t": "CTYEH（中華カーボン購入ガイド・日本語）",
+            "u": "https://ctyeh.com/articles/611?lang=ja",
+            "d": "2026"
+          }
+        ],
+        "status": "確定＝締切週・送料別は各公式。普遍ノウハウを年末セールに接続した初中級向け。"
+      },
+      {
+        "id": "20261130-frozen-cleats",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/eJwqPornx97GnNcrMwXzDC-1024-80.jpg",
+        "headline": "【初中級・自己防衛／“女王が凍ったクリート”に乗せて】世界女王でも氷点下はペダルにはまれない——ブランドが2戦連続で泣いた『凍結クリート』、冬に外さない3点",
+        "layer1": "昨日のターボルで世界女王ルシンダ・ブランドは『クリートがまた凍って』出遅れ、5位に沈んだ（11/27オストラヴァでもペダル不調で15位）。トップ・オブ・トップでも、氷点下はシューズとペダルの“噛み合い”を奪う。市民ライダーの冬も同じ落とし穴がある。",
+        "layer2": "外さない3点。①クリート/ペダルの“氷と泥”＝走行前にクリート底の雪・泥を落とし水分を拭く。濡れたまま冷えると結氷して、はまらない・外れない。乗車前に薄くドライ系潤滑を。②はめる前に一度“空踏み”＝信号スタート前にカチッと確認。氷点下は“はまったつもり”が一番危ない。③指先と素材＝薄すぎない冬用グローブ＋シューズカバーで感覚を残す。感覚が無いと固定を誤る。プロが凍結で転ぶ季節、初中級は『止まる・はめる・見られる』の基本点検で、年末の1本を無事に走り切りたい。",
+        "sources": [
+          {
+            "t": "ProCyclingUK（ブランドの凍結クリート・5位）",
+            "u": "https://procyclinguk.com/sara-casasola-wins-2026-uci-cyclo-cross-world-cup-tabor-women-elite/",
+            "d": "2026-11-29"
+          }
+        ],
+        "status": "確定＝ブランドの凍結クリート・ターボル5位（procyclinguk）。冬の普遍ノウハウに接続（写真は女子CXターボルの代表写真）。"
+      },
+      {
+        "id": "20261130-backstedt-next-gen",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://procyclinguk.com/wp-content/uploads/2025/10/Superprestige-Overijse-Sara-Casasola-takes-glory-ahead-of-Lucinda-Brand-1.jpg",
+        "headline": "【レース・新世代／昨日11/29・表彰台】21歳ゾーイ・バックステッド、ターボルで“女王ブランドの前”の3位——強い序盤戦で、母国『グラスゴー・ワールドカップ』の有力候補に挙がる",
+        "layer1": "カニオン-SRAMのゾーイ・バックステッドが、昨日のターボル女子で3位（+16秒）に入り、5位ブランドを上回った。cyclingnewsは、この好調な開幕戦を受けて彼女を今季の“母国グラスゴー・ワールドカップ”の優勝候補の一人に挙げている。",
+        "layer2": "バックステッドは元世界ジュニア王者で、ロード・CX・トラックを股にかける万能型。姉エルゼも含む“自転車一家”の次世代で、いまはロードでカニオン-SRAM、冬はCXという二刀流＝ナイスと同じ『ロードとクロスの両取り』世代の象徴だ。カサソラ・シュライバー・バックステッドら20代前半が、ブランド＆ファンエンペルの二強に本気で挑み始めた——“世代交代の入口”として、英国開催のグラスゴー戦は国内メディアの注目ポイントになる。",
+        "sources": [
+          {
+            "t": "ProCyclingUK（ターボル女子・順位）",
+            "u": "https://procyclinguk.com/sara-casasola-wins-2026-uci-cyclo-cross-world-cup-tabor-women-elite/",
+            "d": "2026-11-29"
+          },
+          {
+            "t": "Cyclingnews（バックステッドをグラスゴー有力候補に）",
+            "u": "https://www.cyclingnews.com/news/",
+            "d": "2026-11-29"
+          }
+        ],
+        "status": "確定＝バックステッド3位（procyclinguk）。曖昧＝“グラスゴー有力候補”はcyclingnewsの見立て（評価）。写真はカサソラ/ブランドの女子CX代表写真。"
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、10本。きょう11/29は二正面——雪のCXワールドカップは製鉄所跡オストラヴァからターボルへ第2戦、そしてポガチャルがブエルタ落車以来3か月ぶりにモナコで復帰戦。昨夜はモナコで『ヴェロドール』もポガチャル4度目。年末セールは今週末が底、2027開幕レースは早くも綱渡りです。",
     "cards": [
