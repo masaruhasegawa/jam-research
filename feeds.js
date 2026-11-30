@@ -1,5 +1,235 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-01",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、11本。師走入り。昨日11/30はベルギーの登坂屋ハルム・ファンホーケが29歳で『うつ』を告白して引退——勝ち続ける話の裏で、燃え尽きる選手の物語です。ファンアールトはクロス復帰を12/19アントワープ初戦の9戦で確定し、照準は母国オステンデ世界選。モナコのチャリティ・クリテでは落車明けのポガチャルが2位、勝ったのはマシューズとフォラリング。ポガチャルは『勝てる見込みは薄いが』と2027パリ～ルーベ参戦を明言。セールは西も中華も“締め”の局面、ファーズポーツ/エリートは本日12/1が区切りです。",
+    "cards": [
+      {
+        "id": "20261201-vanhoucke-retire",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/gNbtdNvSaYvpyqPEoUYRDC.jpg",
+        "headline": "【🔥今日の一本・レース／人間ドラマ・昨日11/30】ベルギーの登坂屋ハルム・ファンホーケが29歳で引退を表明——『うつの中にいる、自分を取り戻す時間が要る』、勝利の裏で4年間ひとりで抱えた",
+        "layer1": "ロット一筋だった29歳の登坂系クライマー、ハルム・ファンホーケがSNSで現役引退を発表。『僕はうつの中にいる』『この4年、トレーニングは楽しみではなく消耗になり、レースは不安とプレッシャーになっていた』と明かした。",
+        "layer2": "彼はU23で『ピッコロ・ロンバルディア』を制し、2019年ロットでプロ入り、2020ジロ前半は総合上位を走る逸材だった。だがプロでは一度も勝てず、2021ツール・ド・ラン／2022シビウで表彰台に乗るのが精一杯。『ほとんど誰も、僕がどれだけ深く沈んでいたか気づかなかった』——最後のレースはサンセバスティアンのDNF。先回りすると、これは“弱さ”の話ではなく、成績と承認で心の不調を覆い隠せてしまうトップスポーツの構造の話。これからは健康と、父親としての役割に向き合うという。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/somewhere-along-the-way-i-lost-myself-harm-vanhoucke-ends-career-at-29-amid-depression/",
+            "d": "2026-11-30"
+          }
+        ],
+        "status": "確定＝本人のSNS声明に基づく引退表明・経歴（ロット2019〜、Pinarello-Q36.5直近2年）。曖昧＝今後の活動は未定。"
+      },
+      {
+        "id": "20261201-wva-cx-calendar",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fit/watermark:Picture%3A%20Proshots/width:1920/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/cyclinguptodatecom/images/2026-11/woutvanaertcyclocross-6b0d3f5d8ecbd.jpg@webp",
+        "layer1": "ファンアールトが今冬のクロス日程を確定。初戦は12/19アントワープ、計9戦で照準は1/31の母国オステンデ世界選——4度目の世界王者奪還を狙う。",
+        "headline": "【レース・冬／日程確定・昨日11/30】ファンアールトのクロス復帰は12/19アントワープ初戦の“9戦勝負”——照準は母国オステンデ世界選(1/31)、4度目の虹へ",
+        "layer2": "公表された9戦は12/19アントワープ→12/20コクサイデ→12/26ハヴェレ→12/30ディーヘム→1/1バール→1/3ゾンホーフェン→1/10ビルゼン(ベルギー選手権)→1/23ハムメ→1/31オステンデ世界選（世界選はベルギー代表選出が前提）。先回りすると、開幕W杯（オストラヴァ〜ターボル）には出ていない＝“無敗ナイス”とは年末のベルギー国内戦までガチ対決が持ち越し。ファンデルポールの日程は依然霧の中で、虹の争いは年明けに一気に濃くなる。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/wout-van-aert-reveals-nine-race-cyclo-cross-calendar-leading-up-to-bid-for-fourth-world-championships-title/",
+            "d": "2026-11-30"
+          },
+          {
+            "t": "Cycling Up To Date",
+            "u": "https://cyclinguptodate.com/cyclocross/wout-van-aert-returns-to-cyclocross-visma-leader-reveals-first-race-as-he-aims-to-take-world-title-back-this-winter",
+            "d": "2026-11-30"
+          }
+        ],
+        "status": "確定＝本人・チームが示した9戦の日程。曖昧＝世界選出走は代表選出次第、ファンデルポールの参戦有無は未定。"
+      },
+      {
+        "id": "20261201-beking-monaco",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/Qws73RX8tEafgSTbxDHvk4.jpg",
+        "headline": "【レース・復帰／昨日11/30モナコ】落車明けのポガチャルが“ゼッケンを着けて”2位——勝ったのはマシューズ、女子はフォラリングが制したチャリティ・クリテ『BeKing』",
+        "layer1": "モナコ港を30周するチャリティ・クリテ『BeKing』第6回。男子はマイケル・マシューズ(ジェイコ)が明確な差で優勝、ポガチャル(UAE)は2位、3位はT.ヨハンネセン。女子はデミ・フォラリング(FDJ-SUEZ)が優勝した。",
+        "layer2": "焦点はポガチャルの“復帰そのもの”。これはブエルタ第8ステージの落車（鎖骨＋椎骨骨折・脳震盪）以来、約3か月ぶりの初レースだった。勝敗度外視のクリテとはいえ、ゼッケンを着けて走り2位——先回りすると、本人は既に『通常トレーニングを再開した』と語っており、2027シーズンへの体づくりは順調という合図。なお女子2位は今季限りで現役を退くティファニー・クロムウェル、3位ガスパリーニ。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/demi-vollering-and-michael-matthews-celebrate-at-beking-monaco-criteriums-as-tadej-pogacar-pins-on-a-number-to-take-second/",
+            "d": "2026-11-30"
+          }
+        ],
+        "status": "確定＝順位・ポガチャルの初レース復帰。※クリテリウムはショー要素が強く、順位は実力序列と必ずしも一致しない。"
+      },
+      {
+        "id": "20261201-pogacar-roubaix-2027",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/6M6zjmTk77fUcd5SUSLepf.jpg",
+        "headline": "【トレンド・野望／Xでも話題・11/29】ポガチャルが2027パリ～ルーベ参戦を明言——『勝てる見込みが薄いのは分かっている、それでも通い続ける』、唯一獲れていないモニュメント",
+        "layer1": "ポガチャルがモナコのヴェロドール表彰式（最優秀クラシックライダー2年連続受賞）で、2027年のパリ～ルーベ参戦を明言。『来年のスタートラインには必ず立つ』と語った。Xでも『ついに本気か』と話題。",
+        "layer2": "ルーベは彼が唯一勝てていないモニュメント。過去2度走って2度とも2位（2025はファンデルポール、2026はヴェロドロームの僅差スプリントでファンアールトに）。本人は『執着ではない、まだ2回挑んだだけ。見込みが薄くても、その過程そのものが楽しいから通い続ける』。先回りすると、2027の二大目標は“ツール6勝目”と“ルーベ制覇で5モニュメント完全制覇”。X発の噂ではなく、本人の公式コメントとして裏が取れている。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-know-my-chances-of-winning-are-slim-tadej-pogacar-confirms-that-he-will-be-at-the-start-of-paris-roubaix-in-2027/",
+            "d": "2026-11-29"
+          }
+        ],
+        "status": "確定＝本人のヴェロドール会場での発言。曖昧＝具体的なクラシック全日程は未発表。"
+      },
+      {
+        "id": "20261201-backstedt-glasgow",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/jA7DfZP6eNW6N22eXYn6FJ-2500-80.jpg",
+        "headline": "【レース・新世代／11/29】雪の開幕戦で輝いた21歳ゾーイ・バックステッド、母国『グラスゴー・ワールドカップ』の有力候補に——『ただ感覚のまま走った』",
+        "layer1": "開幕2戦（雪のチェコ）で強い走りを見せた21歳ゾーイ・バックステッドが、次の母国グラスゴー・ワールドカップの有力候補に名指しされた。本人は『ただ感覚のまま走っただけ』と語る。",
+        "layer2": "ターボルでは“女王”ブランドの前の3位に入り、世代交代の気配を見せた。先回りすると、彼女はもともとロード＆トラックの万能型で、クロスは“冬の武者修行”の位置づけ。それでも母国開催となれば観客の後押しは絶大——ブランド（王者）とカサソラ（今季好調のイタリア王者）の二強に、地元の若手が割って入る構図が年明けの見どころになる。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/i-just-rode-on-feeling-zoe-backstedt-a-favourite-for-glasgow-world-cup-after-strong-opening-rounds-in-snowy-czech-republic/",
+            "d": "2026-11-29"
+          }
+        ],
+        "status": "確定＝開幕戦の結果と、記事内での“有力候補”評価。※グラスゴー当日の順位は未確定の見立て。"
+      },
+      {
+        "id": "20261201-cx-dynamics",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fcyclinguptodatecom%2Fimages%2F2026-11%2Fmvdp-wva-nys-6ae88d19efa12.png",
+        "headline": "【トレンド・クロス三つ巴／昨日11/30】アナリストは『ナイスはファンアールトを苦しめる』と見る——ただしファンデルポールは“別格”という読み",
+        "layer1": "専門家の分析では、無敗のティボー・ナイスは復帰するファンアールトを十分に脅かせる一方、ファンデルポールだけは“別の物差し”——真っ向勝負でも抜け出せる格、という見立てが示された。",
+        "layer2": "根拠は地力の差ではなく“クロスの走行頻度”。ナイスは開幕から走り込んで無敗、ファンアールトは12/19初戦で実戦勘を取り戻す必要がある＝序盤はナイス有利という読み。だがファンデルポールは少ないレース数でも瞬時に頂点へ戻る“例外”。先回りすると、年末のベルギー国内戦（ディーヘム〜バール）が、この三つ巴の最初の答え合わせになる。うちのローディー目線では、機材より“誰が何戦走ってきたか”が冬の勝敗を分けるという教訓。",
+        "sources": [
+          {
+            "t": "Cycling Up To Date",
+            "u": "https://cyclinguptodate.com/cyclocross/van-aert-will-have-to-pay-the-price-analysts-back-thibau-nys-to-give-visma-rider-problems-van-der-poel-is-a-different-story",
+            "d": "2026-11-30"
+          }
+        ],
+        "status": "確定＝分析記事の見立て。※あくまで予想で、実戦の結果ではない。"
+      },
+      {
+        "id": "20261201-nike-visma-gravel",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/7aGnmEPpe7zMXvzfBM8BdX-2560-80.png",
+        "headline": "【経営メモ・市場／Xでも話題・昨日11/30】ナイキがヴィスマの“新グラベルチーム”に出資か——スポーツ最大手の自転車接近、グラベル商業化の号砲",
+        "layer1": "エスケープ・コレクティブが『ナイキが新設のヴィスマ・グラベルチームのスポンサーに』と報道。アパレル大手が自転車界でロードの枠を越え、グラベルへ直接関与する動きとして注目され、Xでも話題に。",
+        "layer2": "裏取りすると、ナイキは2025年からヴィスマのスポーツウェア供給元という“既定路線”があり、今回はその関係をグラベル専門チームへ拡張する構図。先回りすると、マサルさん目線での意味は二つ——(1)ナイキ級の資本が入れば、グラベルの大会・機材・アパレル市場が一段と膨らむ＝“ロードは縮み、グラベルは伸びる”潮目を後押し。(2)うちが扱う中国カーボン勢にも、グラベル用ホイール／ワイドリムの引き合いが今後増える可能性。",
+        "sources": [
+          {
+            "t": "Escape Collective",
+            "u": "https://escapecollective.com/nike-will-sponsor-new-visma-gravel-team/",
+            "d": "2026-11-30"
+          },
+          {
+            "t": "Team Visma｜Lease a Bike（ナイキ供給の既報）",
+            "u": "https://www.teamvismaleaseabike.com/news/news/nike-new-sportswear-supplier-of-team-visma-lease-a-bike/",
+            "d": "2025-07"
+          }
+        ],
+        "status": "確定＝ナイキがヴィスマのウェア供給元である点。※“新グラベルチームへの出資”の詳細は有料記事で全文未確認＝一部要裏取り。"
+      },
+      {
+        "id": "20261201-sale-endgame",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/hU8a84L4xMb7bhrmUtBghE-2560-80.jpg",
+        "headline": "【経営メモ・市場／年末セールの“締め”・昨日11/30】西側小売はサイバーウィーク最終局面で“もう一声”の上乗せ、中華直販はファーズポーツ/エリートが本日12/1で区切り",
+        "layer1": "年末セールが締めの局面。西側ではシグマスポーツがサイバーウィークで割引品からさらに20%、ワフーのKickr Core 2が“過去最安”で最終日と、値引きの底が続く。中華直販は本日12/1でファーズポーツ/エリートが一つの区切り（ウィンスペースは12/4まで）。",
+        "layer2": "先回りすると、競合（他店・直販）の“底値”を把握しておくことが年末商戦の肝。西側は『割引品にさらに上乗せ』という最終手段に入っており、見かけの定価ではなく“上乗せ後の実額”で比較しないと高く見える。中華直販は締切を小刻みに設けて駆け込みを作る手口——うちが売るのは価格そのものではなく、締切に追われず相談して買える安心・保証・補修という“時間価値”。年末は『実額の底』を押さえつつ、サポートで差を付ける局面。",
+        "sources": [
+          {
+            "t": "Cyclingnews（Sigma Cyber Monday）",
+            "u": "https://www.cyclingnews.com/cycling-kit-accessories/save-an-extra-20-percent-on-loads-of-already-discounted-bikes-and-cycle-gear-at-sigma-sports-this-cyber-monday/",
+            "d": "2026-11-30"
+          },
+          {
+            "t": "Cyclingnews（Wahoo 最終日）",
+            "u": "https://www.cyclingnews.com/cycling-tech-components/wahoo-cyber-monday-2026-final-chance-to-get-kickr-core-2-and-zwift-ride-v2-at-best-ever-prices/",
+            "d": "2026-11-30"
+          }
+        ],
+        "status": "確定＝西側の年末セール最終局面（11/30時点）。※中華直販の締切日は各ブランドの年末告知ベースで、本日12/1が一区切り。"
+      },
+      {
+        "id": "20261201-fizik-kudo-winter",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/7jQdL89XYHTXRXQ8gFUUwK.jpg",
+        "headline": "【パーツ・冬装備／昨日11/30評】エアロヘルメットが“冬は暖かヘルメット”に化ける——フィジーク『クード・エアロ』、リアライト付属で最大45%オフ",
+        "layer1": "road系メディアが、フィジークのエアロヘルメット『Kudo Aero』を“冬にこそ効く一個”と再評価。ほぼ覆われたシェルが雨と風を防ぎ、ウインターキャップと合わせれば氷点下でも頭が暖かい。USB-C充電式リアライトも付属し、英シグマで£149（約45%オフ）、米で$223.99（約30%オフ）。",
+        "layer2": "先回りすると、夏は『少し暑い』と評されたエアロの通気の少なさが、冬は“保温＋防風”の美点に反転するのが肝。MIPS Air Node＋Virginia Tech5つ星で安全性も確保。付属ライトは『サイズの割にパンチがある』点灯/点滅式（電池持ちは控えめ）。日没の早いこの時期、ヘルメット一体で“暖かさ＋被視認性”をまとめられるのは、初中級にも分かりやすい投資。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/cycling-kit-accessories/helmets/this-aero-road-helmet-performs-even-better-as-a-winter-one-with-a-solid-shell-to-keep-you-warm-and-integrated-rear-light-now-with-up-to-45-percent-off-for-cyber-monday/",
+            "d": "2026-11-30"
+          }
+        ],
+        "status": "確定＝レビュー評価・付属リアライト・セール価格（11/30時点）。※価格は販売店・カラーで変動。"
+      },
+      {
+        "id": "20261201-amateur-burnout",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/gNbtdNvSaYvpyqPEoUYRDC.jpg",
+        "headline": "【初中級・心と体／ファンホーケの引退に乗せて】プロでも“楽しさ”を失うと終わる——初中級が『燃え尽きない』ための3点",
+        "layer1": "29歳でうつを告白して引退したファンホーケは『トレーニングが楽しみでなく消耗になった』と語った。これはプロ固有の話ではなく、数字に追われる市民ライダーにも起きる。冬の追い込み期に外さない“燃え尽き回避”3点を。",
+        "layer2": "先回りして具体化すると——(1)『安静時心拍と睡眠』を物差しに：朝の心拍が平常より5〜10拍高い日が続く・寝ても疲れが抜けないは、頑張りどころではなく“引く”サイン。(2)週に一度は『数値を見ない日』を作る：パワー・ログを常時追うと走りが義務化しやすい。(3)目標は“結果”でなく“過程”に置く：奇しくもポガチャルも『過程そのものが楽しいから続ける』と語っている。機材投資と同じくらい、冬は“心の持続可能性”への投資が効く。",
+        "sources": [
+          {
+            "t": "Cyclingnews（ファンホーケ引退）",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/somewhere-along-the-way-i-lost-myself-harm-vanhoucke-ends-career-at-29-amid-depression/",
+            "d": "2026-11-30"
+          }
+        ],
+        "status": "確定＝記事の引退理由を起点にした一般的アドバイス。※医療的助言ではなく、不調が続く場合は専門家へ。"
+      },
+      {
+        "id": "20261201-boothman-bbc",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/chhAtu8YgdPW67VJgmhrFB-1024-80.jpg",
+        "headline": "【トレンド・新世代の光／昨日11/30】19歳エリン・ブースマン、自転車選手で“史上初”のBBCヤング・スポーツ・パーソナリティ候補に——『ミニ・エリンが信じられないって』",
+        "layer1": "スコットランド出身19歳のエリン・ブースマンが、BBCヤング・スポーツ・パーソナリティ賞（2001年創設）に自転車選手として史上初ノミネート。インスタで『小さい頃の自分が信じられないって！』と喜んだ。",
+        "layer2": "ブレイクの中身が濃い——2026年はリーヴ・アルウラ・ジェイコで初のロードプロ勝利（ルクセンブルクのエルジー・ジェイコブス）、トラックでは世界選マディソン＆チームパシュートを制覇、コモンウェルス大会でも銅2つ。2027年は女子ワールドツアーへ昇格。先回りすると、彼女は“ロード×トラック”の万能型で、英国自転車界の次の看板候補。授賞式は12/13マンチェスター。競技の枠を越えた注目は、競技人口・スポンサー双方の追い風になる。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/erin-boothman-nominated-for-bbcs-young-sports-personality-of-the-year-after-breakthrough-year/",
+            "d": "2026-11-30"
+          }
+        ],
+        "status": "確定＝ノミネートと2026年の戦績・2027昇格。曖昧＝受賞の行方（12/13発表）は未定。"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、10本。昨日11/29のCXワールドカップ第2戦ターボルは、男子ナイスが『開幕2連勝・無敗』、女子はイタリアのカサソラが世界女王ブランドをまた撃破。そのナイスは連勝直後にクロスを離れてスペインのロード合宿へ。年末セールは中華直販が今日明日で“底値”締切ラッシュ、国内も商戦のピーク。室内のワフーは過去最安でサイバーマンデー本日まで。氷点下は女王のクリートさえ凍らせます。",
     "cards": [
