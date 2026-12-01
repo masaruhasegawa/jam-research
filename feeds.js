@@ -1,5 +1,254 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-02",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。昨日12/1は“人間の生々しさ”が濃い一日——当て逃げへの怒り、亡き若手への追悼オークション、踏切事件の後始末。寒い季節こそ、刺さる物語と実利を両手で。",
+    "cards": [
+      {
+        "id": "20261202-oconnor-hitrun",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/758DUiWHMf3Bcgeqj4vRZK-2000-80.jpg",
+        "headline": "【🔥今日の一本・レース／人間ドラマ・昨日12/1公表】ベン・オコーナーがアンドラの練習中に“当て逃げ”被害——『お前は本物の臆病者だ、必ず見つけ出す』、怒りの告発",
+        "layer1": "ジェイコ・アルウラのベン・オコーナーが、拠点アンドラでのトレーニング中に車に当てられ、運転手はそのまま逃走。本人がSNSで『お前は本物の臆病者だ、俺たちは必ずお前を見つける』と強い言葉で告発し、各メディアが一斉に報じた。",
+        "layer2": "近年プロの“練習中被害”が相次ぐ（イタリアのヴェンドラーメも運転手に暴行された例）。アンドラ／ジローナはプロの一大拠点だが、山岳路の狭さと観光車の多さがリスク。これは初中級にも他人事ではない——冬は日が短く被視認性が落ちる季節。後方の存在を主張するリアライト（点滅＋常時の二刀流）と、リアレーダー／ドラレコ型は“当て逃げ”の抑止と、いざという時の証拠になる。『安全マージンは季節で変える』が冬の鉄則。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/youre-a-true-coward-and-i-hope-we-find-you-ben-oconnor-says-he-was-victim-of-hit-and-run-while-training-in-andorra/",
+            "d": "2026-12-01"
+          },
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/racing/youre-a-true-coward-ben-oconnor-delivers-angry-message-to-hit-and-run-driver",
+            "d": "2026-12-01"
+          }
+        ],
+        "status": "確定＝本人SNSでの告発・当て逃げ被害。曖昧＝怪我の程度・犯人は未特定。"
+      },
+      {
+        "id": "20261202-nys-no1",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fwww.indeleiderstrui.nl%2Fimages%2F2026-11%2Fthibau-nys-6b07eaaa90ee8.png",
+        "headline": "【レース・クロス／昨日12/1・首位奪取】ティボー・ナイスが“6戦全勝”でついにUCIクロス世界ランク1位——不動のファンデルポールを初めて抜いた『ミスター100%』",
+        "layer1": "idlプロサイクリングによれば、今季ワールドカップ6戦6勝のナイスが、UCIシクロクロス世界ランキングで王者マチュー・ファンデルポールを抜き初の1位に立った。まだCX本格始動していないMVDPを“無敗記録”で上回った格好。",
+        "layer2": "UCIランクは直近12か月のローリング集計。MVDPが今季ロードから戻っておらず、ナイスはオストラヴァ→ターボルと取りこぼしゼロ。父スヴェンの“7連勝”まであと1つに迫る勢い。ただし各社の読みは一致——『ランク1位＝最強』ではない。MVDPが戻れば景色は一変する公算。本当の証明は年末年始の直接対決待ちだが、“暫定であれ数字で頂点”は新世代の節目だ。",
+        "sources": [
+          {
+            "t": "idlprocycling",
+            "u": "https://www.idlprocycling.com/cyclo-cross/uci-cyclocross-rankings-standings-heres-whos-leading-the-world-cup-superprestige-and-x2o-trophy",
+            "d": "2026-12-01"
+          },
+          {
+            "t": "Cyclingnews（ターボル）",
+            "u": "https://www.cyclingnews.com/pro-cycling/races/uci-cyclocross-world-cup-thibau-nys-claims-dominant-solo-win-in-tabor",
+            "d": "2026-11-29"
+          }
+        ],
+        "status": "確定＝6戦全勝・ランク首位（idl報）。曖昧＝MVDP不在ゆえの“暫定首位”の側面、直接対決は未。"
+      },
+      {
+        "id": "20261202-colnago-tarling",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/AyZtcLXcrNpYEzMEUCtY3S-2000-80.jpg",
+        "headline": "【レース・人間ドラマ／昨日12/1・追悼オークション】ポガチャルが“97勝記念コルナゴ”の出品を直訴——亡きフィンレー・ターリング基金へ全額寄付、サザビーズで12/9締切",
+        "layer1": "ポガチャルがチームに頼み、UAEの『97 Victories』特別仕様コルナゴC68（デュラエース＋ENVE SES4.5）をサザビーズに出品。売上を“フィン・ターリング基金”へ全額寄付する。締切は12月9日（水）。",
+        "layer2": "フィンレー・ターリングは2026年8月、ヴォルタ・ア・ポルトガルの事故で19歳で亡くなった若手。兄はワールドツアーのジョシュ・ターリングで、遺族が立ち上げた基金はウェールズの若年ライダー育成が目的。出品車のトップチューブには『2025 - 97 victories - the most winning team ever』の刻印、コルナゴの真贋証明書付き。ポガチャル用の別コルナゴ3台も隣接ロットに並び、4台で15,000〜20,000ドルと見込まれる。“最強チームの記念碑”が、若い命の未来へ回る。",
+        "sources": [
+          {
+            "t": "Cyclingnews（Owen Rogers）",
+            "u": "https://www.cyclingnews.com/bikes/pro-bikes/tadej-pogacar-requests-auction-of-special-edition-colnago-bike-to-raise-money-for-finlay-tarling-fund/",
+            "d": "2026-12-01"
+          }
+        ],
+        "status": "確定＝本人発案・全額寄付・12/9締切。曖昧＝落札額は見込み。"
+      },
+      {
+        "id": "20261202-vollering-roubaix",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/oB9PSupskQPt38qbxztuzc-2560-80.jpg",
+        "headline": "【レース・女子／昨日12/1・2027の野望】ヴォラーリング『いつか必ず行く』——パリ～ルーベ初挑戦を2027に示唆、“キャリア完成”まで残すは石畳とサンレモの2本",
+        "layer1": "2026ヴェロドール女王デミ・ヴォラーリングが、2027年のパリ～ルーベ初出走を『可能性のひとつ』と明言。ただし来季プログラムは未確定で、含みを残した。",
+        "layer2": "これまで出なかった理由は本人いわく『アルデンヌ・クラシックを本気で愛しているから』——ルーベ(4月)はアルデンヌ直前で、照準が割れてしまう。今季フランドル・リエージュ・ジロ女子・ツール女子・世界選＆欧州選を制した“三冠超え”で、未勝利のモニュメントはパリ～ルーベとミラノ～サンレモの2つだけ。『石畳も大好き、いつか走りたい』と。11月に30歳、所属は現状FDJ-SUEZ（来季去就は本記事では触れず）。女王が“全部獲る”最終章に入る。",
+        "sources": [
+          {
+            "t": "Cyclingnews（James Moultrie）",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/i-definitely-want-to-go-in-the-future-will-demi-vollering-make-paris-roubaix-debut-in-2027-as-she-gets-closer-to-completing-cycling/",
+            "d": "2026-12-01"
+          }
+        ],
+        "status": "確定＝本人が“2027の可能性”と発言。曖昧＝出走は未決定・来季プログラム未確定。"
+      },
+      {
+        "id": "20261202-girmay-sprint",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/z7PXYDi7qjn7LN6h5xnZ5H-1024-80.jpg",
+        "headline": "【レース・去就／昨日12/1・狙いの再設定】ビニヤム・ギルマイ『どこでも強くはなれない』——2027はクラシックを後回し、集団スプリントに照準を絞る",
+        "layer1": "インテルマルシェ・ワンティのビニヤム・ギルマイが、2027年はクラシックを“後回し”にして集団スプリントに集中すると語った。『どこでも強くはいられない』と、戦う場所を絞る決断。",
+        "layer2": "ギルマイは2024ツール・ド・フランスで3勝＆アフリカ勢初のポイント賞（緑）という金字塔を打ち立てた一方、以降は勝利が遠かった。クラシックとスプリントで二兎を追う負担を認め、“得意に集中”へ舵を切る。だがワールドツアーのスプリント争いはフィリプセン、メルリール、ミランら強豪ひしめく激戦区——照準の再設定が復活の一手になるか。得意を絞るのは初中級の戦い方にも通じる教訓だ。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/you-cant-be-strong-everywhere-classics-to-take-a-back-seat-as-biniam-girmay-targets-sprints-in-2027/",
+            "d": "2026-12-01"
+          }
+        ],
+        "status": "確定＝本人が“スプリント優先”を表明。曖昧＝具体的な出場レース計画は未。"
+      },
+      {
+        "id": "20261202-flanders-fine",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/sLtmr8XqVX5zpgntHust3F-2560-80.jpg",
+        "headline": "【トレンド・X起点／昨日12/1続報】“フランドルの踏切”無視でポガチャルら50人超に罰金——1人1,395ユーロのチケット、『1秒で止まれるか』と選手は反発",
+        "layer1": "4月のツール・デ・フランドルで赤信号の踏切を渡った件で、東フランデレン検察が約50人超の選手に罰金を科した。選手の一人オリバー・ピースが『1,395.67ユーロ』のチケットを公表、ポガチャルら6人のUAE勢も対象で、SNSで再燃・拡散した。",
+        "layer2": "4月5日、ヴィヘレンの踏切（残り215km）で集団前方が赤信号を通過、後続は停止した。赤信号無視はベルギーで“第4級（最重）”の交通違反で、罰金320〜4,000ユーロ＋最低8日の運転禁止もあり得る区分。ポガチャルは『十分な警告がなかった、コミッセールがもっと早く止めるべきだった』、フェルメールシュも『主催は列車の時刻を把握すべきだった』と主張。※Xで飛び交う“人数”は媒体により50人超〜54人と揺れ——主役は公表チケット額で裏取り。レースでも“止まるべきは止まる”の重み。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/safety/police-impose-huge-fine-on-for-level-crossing-violation-during-tour-of-flanders/",
+            "d": "2026-12-01"
+          },
+          {
+            "t": "Cycling Weekly（4月の経緯）",
+            "u": "https://www.cyclingweekly.com/racing/how-can-you-stop-in-one-second-54-riders-could-be-fined-after-jumping-red-light-at-the-tour-of-flanders",
+            "d": "2026-04-06"
+          }
+        ],
+        "status": "確定＝罰金通知・1,395€チケット公表。曖昧＝対象人数（50超〜54で報道差）・運転禁止の有無は本記事では未確定。"
+      },
+      {
+        "id": "20261202-strava-top5",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/Vyj2MynbeuQyqwEkCxf5od-2560-80.jpg",
+        "headline": "【トレンド・データ／昨日12/1・年末総括】Strava『2026で最も走られた区間』トップ5——1位はパリ近郊ロンシャン、今年だけで19,837人が挑む定番サーキット",
+        "layer1": "サイクリングウィークリーが、Strava 2026年版“最も人気の区間トップ5”を紹介。1位はパリ近郊ロンシャンの周回『Longchamp - Av. de l'Hippodrome』で、累計1,250万回・延べ6万人超、今年だけで19,837人が走った。",
+        "layer2": "2〜5位はブエノスアイレス、コロンビア、シドニー、UAEと世界に散る。共通項は“安全に周回でき、仲間と数字で競える場所”——人が集まる区間には必ず理由がある。日本なら荒川サイクリングロードや多摩川、ヤビツ峠が同じ役割を担う。年末は『自分のホーム区間のベスト更新』を狙うのが、寒くても外に出る一番の燃料になる。ショップのイベントやグループライドも、こうした“定番区間”を軸に組むと集まりやすい。",
+        "sources": [
+          {
+            "t": "Cycling Weekly（Pat Kinsella）",
+            "u": "https://www.cyclingweekly.com/news/have-you-ridden-any-of-stravas-top-5-most-popular-cycling-segment-of-2026",
+            "d": "2026-12-01"
+          }
+        ],
+        "status": "確定＝Strava公表のトップ5・1位の数値。曖昧＝2〜5位の走行回数は非公表。"
+      },
+      {
+        "id": "20261202-festive500-indoor",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/GVcZrts4owhrKMrn4x49QG-1920-80.png",
+        "headline": "【初中級・冬の過ごし方／昨日12/1】“フェスティブ500”を一発室内で——12〜14時間ローラー、着替え4組とソーセージで乗り切る猛者たちに学ぶ",
+        "layer1": "ラファ発祥の『フェスティブ500』（年末年始に500km）を、12月29日に“室内で一度に”完走する企画にサイクリングウィークリーのポッドキャストが13名を集めた。Zwiftのロンドン平坦11.7km×42周、朝7時からおよそ12〜14時間。",
+        "layer2": "参加者の工夫が示唆に富む：50kmごとに“小分け”してメンタルを保つ、清潔なキットを4組用意、扇風機＋エアコンで熱対策、box setや映画でひたすら退屈と戦う（ある選手は『ベニドーム見て、ソーセージ食べて、泣く』と）。初中級が真似るなら“全部やる”必要はない——Zone2ベース作りと割り切り、水分・補給・尻対策（替えサドルやクリーム）・暇つぶしを準備すれば、冬の脚は室内でもちゃんと作れる。『長時間ローラーは準備が9割』。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/fitness/four-sets-of-cycling-kit-and-polish-sausage-how-these-riders-will-be-getting-through-the-festive-500-in-one-indoor-sitting",
+            "d": "2026-12-01"
+          }
+        ],
+        "status": "確定＝12/29開催・13名参加・コース詳細。曖昧＝当日の完走状況は今後。"
+      },
+      {
+        "id": "20261202-cofidis-2030",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/F5HQiSojBc42kDbdutAJhP-1024-80.jpg",
+        "headline": "【経営メモ・市場／昨日12/1】コフィディスが2030年まで契約延長——『パナシュ、決意、闘志』を称え、仏老舗が2029のワールドツアー復帰を狙う",
+        "layer1": "仏コフィディス（金融）が、1997年から支える同名チームへのスポンサーを2030年まで延長。会長ジル・ソーレが今季の『パナシュ、決意、闘志』を称えた。",
+        "layer2": "コフィディス男子は2022年末にワールドツアー降格。現行3年サイクルの最後＝2029年の復帰が目標だ。今季は男子18勝（ランク18位）、女子9勝。不況下で撤退・縮小が相次ぐ業界で、長期スポンサーの継続は“安定の後ろ盾”の価値を示す。うち（ショップ）に引き寄せると、メーカーやブランドの長期コミットは供給・保証・納期の読みやすさに直結する——仕入れ先を選ぶとき『この後ろ盾は何年続くか』は地味に効く判断軸だ。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/french-teams-sponsor-honours-panache-determination-fighting-spirit-with-renewal-through-2030/",
+            "d": "2026-12-01"
+          }
+        ],
+        "status": "確定＝2030年まで延長・2029復帰目標・今季勝利数。曖昧＝予算規模は非開示。"
+      },
+      {
+        "id": "20261202-chinacarbon-lastcall",
+        "genre": "wheel",
+        "genreLabel": "WHEEL",
+        "genreJa": "ホイール",
+        "hot": false,
+        "image": "https://www.cyclistshub.com/wp-content/uploads/2024/11/Best-Chinese-Carbon-Black-Friday-Deals-1.jpg?og=1",
+        "headline": "【ホイール・年末実売／“底値”最終局面・締切ラッシュ】中華カーボン直販の年末セールが店じまいへ——エリート/ファーズは12/1で終了、残るはウィンスペース12/4・YOELEO12/5",
+        "layer1": "中華カーボン直販の年末“底値”が次々閉まっている。エリートホイールズ（11/10〜12/1）とファーズポーツは昨日12/1で区切り、ウィンスペースは12/4、YOELEOは12/5（全NXT/GEN10%オフ＋キャップ進呈）が最後の区切り。買うなら今週がリミット。",
+        "layer2": "“表示価格”ではなく『コード後の実額』で比べるのが鉄則。だが本当の分かれ目はその先——送料・関税・保証年数・補修部品・駆け込み先。直販は同じ技術が半額級でも、冬の破損やリム割れの“その後”は基本セルフだ。うち（ショップ）が売るのは価格ではなく『保証・補修・すぐ相談できる相手』という安心。年末の底値ラッシュは、個人店が自分の“売り”を言語化し直す絶好の局面でもある。",
+        "sources": [
+          {
+            "t": "CyclistsHub（2026年末まとめ・随時更新）",
+            "u": "https://www.cyclistshub.com/chinese-carbon-black-friday-deals",
+            "d": "2026-12-01"
+          }
+        ],
+        "status": "確定＝各社の会期・締切（エリート/ファーズ12/1、ウィンスペース12/4、YOELEO12/5）。曖昧＝実額はコード・在庫により変動、公式での最終確認を。"
+      },
+      {
+        "id": "20261202-winter-gloves",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/atYtRaBSmRVKFEiKgqDYB4-1600-80.png",
+        "headline": "【パーツ・冬装備／昨日11/30評】“作業用グローブ”が冬ライドに化ける——10ポンド（約2千円）未満の断熱グローブが指先を救う、サイバーウィークの掘り出し",
+        "layer1": "サイクリングニュースの評者が、サイバーウィークで10ポンド未満の“断熱作業用グローブ”が冬の自転車に驚くほど使える、と推す。高価な専用ウインターグローブに手が出ない人への現実解だ。",
+        "layer2": "冬ライドの不快の筆頭は『指先の冷え』。専用品は£40〜も珍しくないが、建築・物流向けの断熱作業用グローブは防風ライナー＋グリップ加工で、低速・平坦なら十分戦える価格破壊。弱点はブレーキの繊細な操作とスマホ操作、長時間の防水性——そこは割り切り。初中級への王道アドバイスは変わらない：まず“安い投資”で指・足・耳を守り、効果を実感してから専用品へ。『高い＝暖かい』は半分ホント、半分は使い方次第。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/cycling-kit-accessories/ive-found-more-insulated-work-gloves-that-are-perfect-for-winter-cycling-and-these-ones-are-under-gbp10/",
+            "d": "2026-11-30"
+          }
+        ],
+        "status": "確定＝評者の推奨・価格帯。曖昧＝製品の耐久・防水は個体差、国内入手性は要確認。"
+      },
+      {
+        "id": "20261202-winspace-ccb",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/YJU47tiLiAyKLhXyDrvQZ4-2087-80.jpg",
+        "headline": "【経営メモ・市場／昨日12/1・中華ブランドの前進】ウィンスペースが米女子“コンチネンタル昇格”チームの冠に——中華ホイールがプロの土俵でさらに存在感",
+        "layer1": "米マサチューセッツの育成チーム『CCB Kenetik presented by Winspace』が、2027年にUCIコンチネンタルへ昇格。栄養ブランドKenetikが3年の共同タイトル、そしてウィンスペースが“presenting”スポンサーとして名を連ねる。",
+        "layer2": "XDS（アスタナ）やパルダス（トタルエナジー）に続き、中華系ブランドがプロの土俵で存在感を増す流れが、女子育成カテゴリーにも波及した形。ウィンスペースは年末直販セールで日本のローディーにも馴染みが深いブランド——“プロチームに供給する中華”という実績は、店頭で中華カーボンを薦めるときの信頼材料にも、逆に『直販で十分では』という声の後押しにもなる諸刃。市場の潮目として押さえておきたい。なお同記事は12/5コペンハーゲンのeスポーツ世界選に米国が5名を派遣する話題も併載。",
+        "sources": [
+          {
+            "t": "Cyclingnews（North American Roundup）",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/us-gains-a-third-continental-women-team-in-2027-usa-fields-five-riders-at-cycling-esports-worlds-north-american-roundup/",
+            "d": "2026-12-01"
+          }
+        ],
+        "status": "確定＝CCBの昇格・ウィンスペースの関与・eスポーツ世界選の派遣。曖昧＝供給規模・契約詳細は非開示。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、11本。師走入り。昨日11/30はベルギーの登坂屋ハルム・ファンホーケが29歳で『うつ』を告白して引退——勝ち続ける話の裏で、燃え尽きる選手の物語です。ファンアールトはクロス復帰を12/19アントワープ初戦の9戦で確定し、照準は母国オステンデ世界選。モナコのチャリティ・クリテでは落車明けのポガチャルが2位、勝ったのはマシューズとフォラリング。ポガチャルは『勝てる見込みは薄いが』と2027パリ～ルーベ参戦を明言。セールは西も中華も“締め”の局面、ファーズポーツ/エリートは本日12/1が区切りです。",
     "cards": [
