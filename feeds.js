@@ -1,5 +1,259 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-03",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。昨日12/2は『別れと新芽』が同居——17年を走り抜いたクラウスウィクの引退と、育成第一号ドッドの昇格。そして聖地コル・デ・ラテスに撒かれた画鋲が、冬の合宿シーズンに影を落とす。寒い季節こそ、刺さる物語と実利を両手で。",
+    "cards": [
+      {
+        "id": "20261203-collderates",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": true,
+        "image": "https://cdn.road.cc/wp-content/uploads/2026/12/Pins-and-anti-cycling-graffiti-left-on-Coll-de-Rates.png",
+        "headline": "【🔥今日の一本・トレンド／X起点・昨日12/2】プロ合宿のメッカ『コル・デ・ラテス』に画鋲と『Cyclists go home』——冬の訓練地コスタ・ブランカで高まる反サイクリスト感情",
+        "layer1": "ポガチャルのStravaレコードで一躍“聖地”化したスペイン・カルペ近郊の登坂『コル・デ・ラテス』に、画鋲（タック）と『Cyclists go home（サイクリストは帰れ）』の路面落書きが見つかったとSNSで拡散。冬の合宿シーズン直前のタイミングだ。",
+        "layer2": "発信源はウクライナ人インフルエンサーのシチェルビナや元プロのオヴェットのSNS投稿＝噂レベル。ただし今年2月にも地元メディアΆ Puntが同じ登坂でのタック被害を報じており、火種は本物。地元カルペ市長モリネスは『住民はうんざりしているが、これは解決策ではない』と苦言し、市は『一つの道、一つの敬意』キャンペーンで対立緩和を図る。冬にスペイン遠征する日本のローディーにも他人事ではない。",
+        "sources": [
+          {
+            "t": "Escape Collective",
+            "u": "https://escapecollective.com/cyclists-go-home-graffiti-and-tacks-reportedly-found-on-coll-de-rates-ahead-of-offseason-training-camps/",
+            "d": "2026-12-02"
+          },
+          {
+            "t": "road.cc",
+            "u": "https://road.cc/news/drawing-pins-and-cyclists-go-home-graffiti-spotted-on-popular-pro-cycling-training-climb-in-spain",
+            "d": "2026-12-02"
+          },
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/news/",
+            "d": "2026-12-02"
+          }
+        ],
+        "status": "曖昧＝SNS起点の目撃情報（※一部要裏取り）／確定＝市の対応・過去のタック被害報道は複数メディアで確認"
+      },
+      {
+        "id": "20261203-kruijswijk",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://domestique-cycling.b-cdn.net/production/CORVOS_00038913-129.jpg?width=1800&height=945&quality=75&crop=2000%2C1050%2C0%2C0",
+        "headline": "【レース・人間ドラマ／昨日12/2・17年の幕】スティーブン・クラウスウィクが引退——ヴィスマが『我々の文化の守護者』と惜別、2010年から同じ“家”で走り続けた一徹",
+        "layer1": "ヴィスマ（旧ラボバンク〜ユンボ系）に2010年のプロ入りから17年在籍したオランダの名アシスト、スティーブン・クラウスウィクが2026年限りで現役を終えた。チームは『チームの今を築いてくれた』『我々の文化の守護者』と異例の長文で惜別した。",
+        "layer2": "ハイライトは2016年ジロ総合首位（マリアローザ）で第19ステージの落車の末に4位、2019年ツール3位。晩年はログリッチ、S.イェーツ、ヴィンゲゴーのグランツール制覇を支える屈指の山岳アシストに徹した。最後のブエルタでもクスの総合5位浮上を助け、チームは自己最多の7勝。本人は『同じ環境・同じチームでずっと走れたのは稀なこと』と誇った。",
+        "sources": [
+          {
+            "t": "Domestique",
+            "u": "https://www.domestiquecycling.com/en/news/visma-pay-emotional-tribute-to-steven-kruijswijk-as-17-year-association-comes-to-an-end-guardian-of-our-culture/",
+            "d": "2026-12-02"
+          }
+        ],
+        "status": "確定＝引退・在籍17年・主要戦績（2016ジロ4位/2019ツール3位）"
+      },
+      {
+        "id": "20261203-fretin-crash",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://domestique-cycling.b-cdn.net/production/Group-235_2026-12-01-084739_tdgt.png?width=1800&height=945&quality=75&crop=1600%2C840%2C0%2C30",
+        "headline": "【レース・人間ドラマ／昨日12/1・練習落車】ミラン・フレタンが練習中に激しく落車——『ヘルメットが粉々に砕けた』、歯3本折損・10針・頭部外傷",
+        "layer1": "ベルギーのスプリンター、ミラン・フレタンが練習ライド中に激しく落車。歯を3本折り、10針を縫い、頭部外傷を負った。本人は『ヘルメットが粉々に砕けた』と報告した。",
+        "layer2": "オフの練習でも、一度の衝突で頭部に致命的な衝撃が及ぶことを示す生々しい一件。ヘルメットは“砕けて役目を果たした”わけで、強い衝撃を受けたヘルメットは外見が無事でも必ず交換が鉄則（内部の発泡材は一度潰れると復元しない）。復帰時期は現時点で不明。",
+        "sources": [
+          {
+            "t": "Domestique",
+            "u": "https://www.domestiquecycling.com/en/news/my-helmet-broke-into-pieces-milan-fretin-suffers-nasty-training-crash/",
+            "d": "2026-12-01"
+          }
+        ],
+        "status": "確定＝本人発表の負傷（歯3本・10針・頭部外傷・ヘルメット粉砕）／曖昧＝復帰時期"
+      },
+      {
+        "id": "20261203-mattie-dodd",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://domestique-cycling.b-cdn.net/production/CORVOS_00039404-091.jpg?width=1800&height=945&quality=75&crop=2000%2C1050%2C0%2C141",
+        "headline": "【レース・新世代／昨日12/2・育成初昇格】ネットカンパニー・イネオス育成から初のWorldTour昇格、22歳マティ・ドッド——G.トーマス『彼のレースの“読み”が際立っていた』",
+        "layer1": "2026年に発足したネットカンパニー・イネオス・レーシングアカデミーから、22歳の英国人マティ・ドッドが2027年にWorldTour本隊へ昇格。同アカデミー出身で“そのまま本隊に”上がる初のケースとなった。",
+        "layer2": "ドッドは今季ロンド・ド・リザール第4ステージで初勝利、ジロ・ネクストジェンで山岳賞、英国選手権ではエリートで5位と急成長。レース部長ジェラント・トーマスは『ナショナルズとベビージロで見たが、数字だけでなくレースの読みが際立っていた』と評価。中堅の流出（シュミット→NSN等）で再建を進めるチームの“内製”第一号だ。",
+        "sources": [
+          {
+            "t": "Domestique",
+            "u": "https://www.domestiquecycling.com/en/news/netcompany-ineos-racing-academy-produces-first-worldtour-graduate-as-mattie-dodd-earns-promotion/",
+            "d": "2026-12-02"
+          }
+        ],
+        "status": "確定＝2027本隊昇格・今季戦績・T.部長のコメント"
+      },
+      {
+        "id": "20261203-lidltrek-dare",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://domestique-cycling.b-cdn.net/production/2025/Tour-de-France/CORVOS_00038116-024.jpg?width=1800&height=945&quality=75&crop=2000%2C1050%2C0%2C141",
+        "headline": "【レース・戦術／昨日12/2・包囲網】リドル・トレックのニーアマン『負けることを恐れるな』——ポガチャルら絶対王者を倒す唯一の道は“捨て身”",
+        "layer1": "リドル・トレックのスポーツ統括グリシャ・ニーアマンが、ポガチャルらクラシックの絶対的強者を倒すには『負けを恐れず、結果を犠牲にしてでも仕掛ける』ほかないと明言した。",
+        "layer2": "守って淡泊な展開に持ち込めば、最強の“個”が最後に勝つ——だから早駆け・人数掛け・捨て駒で“レースを壊す”しかない、という発想。マッズ・ペデルセンを擁する同チームの2027クラシック戦略の核心で、昨季のUCIポイント経済の議論（トップ10量産 vs 勝利至上）とも通じる。",
+        "sources": [
+          {
+            "t": "Domestique",
+            "u": "https://www.domestiquecycling.com/en/news/we-have-to-dare-to-lose-niermann-on-how-lidl-trek-can-take-on-pogacar/",
+            "d": "2026-12-02"
+          }
+        ],
+        "status": "確定＝ニーアマンの発言内容"
+      },
+      {
+        "id": "20261203-deicer",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/6EfQHYr7UsHM2JL3DMczgZ-1440-80.jpg",
+        "headline": "【パーツ・冬の実戦／昨日12/2】雪のクロスと戦うメカニックの知恵——『フレームが氷で詰まる前に凍結防止剤を吹く』、氷点下W杯のピット技術",
+        "layer1": "直近の雪・氷点下のシクロクロスW杯（オストラヴァ、ターボル）で、プロのメカニックはどう機材を守ったか。サイクリングニュースの取材に『フレームが氷で詰まるのを防ぐため凍結防止剤（デアイサー）を吹く』と明かした。",
+        "layer2": "雪は泥以上に厄介で、湿った雪がフレーム・ドライブトレイン・ペダルに凍りつき、重量増と変速不能を招く。現場はデアイサーやシリコン、調理用スプレーで“雪が付かない表面”を作るのが定番。ただしリムやブレーキ面に油性を吹くのは厳禁（制動が死ぬ）。冬の屋外ライドにも応用できる知恵だ。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/we-spray-de-icer-to-prevent-the-frame-clogging-with-ice-a-pro-cyclocross-mechanic-on-fighting-the-freeze-at-recent-world-cup-races/",
+            "d": "2026-12-02"
+          }
+        ],
+        "status": "確定＝メカニックの証言・一般的な冬季整備則"
+      },
+      {
+        "id": "20261203-nike-gravel",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/SVRABahQmficF4SEPqJRQk-2560-80.png",
+        "headline": "【経営メモ・市場／昨日12/2・グラベル商業化】ナイキが本格参入『Nike Gravel Collective』——ヴィスマ“第4のチーム”、ロット勢もグラベル注視",
+        "layer1": "スポーツ最大手ナイキが2027年、ヴィスマと組んでグラベル専門チーム『Nike Gravel Collective』を立ち上げるとプラッヘ代表が認めた。当面は北米グラベル・サーキットを小規模に走る。さらにロット・アンテルマルシェもグラベル参入を検討と報じられ、WorldTour勢の“グラベル詣で”が加速している。",
+        "layer2": "ヴィスマにとってWT・女子WT・育成に続く4チーム目。ナイキは2025ツールからカジュアルウェアを供給し、2027ロードジャージにもロゴが載る。選手はアンバウンド覇者ハネル、ペラウ、ファンフーフらが取り沙汰され、バンアールトやフォスも“ロードジャージで”参戦の可能性。機材はポン傘下のサーヴェロ／キャノンデール。正式発表は12/17のメディアデー。グラベルは“売れる市場”として定着——うちのグラベル対応ホイール（GOOSYNN／CRW）には追い風だ。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/nike-to-sponsor-gravel-cycling-team-in-2027-as-next-step-in-collaboration-with-visma-lease-a-bike/",
+            "d": "2026-12-02"
+          },
+          {
+            "t": "Domestique",
+            "u": "https://www.domestiquecycling.com/en/news/first-names-linked-to-vismas-gravel-team-as-lotto-intermarche-also-eyes-a-move-into-gravel/",
+            "d": "2026-12-02"
+          }
+        ],
+        "status": "確定＝ナイキ参入・チーム名・プラッヘ発言／曖昧＝選手名（うわさ段階）"
+      },
+      {
+        "id": "20261203-2035worlds-japan",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://domestique-cycling.b-cdn.net/production/2025/Worlds/CORVOS_00038422-192.jpg?width=1800&height=945&quality=75&crop=2000%2C1050%2C0%2C141",
+        "headline": "【経営メモ・市場／昨日12/1・日本招致】2035年“統合”世界選、日本・中国・スイスが名乗り——日本は複数都市案、1990宇都宮以来2度目へ",
+        "layer1": "全種目を1大会に集約するUCI統合世界選手権の2035年開催地を巡り、スイス（アイグル）が正式に立候補、中国（北京・門頭溝区）が関心を示し、日本も複数都市による開催案を準備していることが明らかになった。",
+        "layer2": "日本開催が実現すれば1990年宇都宮以来2度目。決定はUCIが2028年10月、最終立候補は2027年12月締切という長丁場だ。ロード・トラック・MTB・BMX等を束ねる“メガ世界選”の国内開催は、競技人口・来場需要・機材市場に中長期で効くイベント——数年先だが、国内の自転車熱の潮目として押さえておきたい。",
+        "sources": [
+          {
+            "t": "Domestique",
+            "u": "https://www.domestiquecycling.com/en/news/switzerland-joins-china-and-japan-in-bid-to-host-2035-uci-cycling-world-championships/",
+            "d": "2026-12-01"
+          }
+        ],
+        "status": "確定＝スイス正式立候補・中国/日本の動き・決定時期／曖昧＝日本の開催都市"
+      },
+      {
+        "id": "20261203-tour-alps-50",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://domestique-cycling.b-cdn.net/production/2026/Men/Red-Bull-Bora-hansgrohe/CORVOS_00038894-204.jpg?width=1800&height=945&quality=75&crop=6000%2C3150%2C0%2C425",
+        "headline": "【トレンド・カレンダー／昨日12/2・節目】ツアー・オブ・ジ・アルプスが50回目——2027は5日間で累積14,000m、ジロ前哨の“本気の山”",
+        "layer1": "伝統の山岳ステージレース、ツアー・オブ・ジ・アルプスが2027年に50回目の節目を迎える。5日間で累積14,000mという“本気の登り”のコースを発表した。",
+        "layer2": "毎年4月下旬に開催され、ジロ・デ・イタリアの最終調整として総合系エースが集う前哨戦。累積14,000mは1日平均2,800m級で、ジロGC候補の仕上がりを測る格好の舞台になる。来春の見どころとして早くも注目だ。",
+        "sources": [
+          {
+            "t": "Domestique",
+            "u": "https://www.domestiquecycling.com/en/news/tour-of-the-alps-marks-50th-edition-in-2027-with-14-000m-of-climbing-in-five-days/",
+            "d": "2026-12-02"
+          }
+        ],
+        "status": "確定＝50回目・2027開催・累積14,000m/5日間"
+      },
+      {
+        "id": "20261203-helmet-beginner",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://domestique-cycling.b-cdn.net/production/Group-235_2026-12-01-084739_tdgt.png?width=1800&height=945&quality=75&crop=1600%2C840%2C0%2C30",
+        "headline": "【初中級・自己防衛／フレタンの“粉砕ヘルメット”に乗せて】強い衝撃を受けたヘルメットは“見た目が無事でも使い捨て”——冬の練習落車で外さない3点",
+        "layer1": "プロのフレタンが練習落車でヘルメットを粉々にした一件（本日の別カード）は、初中級にも重い教訓。『一度強打したヘルメットは即交換』が鉄則だ。",
+        "layer2": "①衝撃を受けたヘルメットは外見が無事でも内部の発泡材（EPS）が潰れて保護力を失う＝必ず交換。②路面が冷えて滑りやすい冬は、下りと交差点で“攻めない”。手がかじかむ前にこまめにブレーキを握り直す。③製造から約5年を目安に、経年劣化でも交換。頭は安い投資で守れる。",
+        "sources": [
+          {
+            "t": "Domestique（フレタン落車）",
+            "u": "https://www.domestiquecycling.com/en/news/my-helmet-broke-into-pieces-milan-fretin-suffers-nasty-training-crash/",
+            "d": "2026-12-01"
+          }
+        ],
+        "status": "確定＝ヘルメット交換の一般則／きっかけは昨日12/1の実例"
+      },
+      {
+        "id": "20261203-gravel-wheels",
+        "genre": "wheel",
+        "genreLabel": "WHEEL",
+        "genreJa": "ホイール",
+        "hot": false,
+        "image": "https://usercontent.one/wp/www.velofanatics.com/wp-content/uploads/2025/12/best-chinese-carbon-road-bike-wheels-2026-800x800.png?media=1794213040",
+        "headline": "【ホイール・市場／グラベル参入ラッシュに乗せて】“1台で全部”時代、初めてのグラベルホイールは何を見るか——中華カーボンの現実解",
+        "layer1": "ナイキ・ヴィスマら大手のグラベル参入が相次ぎ（昨日12/2）、グラベルは“売れる市場”として定着。初めてのグラベル用カーボンホイール選びの勘所を整理した。",
+        "layer2": "①内幅は23〜25mmが主流、40〜50mm幅タイヤを“電球型”に広げず安定させる。②フックレス対応かと最大空気圧の確認（グラベルは低圧運用が肝）。③舗装も走るなら40mm前後のセミディープが万能。中華直販（GOOSYNN／CRW等）は同スペックが半額級だが、保証・補修・駆け込み先という“買った後”の安心まで含めて選ぶのが失敗しないコツだ。",
+        "sources": [
+          {
+            "t": "Domestique（グラベル参入）",
+            "u": "https://www.domestiquecycling.com/en/news/first-names-linked-to-vismas-gravel-team-as-lotto-intermarche-also-eyes-a-move-into-gravel/",
+            "d": "2026-12-02"
+          },
+          {
+            "t": "Velofanatics（中華カーボン比較）",
+            "u": "https://www.velofanatics.com/best-chinese-carbon-wheels-2026/",
+            "d": "2025-12"
+          }
+        ],
+        "status": "確定＝きっかけのグラベル参入報道／選び方は一般則＋中華カーボン比較に基づく"
+      },
+      {
+        "id": "20261203-piganzoli",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://domestique-cycling.b-cdn.net/production/2026/CORVOS_00039086-045.jpg?width=1800&height=945&quality=75&crop=2000%2C1050%2C0%2C141",
+        "headline": "【レース・人間ドラマ／昨日12/2・若き後継】ピガンツォーリ『もう耐え抜く気力がなかった』——ヴィンゲゴー離脱が突きつけた重圧、2027ジロの“次の顔”へ",
+        "layer1": "ヴィスマの若きイタリア人ダヴィデ・ピガンツォーリが、今季ツールでのヴィンゲゴーの落車・離脱が自分に与えた衝撃を吐露した——『エースを失い、もう耐え抜いて走り続ける気力がなかった』。",
+        "layer2": "守る対象（総合エース）が消えると、アシストの心まで折れる——集団スポーツの機微だ。もしヴィンゲゴーが2027ジロの防衛を見送れば、ピガンツォーリが初のグランツール・リーダーに立つ可能性があり、この述懐は“次の顔”としての成長痛でもある。",
+        "sources": [
+          {
+            "t": "Domestique",
+            "u": "https://www.domestiquecycling.com/en/news/i-didnt-have-the-head-to-continue-to-suffer-piganzoli-recalls-impact-of-vingegaards-tour-exit/",
+            "d": "2026-12-02"
+          }
+        ],
+        "status": "確定＝本人の述懐／曖昧＝2027ジロの起用（未定）"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。昨日12/1は“人間の生々しさ”が濃い一日——当て逃げへの怒り、亡き若手への追悼オークション、踏切事件の後始末。寒い季節こそ、刺さる物語と実利を両手で。",
     "cards": [
