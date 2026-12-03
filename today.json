@@ -1,154 +1,153 @@
 {
-  "date": "2026-12-03",
-  "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。昨日12/2は『別れと新芽』が同居——17年を走り抜いたクラウスウィクの引退と、育成第一号ドッドの昇格。そして聖地コル・デ・ラテスに撒かれた画鋲が、冬の合宿シーズンに影を落とす。寒い季節こそ、刺さる物語と実利を両手で。",
+  "date": "2026-12-04",
+  "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。業界に巨星墜つ——シマノ会長兼CEO 島野容三氏が78歳で逝去。『世界一の部品メーカー』を築いた一時代の節目です。一方でナイキがワールドツアーにさらに食い込み、ツールは『最優秀フランス人賞』を新設、中華カーボンの底値は今日明日で店じまい。訃報に手を合わせつつ、市場の潮目もしっかり掴む一日に。",
   "cards": [
     {
-      "id": "20261203-collderates",
-      "genre": "trend", "genreLabel": "TREND", "genreJa": "トレンド", "hot": true,
-      "image": "https://cdn.road.cc/wp-content/uploads/2026/12/Pins-and-anti-cycling-graffiti-left-on-Coll-de-Rates.png",
-      "headline": "【🔥今日の一本・トレンド／X起点・昨日12/2】プロ合宿のメッカ『コル・デ・ラテス』に画鋲と『Cyclists go home』——冬の訓練地コスタ・ブランカで高まる反サイクリスト感情",
-      "layer1": "ポガチャルのStravaレコードで一躍“聖地”化したスペイン・カルペ近郊の登坂『コル・デ・ラテス』に、画鋲（タック）と『Cyclists go home（サイクリストは帰れ）』の路面落書きが見つかったとSNSで拡散。冬の合宿シーズン直前のタイミングだ。",
-      "layer2": "発信源はウクライナ人インフルエンサーのシチェルビナや元プロのオヴェットのSNS投稿＝噂レベル。ただし今年2月にも地元メディアΆ Puntが同じ登坂でのタック被害を報じており、火種は本物。地元カルペ市長モリネスは『住民はうんざりしているが、これは解決策ではない』と苦言し、市は『一つの道、一つの敬意』キャンペーンで対立緩和を図る。冬にスペイン遠征する日本のローディーにも他人事ではない。",
+      "id": "20261204-yozo-shimano",
+      "genre": "market", "genreLabel": "MARKET", "genreJa": "国内市場", "hot": true,
+      "image": "https://cdn.mos.cms.futurecdn.net/itcAfrNmwENLRdr8hwijSN.jpg",
+      "headline": "【🔥今日の一本・市場／昨日12/1訃報】シマノ会長兼CEO 島野容三氏が78歳で死去——創業者の孫、MTB市場を切り拓き『世界一の部品メーカー』へ導いた",
+      "layer1": "シマノは12/2、代表取締役会長兼CEOの島野容三（ようぞう）氏が12/1に78歳で亡くなったと発表した。創業者・島野庄三郎の孫で、1974年入社、2001年に5代目社長、2021年3月から会長兼CEO。通夜・葬儀は近親者のみで営み、弔問・香典・供花・弔電は辞退、後日あらためてお別れの会を予定するという。",
+      "layer2": "容三氏の在任期は、シマノが『世界一の自転車部品メーカー』に登り詰めた時代とそのまま重なる。1980年代前半には自らMTB用機材の開発・販促に関わり、1982年にデオーレXTを投入——完成車メーカーが『シマノを指名する』信頼の礎を築いた。近年ロードでは米SRAMの台頭で勢いが落ちたとされるが、それでも2026年を通じて男女ワールドツアーの約半数がシマノ製コンポを使い続けた。※社長職は2021年に甥の島野泰三氏へ継承済みで、経営の屋台骨は揺るがない。",
       "sources": [
-        { "t": "Escape Collective", "u": "https://escapecollective.com/cyclists-go-home-graffiti-and-tacks-reportedly-found-on-coll-de-rates-ahead-of-offseason-training-camps/", "d": "2026-12-02" },
-        { "t": "road.cc", "u": "https://road.cc/news/drawing-pins-and-cyclists-go-home-graffiti-spotted-on-popular-pro-cycling-training-climb-in-spain", "d": "2026-12-02" },
-        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/news/", "d": "2026-12-02" }
+        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/cycling-tech-components/shimano-announce-the-death-of-their-chairman-and-ceo-yozo-shimano/", "d": "2026-12-02" },
+        { "t": "Bicycle Retailer", "u": "https://www.bicycleretailer.com/industry-news/2026/12/02/shimano-chairman-and-ceo-yozo-shimano-passes-away", "d": "2026-12-02" }
       ],
-      "status": "曖昧＝SNS起点の目撃情報（※一部要裏取り）／確定＝市の対応・過去のタック被害報道は複数メディアで確認"
+      "status": "確定＝訃報・経歴・役職はシマノ公式発表に基づき2媒体が一致／曖昧＝死去日は各社が『12/1』と記載（公式文面は追悼が中心）"
     },
     {
-      "id": "20261203-kruijswijk",
-      "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
-      "image": "https://domestique-cycling.b-cdn.net/production/CORVOS_00038913-129.jpg?width=1800&height=945&quality=75&crop=2000%2C1050%2C0%2C0",
-      "headline": "【レース・人間ドラマ／昨日12/2・17年の幕】スティーブン・クラウスウィクが引退——ヴィスマが『我々の文化の守護者』と惜別、2010年から同じ“家”で走り続けた一徹",
-      "layer1": "ヴィスマ（旧ラボバンク〜ユンボ系）に2010年のプロ入りから17年在籍したオランダの名アシスト、スティーブン・クラウスウィクが2026年限りで現役を終えた。チームは『チームの今を築いてくれた』『我々の文化の守護者』と異例の長文で惜別した。",
-      "layer2": "ハイライトは2016年ジロ総合首位（マリアローザ）で第19ステージの落車の末に4位、2019年ツール3位。晩年はログリッチ、S.イェーツ、ヴィンゲゴーのグランツール制覇を支える屈指の山岳アシストに徹した。最後のブエルタでもクスの総合5位浮上を助け、チームは自己最多の7勝。本人は『同じ環境・同じチームでずっと走れたのは稀なこと』と誇った。",
-      "sources": [
-        { "t": "Domestique", "u": "https://www.domestiquecycling.com/en/news/visma-pay-emotional-tribute-to-steven-kruijswijk-as-17-year-association-comes-to-an-end-guardian-of-our-culture/", "d": "2026-12-02" }
-      ],
-      "status": "確定＝引退・在籍17年・主要戦績（2016ジロ4位/2019ツール3位）"
-    },
-    {
-      "id": "20261203-fretin-crash",
-      "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
-      "image": "https://domestique-cycling.b-cdn.net/production/Group-235_2026-12-01-084739_tdgt.png?width=1800&height=945&quality=75&crop=1600%2C840%2C0%2C30",
-      "headline": "【レース・人間ドラマ／昨日12/1・練習落車】ミラン・フレタンが練習中に激しく落車——『ヘルメットが粉々に砕けた』、歯3本折損・10針・頭部外傷",
-      "layer1": "ベルギーのスプリンター、ミラン・フレタンが練習ライド中に激しく落車。歯を3本折り、10針を縫い、頭部外傷を負った。本人は『ヘルメットが粉々に砕けた』と報告した。",
-      "layer2": "オフの練習でも、一度の衝突で頭部に致命的な衝撃が及ぶことを示す生々しい一件。ヘルメットは“砕けて役目を果たした”わけで、強い衝撃を受けたヘルメットは外見が無事でも必ず交換が鉄則（内部の発泡材は一度潰れると復元しない）。復帰時期は現時点で不明。",
-      "sources": [
-        { "t": "Domestique", "u": "https://www.domestiquecycling.com/en/news/my-helmet-broke-into-pieces-milan-fretin-suffers-nasty-training-crash/", "d": "2026-12-01" }
-      ],
-      "status": "確定＝本人発表の負傷（歯3本・10針・頭部外傷・ヘルメット粉砕）／曖昧＝復帰時期"
-    },
-    {
-      "id": "20261203-mattie-dodd",
-      "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
-      "image": "https://domestique-cycling.b-cdn.net/production/CORVOS_00039404-091.jpg?width=1800&height=945&quality=75&crop=2000%2C1050%2C0%2C141",
-      "headline": "【レース・新世代／昨日12/2・育成初昇格】ネットカンパニー・イネオス育成から初のWorldTour昇格、22歳マティ・ドッド——G.トーマス『彼のレースの“読み”が際立っていた』",
-      "layer1": "2026年に発足したネットカンパニー・イネオス・レーシングアカデミーから、22歳の英国人マティ・ドッドが2027年にWorldTour本隊へ昇格。同アカデミー出身で“そのまま本隊に”上がる初のケースとなった。",
-      "layer2": "ドッドは今季ロンド・ド・リザール第4ステージで初勝利、ジロ・ネクストジェンで山岳賞、英国選手権ではエリートで5位と急成長。レース部長ジェラント・トーマスは『ナショナルズとベビージロで見たが、数字だけでなくレースの読みが際立っていた』と評価。中堅の流出（シュミット→NSN等）で再建を進めるチームの“内製”第一号だ。",
-      "sources": [
-        { "t": "Domestique", "u": "https://www.domestiquecycling.com/en/news/netcompany-ineos-racing-academy-produces-first-worldtour-graduate-as-mattie-dodd-earns-promotion/", "d": "2026-12-02" }
-      ],
-      "status": "確定＝2027本隊昇格・今季戦績・T.部長のコメント"
-    },
-    {
-      "id": "20261203-lidltrek-dare",
-      "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
-      "image": "https://domestique-cycling.b-cdn.net/production/2025/Tour-de-France/CORVOS_00038116-024.jpg?width=1800&height=945&quality=75&crop=2000%2C1050%2C0%2C141",
-      "headline": "【レース・戦術／昨日12/2・包囲網】リドル・トレックのニーアマン『負けることを恐れるな』——ポガチャルら絶対王者を倒す唯一の道は“捨て身”",
-      "layer1": "リドル・トレックのスポーツ統括グリシャ・ニーアマンが、ポガチャルらクラシックの絶対的強者を倒すには『負けを恐れず、結果を犠牲にしてでも仕掛ける』ほかないと明言した。",
-      "layer2": "守って淡泊な展開に持ち込めば、最強の“個”が最後に勝つ——だから早駆け・人数掛け・捨て駒で“レースを壊す”しかない、という発想。マッズ・ペデルセンを擁する同チームの2027クラシック戦略の核心で、昨季のUCIポイント経済の議論（トップ10量産 vs 勝利至上）とも通じる。",
-      "sources": [
-        { "t": "Domestique", "u": "https://www.domestiquecycling.com/en/news/we-have-to-dare-to-lose-niermann-on-how-lidl-trek-can-take-on-pogacar/", "d": "2026-12-02" }
-      ],
-      "status": "確定＝ニーアマンの発言内容"
-    },
-    {
-      "id": "20261203-deicer",
+      "id": "20261204-lauf-bcr",
       "genre": "parts", "genreLabel": "PARTS", "genreJa": "パーツ", "hot": false,
-      "image": "https://cdn.mos.cms.futurecdn.net/6EfQHYr7UsHM2JL3DMczgZ-1440-80.jpg",
-      "headline": "【パーツ・冬の実戦／昨日12/2】雪のクロスと戦うメカニックの知恵——『フレームが氷で詰まる前に凍結防止剤を吹く』、氷点下W杯のピット技術",
-      "layer1": "直近の雪・氷点下のシクロクロスW杯（オストラヴァ、ターボル）で、プロのメカニックはどう機材を守ったか。サイクリングニュースの取材に『フレームが氷で詰まるのを防ぐため凍結防止剤（デアイサー）を吹く』と明かした。",
-      "layer2": "雪は泥以上に厄介で、湿った雪がフレーム・ドライブトレイン・ペダルに凍りつき、重量増と変速不能を招く。現場はデアイサーやシリコン、調理用スプレーで“雪が付かない表面”を作るのが定番。ただしリムやブレーキ面に油性を吹くのは厳禁（制動が死ぬ）。冬の屋外ライドにも応用できる知恵だ。",
+      "image": "https://cdn.mos.cms.futurecdn.net/CJrgFYgLLLwkbKNEsYwFrS.jpg",
+      "headline": "【パーツ・機材最前線／昨日12/3発表】ラウフが初のエアロロード『BC-R』——Cervélo S5比で『ライダー無し最大約9W速い』、40mmタイヤ対応・ブレーキホース外装、発売は2027年",
+      "layer1": "アイスランド発のラウフが2年かけて開発した初のエアロロード『BC-R』（Boundary Condition - Road）を12/3公開。ZippとSRAMと組みインディアナポリスのARCで風洞テストし、Cervélo S5をベンチマークに『ライダー無しで最大約9W速い』と主張した。",
+      "layer2": "注目は『40mmタイヤクリアランス』（エアロロードとしては最大級）と、ヘッドセット内ではなく『外装』でブレーキホースを通す前まわり——整備性が上がり、スタック/リーチ調整も楽になる。ヘッドチューブ角は2枚のシムで調整可、味付けは『モダンクラシック』と自称。価格・BB規格・詳細ジオメトリは後日発表で、発売は2027年。※エアロ数値はメーカー公称で第三者検証は未。",
       "sources": [
-        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/pro-cycling/racing/we-spray-de-icer-to-prevent-the-frame-clogging-with-ice-a-pro-cyclocross-mechanic-on-fighting-the-freeze-at-recent-world-cup-races/", "d": "2026-12-02" }
+        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/bikes/road/lauf-enters-the-aero-scene-with-a-surprise-race-bike-cervelo-s5-beating-wind-tunnel-results-40mm-tyre-clearance-and-external-brake-hose-routing/", "d": "2026-12-03" }
       ],
-      "status": "確定＝メカニックの証言・一般的な冬季整備則"
+      "status": "確定＝発表・仕様・発売時期（2027年）／曖昧＝『S5比9W速い』はメーカー公称"
     },
     {
-      "id": "20261203-nike-gravel",
+      "id": "20261204-nike-unox",
       "genre": "market", "genreLabel": "MARKET", "genreJa": "国内市場", "hot": false,
-      "image": "https://cdn.mos.cms.futurecdn.net/SVRABahQmficF4SEPqJRQk-2560-80.png",
-      "headline": "【経営メモ・市場／昨日12/2・グラベル商業化】ナイキが本格参入『Nike Gravel Collective』——ヴィスマ“第4のチーム”、ロット勢もグラベル注視",
-      "layer1": "スポーツ最大手ナイキが2027年、ヴィスマと組んでグラベル専門チーム『Nike Gravel Collective』を立ち上げるとプラッヘ代表が認めた。当面は北米グラベル・サーキットを小規模に走る。さらにロット・アンテルマルシェもグラベル参入を検討と報じられ、WorldTour勢の“グラベル詣で”が加速している。",
-      "layer2": "ヴィスマにとってWT・女子WT・育成に続く4チーム目。ナイキは2025ツールからカジュアルウェアを供給し、2027ロードジャージにもロゴが載る。選手はアンバウンド覇者ハネル、ペラウ、ファンフーフらが取り沙汰され、バンアールトやフォスも“ロードジャージで”参戦の可能性。機材はポン傘下のサーヴェロ／キャノンデール。正式発表は12/17のメディアデー。グラベルは“売れる市場”として定着——うちのグラベル対応ホイール（GOOSYNN／CRW）には追い風だ。",
+      "image": "https://cdn.mos.cms.futurecdn.net/UmsmfgovBTKnsHrYyA7eAL.png",
+      "headline": "【経営メモ・市場／昨日12/3・ナイキの攻勢】ナイキがワールドツアー『ウノエックス』にも参入——2027年ジャージにスウッシュ、ウェア・シューズ・グローブまで供給",
+      "layer1": "ナイキ・サイクリングが2027年からノルウェーのワールドツアー『ウノエックス・モビリティ』と提携。レースジャージにスウッシュが入り、男女両チームにレースウェア・トレーニング/オフバイク衣料・フットウェア・グローブを供給する。シューズ/ウェアのNimblも加わる。ウノエックスがタイトルスポンサーになって10年の節目の一手。",
+      "layer2": "これは先週報じられたヴィスマ・リースアバイクとのグラベルチーム（『Nike Gravel Collective』か）に続く“第2の布石”で、2027年はヴィスマのジャージにもナイキロゴが入る見込み。狙いはまず『準備・回復・バイクを降りてからの生活』から。GMフソフト『ナイキはアスリートと、最高峰で戦うのに何が要るかを理解している』。マサル視点では、ブランド力の強いアパレルが流入すると国内でも“見られ方”の基準が一段上がる＝装備提案の物差しが変わる。",
       "sources": [
-        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/pro-cycling/racing/nike-to-sponsor-gravel-cycling-team-in-2027-as-next-step-in-collaboration-with-visma-lease-a-bike/", "d": "2026-12-02" },
-        { "t": "Domestique", "u": "https://www.domestiquecycling.com/en/news/first-names-linked-to-vismas-gravel-team-as-lotto-intermarche-also-eyes-a-move-into-gravel/", "d": "2026-12-02" }
+        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/nike-cycling-joins-up-with-another-worldtour-team-for-2027-as-uno-x-mobility-reveal-new-partnership-and-race-kits/", "d": "2026-12-03" },
+        { "t": "Cycling Weekly", "u": "https://www.cyclingweekly.com/products/nike-cycling-partners-with-uno-x-mobility-for-2027-growing-its-presence-in-the-worldtour", "d": "2026-12-03" }
       ],
-      "status": "確定＝ナイキ参入・チーム名・プラッヘ発言／曖昧＝選手名（うわさ段階）"
+      "status": "確定＝提携・供給範囲・開始年（2027）"
     },
     {
-      "id": "20261203-2035worlds-japan",
-      "genre": "market", "genreLabel": "MARKET", "genreJa": "国内市場", "hot": false,
-      "image": "https://domestique-cycling.b-cdn.net/production/2025/Worlds/CORVOS_00038422-192.jpg?width=1800&height=945&quality=75&crop=2000%2C1050%2C0%2C141",
-      "headline": "【経営メモ・市場／昨日12/1・日本招致】2035年“統合”世界選、日本・中国・スイスが名乗り——日本は複数都市案、1990宇都宮以来2度目へ",
-      "layer1": "全種目を1大会に集約するUCI統合世界選手権の2035年開催地を巡り、スイス（アイグル）が正式に立候補、中国（北京・門頭溝区）が関心を示し、日本も複数都市による開催案を準備していることが明らかになった。",
-      "layer2": "日本開催が実現すれば1990年宇都宮以来2度目。決定はUCIが2028年10月、最終立候補は2027年12月締切という長丁場だ。ロード・トラック・MTB・BMX等を束ねる“メガ世界選”の国内開催は、競技人口・来場需要・機材市場に中長期で効くイベント——数年先だが、国内の自転車熱の潮目として押さえておきたい。",
-      "sources": [
-        { "t": "Domestique", "u": "https://www.domestiquecycling.com/en/news/switzerland-joins-china-and-japan-in-bid-to-host-2035-uci-cycling-world-championships/", "d": "2026-12-01" }
-      ],
-      "status": "確定＝スイス正式立候補・中国/日本の動き・決定時期／曖昧＝日本の開催都市"
-    },
-    {
-      "id": "20261203-tour-alps-50",
-      "genre": "trend", "genreLabel": "TREND", "genreJa": "トレンド", "hot": false,
-      "image": "https://domestique-cycling.b-cdn.net/production/2026/Men/Red-Bull-Bora-hansgrohe/CORVOS_00038894-204.jpg?width=1800&height=945&quality=75&crop=6000%2C3150%2C0%2C425",
-      "headline": "【トレンド・カレンダー／昨日12/2・節目】ツアー・オブ・ジ・アルプスが50回目——2027は5日間で累積14,000m、ジロ前哨の“本気の山”",
-      "layer1": "伝統の山岳ステージレース、ツアー・オブ・ジ・アルプスが2027年に50回目の節目を迎える。5日間で累積14,000mという“本気の登り”のコースを発表した。",
-      "layer2": "毎年4月下旬に開催され、ジロ・デ・イタリアの最終調整として総合系エースが集う前哨戦。累積14,000mは1日平均2,800m級で、ジロGC候補の仕上がりを測る格好の舞台になる。来春の見どころとして早くも注目だ。",
-      "sources": [
-        { "t": "Domestique", "u": "https://www.domestiquecycling.com/en/news/tour-of-the-alps-marks-50th-edition-in-2027-with-14-000m-of-climbing-in-five-days/", "d": "2026-12-02" }
-      ],
-      "status": "確定＝50回目・2027開催・累積14,000m/5日間"
-    },
-    {
-      "id": "20261203-helmet-beginner",
-      "genre": "beginner", "genreLabel": "BEGINNER", "genreJa": "初中級", "hot": false,
-      "image": "https://domestique-cycling.b-cdn.net/production/Group-235_2026-12-01-084739_tdgt.png?width=1800&height=945&quality=75&crop=1600%2C840%2C0%2C30",
-      "headline": "【初中級・自己防衛／フレタンの“粉砕ヘルメット”に乗せて】強い衝撃を受けたヘルメットは“見た目が無事でも使い捨て”——冬の練習落車で外さない3点",
-      "layer1": "プロのフレタンが練習落車でヘルメットを粉々にした一件（本日の別カード）は、初中級にも重い教訓。『一度強打したヘルメットは即交換』が鉄則だ。",
-      "layer2": "①衝撃を受けたヘルメットは外見が無事でも内部の発泡材（EPS）が潰れて保護力を失う＝必ず交換。②路面が冷えて滑りやすい冬は、下りと交差点で“攻めない”。手がかじかむ前にこまめにブレーキを握り直す。③製造から約5年を目安に、経年劣化でも交換。頭は安い投資で守れる。",
-      "sources": [
-        { "t": "Domestique（フレタン落車）", "u": "https://www.domestiquecycling.com/en/news/my-helmet-broke-into-pieces-milan-fretin-suffers-nasty-training-crash/", "d": "2026-12-01" }
-      ],
-      "status": "確定＝ヘルメット交換の一般則／きっかけは昨日12/1の実例"
-    },
-    {
-      "id": "20261203-gravel-wheels",
-      "genre": "wheel", "genreLabel": "WHEEL", "genreJa": "ホイール", "hot": false,
-      "image": "https://usercontent.one/wp/www.velofanatics.com/wp-content/uploads/2025/12/best-chinese-carbon-road-bike-wheels-2026-800x800.png?media=1794213040",
-      "headline": "【ホイール・市場／グラベル参入ラッシュに乗せて】“1台で全部”時代、初めてのグラベルホイールは何を見るか——中華カーボンの現実解",
-      "layer1": "ナイキ・ヴィスマら大手のグラベル参入が相次ぎ（昨日12/2）、グラベルは“売れる市場”として定着。初めてのグラベル用カーボンホイール選びの勘所を整理した。",
-      "layer2": "①内幅は23〜25mmが主流、40〜50mm幅タイヤを“電球型”に広げず安定させる。②フックレス対応かと最大空気圧の確認（グラベルは低圧運用が肝）。③舗装も走るなら40mm前後のセミディープが万能。中華直販（GOOSYNN／CRW等）は同スペックが半額級だが、保証・補修・駆け込み先という“買った後”の安心まで含めて選ぶのが失敗しないコツだ。",
-      "sources": [
-        { "t": "Domestique（グラベル参入）", "u": "https://www.domestiquecycling.com/en/news/first-names-linked-to-vismas-gravel-team-as-lotto-intermarche-also-eyes-a-move-into-gravel/", "d": "2026-12-02" },
-        { "t": "Velofanatics（中華カーボン比較）", "u": "https://www.velofanatics.com/best-chinese-carbon-wheels-2026/", "d": "2025-12" }
-      ],
-      "status": "確定＝きっかけのグラベル参入報道／選び方は一般則＋中華カーボン比較に基づく"
-    },
-    {
-      "id": "20261203-piganzoli",
+      "id": "20261204-tdf-frenchaward",
       "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
-      "image": "https://domestique-cycling.b-cdn.net/production/2026/CORVOS_00039086-045.jpg?width=1800&height=945&quality=75&crop=2000%2C1050%2C0%2C141",
-      "headline": "【レース・人間ドラマ／昨日12/2・若き後継】ピガンツォーリ『もう耐え抜く気力がなかった』——ヴィンゲゴー離脱が突きつけた重圧、2027ジロの“次の顔”へ",
-      "layer1": "ヴィスマの若きイタリア人ダヴィデ・ピガンツォーリが、今季ツールでのヴィンゲゴーの落車・離脱が自分に与えた衝撃を吐露した——『エースを失い、もう耐え抜いて走り続ける気力がなかった』。",
-      "layer2": "守る対象（総合エース）が消えると、アシストの心まで折れる——集団スポーツの機微だ。もしヴィンゲゴーが2027ジロの防衛を見送れば、ピガンツォーリが初のグランツール・リーダーに立つ可能性があり、この述懐は“次の顔”としての成長痛でもある。",
+      "image": "https://cdn.mos.cms.futurecdn.net/xbj9LTgq5Hb4THp2Tw5EVM.jpg",
+      "headline": "【レース・新制度／昨日12/3発表】ツール・ド・フランス、2027年から『最優秀フランス人賞』新設——各ステージ1着のフランス人をトロフィー表彰、男女とも",
+      "layer1": "ツール主催ASOが、2027年のツール・ド・フランスとツール・ド・フランス・ファム（avec Zwift）で『最優秀フランス人賞』を新設すると発表。各ステージでゴールを最初に通過したフランス人選手を、表彰式でトロフィー表彰する（ジャージは無し、スポンサーはKrys）。",
+      "layer2": "背景にあるのは“本国の渇き”——男子ツールはイノー（1985）以来フランス人の総合優勝が無く、2026年は1ステージもフランス人が勝てなかった。それでも沿道観客の多数派は依然フランス人で、国際化し続ける集団の中で地元の熱を保ちたい狙い。プリュドム大会ディレクター『沿道は極めて国際的な観客層で、集団自体もますます国際化している』。クライマーも逃げ屋もスプリンターも拾える“日替わりの主役”装置だ。",
       "sources": [
-        { "t": "Domestique", "u": "https://www.domestiquecycling.com/en/news/i-didnt-have-the-head-to-continue-to-suffer-piganzoli-recalls-impact-of-vingegaards-tour-exit/", "d": "2026-12-02" }
+        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/pro-cycling/racing/tour-de-france-and-tour-de-france-femmes-introduce-new-award-for-best-french-rider/", "d": "2026-12-03" }
       ],
-      "status": "確定＝本人の述懐／曖昧＝2027ジロの起用（未定）"
+      "status": "確定＝制度内容・開始年"
+    },
+    {
+      "id": "20261204-dwars-mvdp",
+      "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
+      "image": "https://cdn.mos.cms.futurecdn.net/WgX7Xx8fRpoBEoy6JbASNJ.jpg",
+      "headline": "【レース・名誉／昨日12/2】ドワースドール・フラーンデレンが“最多勝者”の名を石畳に——2027年、ワレヘムの石畳区間に新標識、ファンデルポールかランパールトか",
+      "layer1": "春の北のクラシック『ドワースドール・フラーンデレン』が2027年、最終周回で2度通過するワレヘム・Herlegemstraatの150mの石畳区間に、大会最多勝者の名を冠した標識を設置すると発表した。",
+      "layer2": "候補はMvdP（2019・2022優勝）とイヴ・ランパールト（2017・2018優勝）——どちらも2027年に勝てば通算3勝で単独最多となり、その名が刻まれる。主催ディレクターのデレシーはSporzaに『ストラーデ・ビアンケから着想を得た』と——カンチェラーラとポガチャルの名を砂利区間に冠した例に倣う形だ。レースに“物語の地名”を足していく流れ。",
+      "sources": [
+        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/pro-cycling/racing/mathieu-van-der-poel-road-dwars-door-vlaanderen-organisers-to-name-cobbled-sector-after-record-holder-in-2027/", "d": "2026-12-02" }
+      ],
+      "status": "確定＝設置計画・区間／曖昧＝誰の名になるかは2027年の結果次第"
+    },
+    {
+      "id": "20261204-shmidt-nsn",
+      "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
+      "image": "https://cdn.mos.cms.futurecdn.net/TA7hWVNdv9AwaECNFr4AWn.jpg",
+      "headline": "【レース・移籍／昨日12/2】全米TT王者アルテム・シュミット（22）がネットカンパニー・イネオスを離れNSNへ——『彼らは時間切れだった』、攻めの走りを求めて",
+      "layer1": "22歳の全米TTチャンピオン、アルテム・シュミット（米）が、ネットカンパニー・イネオスを2年で離れ、2027年発足のスイス系ワールドツアー『NSN』へ移籍。春にNSNから誘われ、イネオスにも他チームと話していると礼儀として伝えたが、交渉が長引く間に『イネオスは（対抗する）時間が尽きた』という。",
+      "layer2": "シュミットはイネオスの序列の中で『序盤に出番が少なかった』ことも理由に挙げ、NSNの『前に出て攻める』スタイルに惹かれたと語る。終盤のフリーロールと、TT・ステージレースでの起用を期待。2026年5月にはクラシック・ダンケルクで独走の初プロ勝利を挙げた逸材だ。NSNにはギルマイやログリッチも名を連ねる見込みで、若手にとっては“機会”が移籍を左右する実例になった。",
+      "sources": [
+        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/they-ran-out-of-time-lets-say-why-netcompany-ineos-lost-us-time-trial-champion-artem-shmidt-to-nsn/", "d": "2026-12-02" }
+      ],
+      "status": "確定＝移籍・経歴・本人コメント"
+    },
+    {
+      "id": "20261204-pogacar-bbc",
+      "genre": "trend", "genreLabel": "TREND", "genreJa": "トレンド", "hot": false,
+      "image": "https://cdn.mos.cms.futurecdn.net/UB6susdh97ADN7w3nXnYLV.jpg",
+      "headline": "【トレンド・栄誉／昨日12/3・公開投票】ポガチャルがBBC『世界スポーツ選手賞』の最終候補6人に——一般投票は12/7締切、勝てば1963年アンクティル以来の自転車選手",
+      "layer1": "5度のツール覇者ポガチャルが、BBCスポーツ・パーソナリティ賞の『ワールド・スポーツ・スター』部門の最終候補6人に選ばれた。勝者は一般投票で決まり、授賞式は12/13にBBCで放送される。",
+      "layer2": "対抗はF1王者アントネッリ、フリースタイルスキーのアイリーン・グー、距離スキーのクレボ、フィギュアのアリサ・リウ、マラソン世界記録のサウェ。ポガチャルは2026年にストラーデ、サンレモ・フランドル・リエージュのモニュメント3勝、ツール総合5勝目を挙げた（ブエルタ落車で世界王者防衛は果たせず）。勝てばアンクティル（1963）以来の自転車選手の受賞となる（アームストロングは2003受賞後に剥奪）。※投票締切は本文が12/7朝9時GMT、ページ見出しが12/9と表記ゆれ——BBC公式で要確認。",
+      "sources": [
+        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/tadej-pogacar-nominated-for-bbc-world-sports-star-of-the-year-and-you-can-vote-for-him/", "d": "2026-12-03" }
+      ],
+      "status": "確定＝候補・経歴／曖昧＝投票締切の日付表記ゆれ（12/7か12/9）"
+    },
+    {
+      "id": "20261204-cw-riders",
+      "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
+      "image": "https://cdn.mos.cms.futurecdn.net/DUKoHDx3U4hASQB28kGURP.jpg",
+      "headline": "【レース・年間表彰／昨日12/3】サイクリング・ウィークリー『2026年のライダー』はM・ブレナンとA・モリス——ブレナンは2年連続、ブエルタ初出場で5ステージ勝利",
+      "layer1": "英サイクリング・ウィークリーが2026年の“英国人年間ライダー”にヴィスマのマシュー・ブレナン（男子）と、アンナ・モリス（女子）を選出。ブレナンは年間12勝、グランツール初挑戦のブエルタで5ステージ、ツアー・ダウンアンダーでもステージ、初のフランドル系クラシック（クールネ〜ブリュッセル〜クールネ）を制した。2年連続の受賞だ。",
+      "layer2": "モリスは医学部で学ぶ傍ら自転車を始め、上海のトラック世界選で団体追抜・オムニアム・マディソンの3冠——五輪の持久系3種目を1大会で全勝した初の女子であり、英国ではペンドルトン、ウィギンズに次ぐ3人目の“1大会3金”。ブレナンの元コーチは『ツールのグリーンジャージは確実に射程に入る』と。英国新世代の層の厚さを象徴する顔ぶれ。",
+      "sources": [
+        { "t": "Cycling Weekly", "u": "https://www.cyclingweekly.com/racing/matthew-brennan-and-anna-morris-named-cycling-weekly-riders-of-the-year-for-2026", "d": "2026-12-03" }
+      ],
+      "status": "確定＝選出・今季実績"
+    },
+    {
+      "id": "20261204-strava-brands",
+      "genre": "market", "genreLabel": "MARKET", "genreJa": "国内市場", "hot": false,
+      "image": "https://cdn.mos.cms.futurecdn.net/H3gZuirZ2fHTjCXDgGPksc.jpg",
+      "headline": "【経営メモ・市場／昨日12/2・Stravaブランド調査】グラベルの“1番人気”はキャニオンに交代、ロードはトレックが王座維持——年末レポートが映す買われ方",
+      "layer1": "Stravaの年末『Year in Sport』が、過去12か月のアップロードを基にしたバイクブランド人気を公表。グラベルはキャニオンが昨年5位から一気に首位、スペシャは1位→2位、トレックも1つ順位を落とした。ロードはトレックが首位を維持し、スペシャ2位・ジャイアント3位は前年と変わらず。",
+      "layer2": "調査は55競技・2.5億超ユーザー＋1.2万人アンケートが母数。走行時間の約8割がソロ、グループライドは平均2時間7分でソロ（1時間24分）より5割長く、休憩も約3倍とか。マサル視点：グラベルで“キャニオン流”の直販×高コスパが支持を伸ばした構図は、国内でも『どのブランドを薦め、在庫するか』に直結する。実需の重心がグラベルへ動いている証拠として読める。",
+      "sources": [
+        { "t": "Cycling Weekly", "u": "https://www.cyclingweekly.com/news/canyon-crowned-as-the-new-brand-of-choice-for-gravel-riders-according-to-strava-stats-while-trek-remains-the-most-popular-road-bike", "d": "2026-12-02" }
+      ],
+      "status": "確定＝Strava公表のランキング・数値"
+    },
+    {
+      "id": "20261204-china-carbon-closeout",
+      "genre": "wheel", "genreLabel": "WHEEL", "genreJa": "ホイール", "hot": false,
+      "image": "https://www.winspace.cc/cdn/shop/files/winspace-bf-live-2400x1300.jpg",
+      "headline": "【ホイール・年末実売／“底値”が今日明日で閉店】中華カーボン直販セールの最終局面——ウィンスペースは本日12/4、YOELEOは12/5で区切り、HYPER 3 D45は追加コードで実質約$1,169",
+      "layer1": "中華カーボン直販の年末セールが締切ラッシュの最終局面に。ファーズポーツ/エリートは12/1、スーパーチーム/パーティクルは11/30で既に終了。残るはウィンスペースが本日12/4、YOELEO（NXT/GENが10%オフ＋キャップ進呈）が12/5で区切りを迎える。",
+      "layer2": "実額の目安（海外集計の直販価格）：ウィンスペースのLún HYPER 3 D45は定価$1,499→セール$1,299、追加10%コードで実質約$1,169。HYPER 5（50mm）は$1,699→$1,399→約$1,259。※これは米ドルの海外直販価格で、日本からは送料・関税・保証対応が別途乗る。締切直前でも『表示価格』だけで飛びつかず、総額と補修・保証体制を確認してから——冬に泣かないための鉄則は変わらない。",
+      "sources": [
+        { "t": "Cyclists Hub（2026年末セール集計）", "u": "https://www.cyclistshub.com/chinese-carbon-black-friday-deals", "d": "2026-12" },
+        { "t": "Winspace 公式", "u": "https://www.winspace.cc/", "d": "2026-12" }
+      ],
+      "status": "確定＝締切日・割引率はCyclists Hubの最新集計／曖昧＝日本向けの実質総額は送料・関税で変動（各公式で要確認）"
+    },
+    {
+      "id": "20261204-shimano-beginner",
+      "genre": "beginner", "genreLabel": "BEGINNER", "genreJa": "初中級", "hot": false,
+      "image": "https://cdn.mos.cms.futurecdn.net/BhhPzb94P4ZVkAbpBgUR5.jpg",
+      "headline": "【初中級・コンポ入門／“巨星墜つ”に寄せて】シマノって何がすごいの？——会長逝去のいま、初心者が知る“階級”と『変速が決まって当たり前』という土台",
+      "layer1": "島野容三会長の訃報を機に、あらためて——シマノはいまや自転車部品の世界標準。ロード用コンポは下からClaris／Sora／Tiagra／105／Ultegra／Dura-Aceと“階級”があり、上位ほど軽く・多段で、105以上は電動（Di2）も選べる。初めての1台でも『変速がカチッと決まって当たり前』の土台を作ったのがこの会社だ。",
+      "layer2": "なぜ世界一か——1982年のMTB用デオーレXTに代表されるように、完成車メーカーが『シマノを指名する』信頼と、互換性・アフター網を積み上げて寡占を築いた。近年ロードではSRAM（無線AXS）が台頭して競争は激化し、13速の次期デュラエース『R9300』のリークも続く（※公式未発表）。初中級の実利としては『105以上なら質・耐久・リセールで後悔しにくい』が定説。迷ったら、上の階級の最下位グレードより“下の階級の上位”を選ぶのが堅い。",
+      "sources": [
+        { "t": "Cyclingnews（シマノ訃報）", "u": "https://www.cyclingnews.com/cycling-tech-components/shimano-announce-the-death-of-their-chairman-and-ceo-yozo-shimano/", "d": "2026-12-02" }
+      ],
+      "status": "確定＝コンポ階級・歴史は一般的事実／曖昧＝13速R9300は公式未発表のリーク"
+    },
+    {
+      "id": "20261204-esports-worlds",
+      "genre": "trend", "genreLabel": "TREND", "genreJa": "トレンド", "hot": false,
+      "image": "https://cdn.mos.cms.futurecdn.net/6s5AAJKULT2nFsNrksMcd9.jpg",
+      "headline": "【トレンド・冬の室内／昨日12/3・今週末】eスポーツ世界選がコペンハーゲンで開催——新“ポイント制”2段階フォーマット、賞金総額$60,000、MyWhoosh配信",
+      "layer1": "UCI eスポーツ世界選手権が今週末、コペンハーゲンの新会場BLAST Studiosで開催。今回から『最速タイムではなく総獲得ポイント』で競う2段階フォーマットに刷新され、5周回それぞれで“平坦スプリント or 激坂”を選ぶ分岐が加わった。賞金総額$60,000（男女上位3人で均等配分）、プラットフォームはMyWhooshでYouTube生配信。",
+      "layer2": "連覇中の王者はヨーゾン・オズボーン（独）とメアリーケイト・マッカーシー（NZ）。人間ドラマも濃い——45歳の米クライマー、クリステン・クルチンスキーは2020年の競技開始から6大会連続出場でトップ10入り4回。NY在住の宝飾職人で、ニューイングランドのヒルクライム記録保持者（9月にはグレイロック山で42:40）。『アバターの向こうにいる“本物の人間”に会えるのが醍醐味』と。室内が主戦場になる冬、日本のローラー勢にも刺さる“本気のeレース”だ。",
+      "sources": [
+        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/you-get-to-meet-the-real-humans-behind-the-avatars-us-climber-kristen-kulchinsky-makes-sixth-appearance-at-uci-esports-world-championships/", "d": "2026-12-03" }
+      ],
+      "status": "曖昧＝正確な開催日時は本文に明記なし（『土曜』『女子13:00 CET』）／確定＝会場・方式・賞金"
     }
   ]
 }
