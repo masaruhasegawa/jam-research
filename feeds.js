@@ -1,5 +1,264 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-05",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。師走の集団はレース外のニュースが主役です——パレペントルの闘病公表、ゴデュの『重度の疲労』告白、ポガチャル発言へのドーピング論争。機材側では中華ハイエンドが『正規代理店＋ローカルアフター』の時代へ。買い方の潮目が見えます。",
+    "cards": [
+      {
+        "id": "20261205-paretpeintre-lymphoma",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/Vkuf5FoshZ8kCV36QmQEEk-2000-80.jpg",
+        "headline": "【🔥今日の一本・レース／人間ドラマ・昨日12/4公表】オレリアン・パレペントル（30）がリンパ腫と判明、治療へ——『回復と不確かさの数か月が待つが、前向きでいる』、チームは『勇気と忍耐が要る道のり』",
+        "layer1": "デカトロンCMA CGMは12/4、オレリアン・パレペントル（30）がリンパ腫（リンパ節のがん）と診断され、シャンベリの病院で治療に入ったと発表。本人は『回復と不確かさの数か月が待つが、前向きでいる。またロードで会えるのを楽しみにしている』と綴った。",
+        "layer2": "今夏はツールをポール・セイシャスのアシストとして走り、9月のツール・ド・ルクセンブルク（4位）を最後にレースから遠ざかっていた——今回の公表で『不在の理由』がつながった。家族と写った公開写真は丸刈りで、化学療法に入っていることをうかがわせる（診断・治療開始の正確な時期は非公表）。CEOセリエは『困難な道のりになるが、チームとして支える』。選手生活は一時停止、いまは回復が最優先。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/aurelien-paret-peintre-undergoing-cancer-treatment-after-lymphoma-diagnosis/",
+            "d": "2026-12-04"
+          }
+        ],
+        "status": "確定＝チーム公式発表・本人コメント／曖昧＝診断時期・病期・復帰見通しは非公表"
+      },
+      {
+        "id": "20261205-gaudu-severe-fatigue",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/UpcrVC5bZM9oNG5yA3XbMh-2100-80.jpg",
+        "headline": "【レース・人間ドラマ／昨日12/4】ダヴィド・ゴデュ（30）が明かす『聞いてもらえていないと感じた』——8月の検査で『重度の疲労』判明、データに出ない不調で2026は自己最悪の年に",
+        "layer1": "グルパマFDJユナイテッドのゴデュが、2026シーズンの不振を振り返り『ときどき、話を聞いてもらえていないと感じた。自分の疲れが医療データに表れていなかった』と告白。8月末にベルギーで受けた検査で『重度の疲労』が判明し、強制的に休養に入った。",
+        "layer2": "発端は2025年の練習落車とストラーデ・ビアンケでの落車——その影響が翌年まで尾を引いた。『3月以降は、完全に疲れ果てていた』。2026年のベスト成績はブークル・ド・ローヌの5位どまり。それでも『辞めようと思ったことは一度もない』。いまはブルターニュに拠点を移し、コーチのティエリ・コルネックと再構築中で『また話を聞いてもらえていると感じる』と2027へ。ツール/ブエルタのGC候補だった男が、数字に出ない疲労でここまで崩れる——機材や練習量だけでは測れない世界。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-sometimes-felt-there-was-a-lack-of-listening-david-gaudu-says-groupama-fdj-united-team-didnt-understand-severe-fatigue-which-held-him-back-in-2026/",
+            "d": "2026-12-04"
+          }
+        ],
+        "status": "確定＝本人インタビュー・8月の検査結果／曖昧＝『重度の疲労』の医学的内訳は本人談ベース"
+      },
+      {
+        "id": "20261205-asgreen-nsn-classics",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/nDQHURhf5wZtDqSDNwsqQT-2100-80.jpg",
+        "headline": "【レース・移籍／昨日12/4】元ロンド覇者カスパー・アスグリーンがNSNへ——『彼らに挑む選択肢が増えると確信している』、ジルマイらと厚みでファンデルポール＆ポガチャルの古典に挑む",
+        "layer1": "2021年ツール・ド・フランドル覇者カスパー・アスグリーンが、ビニアム・ジルマイらが所属するNSNに加入。『（絶対王者に）挑むための選択肢がチームに増えると確信している』と語り、クラシックでの“数の力”に期待を寄せた。本人はタイムトライアルにも照準を置く。",
+        "layer2": "ファンデルポールとポガチャルが古典を制圧する時代、単独のエースでは崩せない——だからこそ『層の厚さ』で揺さぶる発想。アスグリーンは落車やケガからの再起組だが、石畳と平坦の展開力は健在で、ジルマイの集団スプリント・アルデンヌ志向と組み合わせれば“複数の矢”になる。2027クラシックの勢力図に小さな楔。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/im-confident-it-will-give-us-more-options-to-challenge-them-kasper-asgreen-hopes-strength-in-depth-at-nsn-can-challenge-van-der-poel-and-pogacar-in-the-classics/",
+            "d": "2026-12-04"
+          }
+        ],
+        "status": "確定＝本人コメント・加入／曖昧＝2027の具体的なレーススケジュールは未定"
+      },
+      {
+        "id": "20261205-tour-of-bright",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/YQkBeV8Eem4BnVkob8XaMH-2048-80.jpg",
+        "headline": "【レース・南半球の夏／昨日12/4】豪ツアー・オブ・ブライトでルシンダ・スチュワートが女子クリテを制す——『また自分の足場を見つけられて嬉しい』、男子は落車続きの中ジェンセン・プラウライトが勝利",
+        "layer1": "欧州が冬眠する師走、南半球は夏のレースシーズン。クラブ運営の名物レース、豪ツアー・オブ・ブライトで2025年豪王者ルシンダ・スチュワートが女子クリテリウムを制し『また自分の足場を見つけられて嬉しい』と笑顔。男子は落車が相次いだレースをジェンセン・プラウライトが制した。",
+        "layer2": "ツアー・オブ・ブライトは“クラブ主催”ながら、険しい地形と有望株の参戦でカレンダーの名物に昇格した一戦。今年は男子Aステージに7kmの延長＋グラベル区間が加わり、未来のスターの試金石に。日本が真冬のいま、豪州は選手が“実戦で開幕前の脚”を仕上げる時期——2027シーズンの伏線はもう南半球で始まっている。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/excited-to-find-my-feet-again-down-but-far-from-out-as-2025-australian-champion-lucinda-stewart-sweeps-up-tour-of-bright-womens-criterium/",
+            "d": "2026-12-04"
+          }
+        ],
+        "status": "確定＝レース結果・本人コメント"
+      },
+      {
+        "id": "20261205-chile-trafficjam-chaos",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/G5EXZsjV6bcyLbTk7Rd9bM-1024-80.jpg",
+        "headline": "【レース・珍事／昨日12/4】チリのステージレースが大混乱——渋滞が逃げ集団を止め、フィニッシュラインは“数秒前”にようやく敷かれる、負傷者はなし",
+        "layer1": "チリのステージレース第2戦（コンセプシオン）が異例の展開に。交通渋滞が逃げ集団の進路を塞ぎ、フィニッシュラインは選手到着の“数秒前”にぎりぎりで敷かれた。混乱の中でも負傷者は出なかった。",
+        "layer2": "交通規制が集団の速度に追いつかない——欧州の完成された運営とは違う、新興地域のレースの“生っぽさ”が出た一幕。笑い話で済んだのは無事故だったから。南米のレースはカレンダーの空白期（師走〜1月）に選手の実戦機会を提供する一方、運営・安全の整備は発展途上。マサルのショート素材としては“ドタバタ”系の鉄板ネタ。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/chilean-race-ends-in-chaos-as-traffic-jam-stops-the-breakaway-and-finish-line-is-laid-with-seconds-to-spare/",
+            "d": "2026-12-04"
+          }
+        ],
+        "status": "確定＝レース報道・負傷者なし／曖昧＝大会の正式名称・順位の細部は原文参照"
+      },
+      {
+        "id": "20261205-mpcc-vs-pogacar-doping",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/tqFkTgNH9PWFxcQchYMUBm-1024-80.jpg",
+        "headline": "【トレンド・論争／X起点・昨日12/4】MPCCがポガチャル発言に反論——『ドーピングは集団から消えていない』、本人の『大多数に存在しない』に“グレーゾーン”で釘を刺す",
+        "layer1": "ポガチャルが先月『集団の大多数にとって、ドーピングは存在しない』と発言したことに対し、クリーンサイクリング推進団体MPCCが『ドーピングは集団から消えていない』と反論。鎮痛薬の使用や合宿での一酸化炭素リブリーザーなどを“グレーゾーン”と指摘し、健康リスクも警告した。ネット（X）でも『楽観か現実か』で賛否が割れている。",
+        "layer2": "MPCCは具体例として、若手ワールドツアー選手の暫定資格停止（MPCCは名指しせずだが記事はアルベルト・ブルットメッソと特定）と、ハロルド・テハダの生体パスポート案件を提示。年間のドーピング件数は約3年横ばいで、2026年は15件（MPCCの年次“信頼性指標”）とした。ポガチャルの発言は“集団の意識は変わった”という趣旨だが、MPCCは『意識とグレーゾーンは別』という立場。どちらも一理あり、断定は禁物——数字（15件）はMPCC発表ベース。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/doping/doping-has-not-disappeared-from-the-peloton-mpcc-counter-tadej-pogacars-claims/",
+            "d": "2026-12-04"
+          }
+        ],
+        "status": "確定＝MPCC声明・年次報告の数字／曖昧＝個別選手の是非は係争中・X上の反応は要裏取り"
+      },
+      {
+        "id": "20261205-tdf2028-gravel-champagne",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/vBPaeJhmx8b3maPKYkbqFX-1024-80.jpg",
+        "headline": "【トレンド・カレンダー／昨日12/4】2028年ツール・ド・フランス開幕部の続報——シャンパーニュ発、第3ステージに27kmのグラベル、序盤からタイム差を生む設計",
+        "layer1": "ASOが2028年ツール・ド・フランスの開幕4ステージの詳細を一部公表。ランス周辺のシャンパーニュ地方でスタートし、起伏のあるステージに加え、第3ステージには27kmのグラベル区間を投入。序盤から総合のタイム差が生まれる設計になっている。",
+        "layer2": "グランツールの“開幕からグラベル”はもはや定番化——ツールは近年、序盤に仕掛けを置いて『初日から気を抜けない』構成を志向している。グラベルはパンク・落車・位置取りの運要素が大きく、GCエースにとってはリスク、観客にとっては序盤から見どころ。機材面ではタイヤの太さ・耐パンク・ホイールの選択がレースを左右し、“1台で全部”を狙うオールロード/グラベル寄りセッティングの重要性がまた一段上がる。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/27km-of-gravel-in-store-as-more-details-of-2028-tour-de-france-opening-stages-emerge/",
+            "d": "2026-12-04"
+          }
+        ],
+        "status": "確定＝ASOの発表した開幕4ステージ概要／曖昧＝全ステージ・正式コースは今後発表"
+      },
+      {
+        "id": "20261205-seka-avian-kuga-distributor",
+        "genre": "wheel",
+        "genreLabel": "WHEEL",
+        "genreJa": "ホイール",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/2026/11/Seka-Avian-opener-scaled.jpg",
+        "headline": "【ホイール・機材／昨日11/28】中華ハイエンドが“正規代理店＋ローカルアフター”で来る——エイビアンの軽量ホイール（CR5が940g／£1,699）とセカのフレームが英国で正規流通へ",
+        "layer1": "road.ccが報道。中国ブランドのフレーム（Seka）と軽量ホイール（Avian）が、英サセックスの正規代理店Kuga Sports経由で入手しやすくなった。エイビアンCR5（40mmリム）は実測940g/ペア（前426g・後514g）で£1,699.99、CR3（50mm）は£899.99で1,222g。セカのExAeroフレームは公称935g、完成車ExAero RDCは6.6kgを実測。グラベル用ホイールも年明けに約£725〜750で登場予定。",
+        "layer2": "ここが“経営に効く”ポイント——Kugaのバトラー代表は『価格は直販でも代理店でも同じ。違いはアフター』と明言。『サイズを間違えて中国へ返送するのは面倒（DDP・VAT・反ダンピング関税が絡む）』とも。つまり中華ハイエンドは“安さの直販”だけでなく、“正規ルートで現地サポート付き”という二本目の柱を持ち始めた。8LIEN/CRW/GOOSYNN等を扱ううちの立ち位置そのもの——『現地で相談でき、保証・補修が即対応できる店』の価値が、価格差が縮んだ今こそ効いてくる。",
+        "sources": [
+          {
+            "t": "road.cc（Mat Brett）",
+            "u": "https://road.cc/tech-news/chinese-brands-take-next-step-high-end-seka-framesets-ultra-light-avian-wheels-uk-availability",
+            "d": "2026-11-28"
+          }
+        ],
+        "status": "確定＝価格・実測重量・代理店コメント（road.cc実測）／曖昧＝日本での正規流通は別途・為替で円換算は変動"
+      },
+      {
+        "id": "20261205-roadcc-recommends-mason",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/2026/12/roadcc-recommends-montage-12-2026.jpg",
+        "headline": "【パーツ・年末の格付け／昨日12/4】road.cc編集部“おすすめ”にメイソン・ディフィニション・インテグラーレが満点10点——アルミフレームで£6,260、『レース以外の観点で最高の1台』",
+        "layer1": "road.ccの編集部“Recommends”12製品が更新。英メイソンのオールロード『Definition Integrale』（アルミフレーム、カンパ仕様で£6,260）が、同誌では珍しい満点10点を獲得。評者スチュー・カートンは『レースという観点を外せば、これまで乗った中でも最高の1台のひとつ』と絶賛した。",
+        "layer2": "“満点＝全方位”ではなく『速さの競争から降りた時の、走りの快適性・所有感の総合点』という評価軸がポイント。アルミでこの価格は高いが、カーボン一辺倒の時代に“アルミの質感”が再評価される流れとも符合する。同じ回では折りたたみe-bikeのFlit M2i（£2,999・13.3kgでブロンプトン電動版より軽い）も『真に画期的』と高評価。タイヤではコンチGP5000 S・ピレリP Zero Race TLR RS（£55.49）など定番勢が顔を揃えた。",
+        "sources": [
+          {
+            "t": "road.cc（Jack Sexty）",
+            "u": "https://road.cc/tech-news/a-perfect-10-for-the-mason-definition-integrale-and-flits-groundbreaking-folding-e-bike-road-cc-recommends-updated-with-12-tremendous-cycling-products",
+            "d": "2026-12-04"
+          }
+        ],
+        "status": "確定＝価格・スコア・評者コメント／曖昧＝フレーム詳細スペックは原文/メーカー参照"
+      },
+      {
+        "id": "20261205-market-china-buying-polarizes",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://innertop.com/wp-content/uploads/2018/10/chinesecarbonwheels.png",
+        "headline": "【経営メモ・市場／買い方の潮目・開催中】中華カーボンの買い方が二極化——年末“直販の底値”は本日12/5のYOELEO区切りで一段落、ウィンスペースは冬セールを1/5まで継続",
+        "layer1": "国内のローディーが中華カーボンを買う“窓口”が二極化している。ひとつは年末の直販底値セール——YOELEOは本日12/5で一区切り、ウィンスペースは12/1開始の冬セールを2027/1/5まで継続中（cyclejapan）。もうひとつが、きょうのホイールカードで触れた“正規代理店＋ローカルアフター”ルートだ。",
+        "layer2": "経営メモとして——日本の実売ブログやランキングでは、いまやウィンスペースが『中華ホイールブームの火付け役』として上位常連（価格は15〜20万円〜と高め）、YOELEOはTUV認証など品質管理の厳格さで評価、という“格付け”が定着。長期使用者からは『この品質で3.5万円台とは思えない』という高評価も、『問題ないが感動もない』という冷静な声も両方ある。注意点はUCI非公認モデルの“レースで使えない罠”。価格差が縮む今、うちの勝ち筋は『底値の直販では得られない、現地相談・保証・補修・フィッティング』をどう可視化するか。",
+        "sources": [
+          {
+            "t": "cyclejapan（ウィンスペース冬セール告知）",
+            "u": "https://cyclejapan.club/",
+            "d": "2026-12-01"
+          },
+          {
+            "t": "innertop（中華カーボン長期レビュー）",
+            "u": "https://innertop.com/carbonwheel/",
+            "d": "2026-01"
+          },
+          {
+            "t": "bike-memo（2026中華カーボン格付け）",
+            "u": "https://bike-memo.com/cycle_260118_wheel-china/",
+            "d": "2026-01"
+          }
+        ],
+        "status": "確定＝直販セールの日程（各社告知）・ブログ評の傾向／曖昧＝ランキングは販売兼用ブログ発で評価は甘めの可能性・金額は為替/在庫で変動"
+      },
+      {
+        "id": "20261205-market-jp-numbers",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://netshop.impress.co.jp/sites/default/files/styles/1200x630/public/images/news/2026/news-node15866-ogp.png?itok=t0ndpFKI",
+        "headline": "【経営メモ・市場／国内の“数字”背景】日本の自転車市場は『台数減・単価増・EC化』——あさひ26年2月期は営業益28%減でも物価高の逆風、流通は金額ベースで前年超え",
+        "layer1": "国内市場の“体温”を数字で確認（経営判断用の背景メモ）。日本自転車産業振興協会（JBPI）の統計では、2025年の国内向け流通は台数で前年比95.0%と減ったが、金額では100.5%と前年超え——円安・部材高による車体価格の上昇と、e-bike等“高付加価値”へのシフトが効いた構図だ。",
+        "layer2": "大手あさひの2026年2月期は、売上813.7億円（-0.3%）・営業利益39.4億円（-28.2%）・EC売上142億円（+12%）・EC化率18%。物価高で買い替えを見送る動きが数量減につながり、利益を圧迫した一方、EC/OMOは伸びた。読みどころは『安い完成車の数で稼ぐ時代は細り、高単価・高付加価値＋ネット連携で稼ぐ構造へ』という潮目。うち（中小専門店）の生存線は、価格競争の土俵を避け、“相談・整備・保証・コミュニティ”という実店舗しか出せない価値に寄せること。中華カーボンの価格破壊とは正面衝突しない設計が要る。",
+        "sources": [
+          {
+            "t": "JBPI POS販売統計（2025年年間総括）",
+            "u": "https://jbpi.or.jp/wp-content/uploads/2026/04/POS販売統計2025年年間総括.pdf",
+            "d": "2026-04"
+          },
+          {
+            "t": "Impress（あさひ 26年2月期）",
+            "u": "https://netshop.impress.co.jp/n/2026/04/06/15866",
+            "d": "2026-04-06"
+          }
+        ],
+        "status": "※年間統計・26年2月期決算の背景メモ（速報ではなく鮮度は年次/通期）。確定＝公表済みの実数／経営判断の“解釈”部分はリサの私見"
+      },
+      {
+        "id": "20261205-beginner-overtraining-winter",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://c02.purpledshub.com/uploads/sites/39/2020/07/RussellBurton_20190328_2DX8123-1202ceb-scaled.jpg?w=1200",
+        "headline": "【初中級・自己防衛／ゴデュの“重度の疲労”に乗せて】プロでも1年を棒に振る『オーバートレーニング』——初中級が冬に潰れないための3点",
+        "layer1": "きょうのゴデュの告白（データに出ない“重度の疲労”でシーズンを棒に振った）は他人事ではない。冬は『やればやるほど強くなる』と追い込みがちだが、休んでも抜けない疲労は黄信号。初中級が冬に潰れないための要点を、コーチングメディアの定番解説からまとめる。",
+        "layer2": "①“機能的オーバーリーチ”と“オーバートレーニング症候群(OTS)”は別物——前者は数日の回復で伸びる負荷、後者は休んでも戻らない状態。②サインは『安静時心拍の上昇／睡眠の質低下・起きても回復感がない／普段楽しいライドへの意欲喪失・イライラ／風邪をひきやすい／脚が最初から重い・閾値パワーが出ない』。仕事・家庭のストレスと重なると起きやすい。③予防は『週に最低1〜2日の完全休養かリカバリー、練習日誌で負荷の“単調さ”を避ける』、復帰は『回復指標が安定・エネルギーが戻る・また乗りたい気持ちが出る』を確認してから。冬こそ“量より設計”。プロでさえ崩れるのだから、初中級は焦らないのが最強。",
+        "sources": [
+          {
+            "t": "Cyclingnews（ゴデュの“重度の疲労”／起点）",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-sometimes-felt-there-was-a-lack-of-listening-david-gaudu-says-groupama-fdj-united-team-didnt-understand-severe-fatigue-which-held-him-back-in-2026/",
+            "d": "2026-12-04"
+          },
+          {
+            "t": "BikeRadar（Overtraining syndrome: signs, causes and cures）",
+            "u": "https://www.bikeradar.com/advice/fitness-and-training/overtraining-syndrome/",
+            "d": "2026"
+          },
+          {
+            "t": "Cyclingnews（Overtraining Syndrome: how to spot the signs）",
+            "u": "https://www.cyclingnews.com/features/overtraining-syndrome",
+            "d": "2026"
+          }
+        ],
+        "status": "確定＝ゴデュの事例は本人談（12/4）・一般的なOTSの兆候/対処はコーチング解説ベース／曖昧＝診断は個人差あり、不調が続けば専門家へ"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。業界に巨星墜つ——シマノ会長兼CEO 島野容三氏が78歳で逝去。『世界一の部品メーカー』を築いた一時代の節目です。一方でナイキがワールドツアーにさらに食い込み、ツールは『最優秀フランス人賞』を新設、中華カーボンの底値は今日明日で店じまい。訃報に手を合わせつつ、市場の潮目もしっかり掴む一日に。",
     "cards": [
