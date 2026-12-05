@@ -1,5 +1,182 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-06",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、9本。師走の週末は『2027の設計図』が主役です——ポガチャルの開幕戦はUAEツアー、クスが離脱に初めて含み、ブレナンの平常心。機材は3Tの『1×13速』、業界はUCI改革とNYの自転車都市論争まで。鮮度を満たす本数に絞り、質を優先しました。",
+    "cards": [
+      {
+        "id": "20261206-pogacar-uae-tour",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/u9ft65pZ64PHfFDZUrFG95.jpg",
+        "headline": "【🔥今日の一本・レース／昨日12/5】ポガチャルの2027初戦は『UAEツアー』に——ジャネッティGM『落車から100%回復、2月に復帰』、ジロは『あり得る』・ツールは本命、セイシャス加入にも『なぜダメなんだ』",
+        "layer1": "UAEチームのジャネッティGMが、ポガチャルの2027シーズン開幕戦は本拠地レース『UAEツアー』になるとの見通しを示した。ブエルタの落車から『100%回復』し、2月にレース復帰、来週マッチンと全日程を詰めるという。",
+        "layer2": "ジロ参戦は否定せず『いつかはタデイもジロを』と含みを残し、最大目標はツールのまま。若き逸材セイシャス（20）のUAE加入観測にも『なぜダメなんだ、来たいなら大歓迎だ』と前向き。先回りで言えば、確定しているのは『開幕2月・初戦はUAEツアーの方向』まで。ジロ参戦の有無は約1週間後に判断、と段階を踏んでいる。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/tadej-pogacars-season-debut-should-be-uae-tour-confirms-mauro-gianetti/",
+            "d": "2026-12-05"
+          }
+        ],
+        "status": "確定＝開幕戦の方向性と2月復帰（GM発言）／曖昧＝ジロ参戦・セイシャス加入は未定"
+      },
+      {
+        "id": "20261206-kuss-visma",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/ju69f2zeRQ4HgEETECp9Po.jpg",
+        "headline": "【レース・人間ドラマ／昨日12/5】セップ・クス『他に機会があるかは分からない』——ヴィスマ離脱に初めて含み、キャリア終盤へ『自分のため』に走る役割を模索",
+        "layer1": "ヴィンゲゴーの名アシスト、セップ・クス（契約は2027年まで）がポッドキャストで、キャリア終盤に向け新たな機会・リーダー役を求め、移籍の可能性に初めて言及した。",
+        "layer2": "『ヴィスマには本当に満足している』としつつ、ピガンツォーリやノルダーゲンら若い登坂者の台頭で『自分のチャンスが減るかもしれない』と指摘。移籍するなら『自分の野心のためだけ』と。かつてログリッチからレッドブル勧誘もあったが当時は動かず、という過去も明かした。先回り＝あくまで『含みを持たせた』段階で、離脱を決めたわけではない。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/transfers/im-not-sure-if-there-might-be-opportunities-elsewhere-sepp-kuss-opens-the-door-to-visma-lease-a-bike-departure-in-2028/",
+            "d": "2026-12-05"
+          }
+        ],
+        "status": "確定＝本人が離脱の可能性に言及／曖昧＝移籍先・時期は未定（2028を視野）"
+      },
+      {
+        "id": "20261206-tour-of-bright",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/rsp2rbYsYBAAugGkc9JB66.jpg",
+        "headline": "【レース・南半球の夏／昨日12/5】豪ツアー・オブ・ブライト、王者プラップの意地——タウォンガ峠はオブライエンに勝利を譲り、ITT制覇で総合首位、ストラバKOMも『17分34秒』に更新",
+        "layer1": "豪州の名物クラブレース、第1ステージ（タウォンガ峠）はマーク・オブライエンがツアー初勝利。下りで追いついた前年王者ルーク・プラップ（ジェイコ）が勝利を譲る形になった。女子は18歳ネーヴ・パースロウが制した。",
+        "layer2": "プラップは7.42kmのマウント・ビューティー登坂を『17:34』で駆け上がり昨年の17:40を更新。続く第2ステージの個人TT（16.5km）も19:31で制し総合首位に立った。女子総合はシュバイツァーが首位、骨盤手術明けのリリス・ジョーンズがITTを勝つなど、若手と復活組が躍動。先回り＝最終日マウント・バッフェローの登坂で総合が決まる構図。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/tour-of-bright-neve-parslow-graduates-on-tawonga-as-mark-obrien-and-luke-plapp-finish-together-after-defending-champions-furious-chase-knocks-a-few-more-seconds-off-the-strava-kom/",
+            "d": "2026-12-05"
+          }
+        ],
+        "status": "確定＝各ステージ結果・KOMタイム（主催/媒体報）"
+      },
+      {
+        "id": "20261206-brennan-levelhead",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/dSvENdmYs5bmi8zK8khZaE.png",
+        "headline": "【レース・人間ドラマ／昨日12/4・“今年のライダー”続報】20歳マシュー・ブレナンの強さは『崩れない平常心』——元コーチ『多くの子が彼から学べる』、落車明けクールネ制覇とブエルタ5勝の裏側",
+        "layer1": "サイクリング・ウィークリーの『2026年の男子ライダー』に選ばれたブレナン（20・ヴィスマ）。その連続ブレイクの核心を、本人と元コーチが語った続報記事。",
+        "layer2": "元コーチのブルックスは『マシューは昔から平常心を失わず、調子に乗ることもなかった。多くの子が彼から学べる』と評価。本人はオムロープ落車直後のクールネ初制覇を『初のフランドル・クラシック勝利、これを最後にしたくない』、ブエルタ初出場での5勝を『まだ完全には信じられない』。年間12勝で通算24勝、クラシックは病気で不完全燃焼だった。先回り＝“結果”より“なぜ崩れないのか”に踏み込んだ一本。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/racing/a-lot-of-kids-can-learn-from-him-how-matthew-brennans-level-head-delivered-him-another-breakthrough-year",
+            "d": "2026-12-04"
+          }
+        ],
+        "status": "確定＝本人・元コーチの発言と戦績"
+      },
+      {
+        "id": "20261206-uci-ccg-reform",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/GMXj97hRNfKZZnphZGJEFj.jpg",
+        "headline": "【経営メモ・市場／業界改革・昨日12/5】UCIラパルティエン『唯一の解決策は“全員での解決”』——新団体CCGは『分裂リーグではない』、来週ベニドルムのワールドツアー会議で改革案を提示",
+        "layer1": "UCI会長ラパルティエンが、11月発足の新団体『コレクティブ・サイクリング・グループ（CCG）』について『分裂リーグではない、むしろ解決の一部かもしれない』と歩み寄りを表明。12/9〜10ベニドルムのワールドツアー会議で初期改革案を示すという。",
+        "layer2": "彼はサウジ資本のワンサイクリング（2025年にUCIが『統治と相容れず』として葬った）と対比し『あれはUCIと話さなかった、CCGは違う』。一方で『財務モデルは壊れていない（チーム予算は過去3年で平均年約10%増）、大事なものまで一緒に捨てないよう慎重に』『実体なき数百万ドルを夢見るな』と急進改革を牽制。先回り＝業界の“お金の仕組み”が動く節目。小売目線では、プロチーム経済の安定は機材スポンサー＝新製品供給にも直結する話。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/the-only-solution-is-a-collective-solution-david-lappartient-says-uci-is-willing-to-work-on-reform-with-collective-cycling-group/",
+            "d": "2026-12-05"
+          }
+        ],
+        "status": "確定＝会長発言・会議日程／曖昧＝改革案の中身は未提示"
+      },
+      {
+        "id": "20261206-gelders-exit",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/jDLcpf4NCht6YktKdaXtXP.jpg",
+        "headline": "【経営メモ・市場／契約・昨日12/4】ジル・ヘルデルス（23）がスーダル・クイックステップと“合意解除”——契約2027年末を前倒し、『今が動く時』、仏トタルエナジー（将来XEFI冠）移籍が取り沙汰",
+        "layer1": "スーダル・クイックステップが23歳ヘルデルスとの『円満合意による契約解除』を発表。契約は2027年末まであったが『今がジルにとって次へ進む時だ』と。スポルザは仏チーム（現トタルエナジー）への移籍を報じている。",
+        "layer2": "ヘルデルスはプロ初勝利こそ未達だが、ベルギーのカーミス（イゼヘム等）で勝つ実力派。チームが有望若手を3年残して手放す背景には、UCIポイントと予算というロスター経済の現実がある。先回り＝確定は『契約解除』だけで、移籍先は観測段階。小売目線では、スポンサー交代（スーダルの看板自体も将来変わる）が続く“看板の流動化”が業界の体温を映す。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/transfers/gil-gelders-breaks-contract-at-soudal-quickstep-with-other-opportunities/",
+            "d": "2026-12-04"
+          }
+        ],
+        "status": "確定＝契約解除は公式／曖昧＝移籍先（トタル/XEFI）は報道段階"
+      },
+      {
+        "id": "20261206-3t-racemax-1x13",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/2026/12/3T-Racemax-WPNT-Hero-1024x683.jpg",
+        "headline": "【パーツ・機材／昨日12/3評】3Tの新グラベルレーサー『Racemax+ WPNT』、SRAM“1×13速”搭載で£5,604——road.cc 7/10『ロード的ジオメトリ派に速くて快適』、では“13速”の意味は?",
+        "layer1": "road.ccが3T Racemax+ WPNT（SRAM Rival 1×13 XPLR／Discus 40|30ホイール）をレビュー。総合7/10（品質9・性能7・価格6）、£5,604。フレーム仕上げとハンドル、速度域での快適性を高評価、低速時のクイックさ・トゥオーバーラップ・遅く煩いタイヤが弱点とした。",
+        "layer2": "初中級の素朴な疑問『13速って必要?』への答え＝枚数そのものより、“フロントシングル（1×）で前変速を捨て、10-46Tの超ワイドを後ろ1枚で賄える”のが肝。変速は『やや遅いが確実・精密、耐久もバッテリーも良好』で7/10。レース派には『40Tチェーンリングが小さい』との指摘も。先回り＝ワイドタイヤ＋1×の“1台で全部”潮流に、中華勢の1×グラベルが現実解として乗ってくる流れ。",
+        "sources": [
+          {
+            "t": "road.cc",
+            "u": "https://road.cc/offroad/review_v2/3t-racemax-wpnt-rival-1x13-xplr-discus-4030-gravel-bike-performance-meets-road-bike-familiarity",
+            "d": "2026-12-03"
+          }
+        ],
+        "status": "確定＝スコア・価格・構成（媒体評）"
+      },
+      {
+        "id": "20261206-peatys-electric-pump",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/2026/12/2026-peatys-holeshot-electric-pump-5ct-1024x683.jpg",
+        "headline": "【初中級・道具／昨日12/5初出し】ピーティーズの電動ポンプ『Holeshot Mini』（£85）——公称『2.2インチ8本を47秒で26psi、最大150psi』、チューブレスの“空気入れ地獄”に効くか",
+        "layer1": "road.ccの新製品コーナーに、ピーティーズの手のひら電動インフレーター『Holeshot Mini』（£85・着脱式650mAhバッテリー・LCD付）が登場。公称『2.2インチタイヤ8本を空から26psiまで47秒』『最大150psi』、仏／米式アダプタとTPUチューブ保護用ホースが付属する。",
+        "layer2": "初中級の本音『チューブレスのビード上げが手押しポンプでは無理』に刺さる道具。ただし現時点は“ファーストルック”で実測評価は未。先回りの注意＝ロードの高圧やビード上げでは“瞬発の空気量”が要るタイプ（タンク式/CO2）との使い分けが前提で、コンプレッサー代わりに過信しないこと。数字は公称であって実力は別。",
+        "sources": [
+          {
+            "t": "road.cc",
+            "u": "https://road.cc/offroad/feature/can-peatys-electric-inflator-really-kill-the-hand-pump-and-more-from-gtechniq-sdg-dmr-and-fsa",
+            "d": "2026-12-05"
+          }
+        ],
+        "status": "曖昧＝公称スペックのみ（未テスト）。※実測は要裏取り"
+      },
+      {
+        "id": "20261206-nyc-bikes-battle",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/sNCpz9AmCcsNzyTCBoULKG.jpg",
+        "headline": "【トレンド・自転車都市／SNSバズ起点・昨日12/4】NY市長マムダニ vs 俳優マルコヴィッチ——『ロンドン型LTNを』の新市長に、バイラル動画で『自転車にも試験を』の反論、街の主役争い",
+        "layer1": "NY新市長マムダニが『ロンドン流の“低交通区画（LTN）”で歩行者・自転車を優先する』と掲げる一方、俳優ジョン・マルコヴィッチがSubwayTakesのバイラル動画で『信号無視の自転車が多い、ライダーにも試験を課すべき』と反論し、賛否がSNSで拡散した。",
+        "layer2": "裏取り＝NY市交通局は2027〜31年に5区で年5カ所のLTNを計画（速度抑制・道路再設計、パリ/ヘルシンキ/シンガポールを参考）。マムダニは軽微な自転車違反の刑事罰を撤廃済みで、マルコヴィッチの“もっと取締りを”と対立軸をなす。先回り＝日本の青切符（2026年4月〜）議論の“裏返し”として読める、都市と自転車の綱引きの最新事例。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/news/mamdani-vs-malkovich-a-battle-brews-over-the-place-of-bikes-and-people-on-the-mean-streets-of-nyc",
+            "d": "2026-12-04"
+          }
+        ],
+        "status": "確定＝双方の主張と市の政策／入口はSNSのバズ"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。師走の集団はレース外のニュースが主役です——パレペントルの闘病公表、ゴデュの『重度の疲労』告白、ポガチャル発言へのドーピング論争。機材側では中華ハイエンドが『正規代理店＋ローカルアフター』の時代へ。買い方の潮目が見えます。",
     "cards": [
