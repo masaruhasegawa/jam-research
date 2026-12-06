@@ -1,5 +1,254 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-07",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。師走の主役は『崩れずに戻ってくる人』——ICUから医師の制止を振り切ったオノレ、引退寸前からジロ6位のエウラリオ。機材はメリダのWorldTour復帰、業界は20歳の移籍がCAS行き。鮮度優先で質に振りました。",
+    "cards": [
+      {
+        "id": "20261207-honore",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/82pmVV6zixXvP4XEbV99Lo.jpg",
+        "headline": "【🔥今日の一本・レース／人間ドラマ・昨日12/6】ミケル・オノレ『全部を賭けると決めた』——ICU1週間・肋骨7本折る大落車から医師の制止を振り切り復帰、世界選ロードTOP20まで戻した",
+        "layer1": "6月のベルギー『ヘイセ・ペイル』で激しく落車。2週間入院（うち1週間はICU）、肋骨7本・椎骨3カ所・鎖骨骨折・気胸。医師は『今季は忘れて、ゆっくり戻して来年を考えろ』と告げた。",
+        "layer2": "深掘り——本人は7月半ばに『全部を賭ける（all-in）』と決め、8月に高地合宿へ。落車から約10週で復帰し、パンターニ記念3位・ツール ド ルクセンブルク区間2位・世界選ロードTOP20。EFを離れ『ジェイコ アルウラ』と2年契約を結んだ。※医師の助言に反する復帰で、長期的な身体への影響は本人も語っておらず、万人に薦められる話ではない点は添える。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-told-myself-that-i-would-go-all-in-after-a-week-in-intensive-care-mikkel-honore-went-against-medical-advice-to-continue-2026-season/",
+            "d": "2026-12-06"
+          }
+        ],
+        "status": "確定＝本人証言と2026戦績・移籍。曖昧＝身体への長期的影響は不明。"
+      },
+      {
+        "id": "20261207-eulalio",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/CzmxU2pzLjcG4DcujETKDE.jpg",
+        "headline": "【レース・人間ドラマ／昨日12/6】アフォンソ・エウラリオ『お金が全然なかった』——2023年に引退寸前、そこからジロ総合6位・マリアローザ9日間・ヤングライダー賞へ",
+        "layer1": "バーレーン・ヴィクトリアスの25歳。MTB出身で2020年にポルトガルのコンチネンタル『フェイレンセ』入り。2023年は『最低賃金を払えないなら辞める』と告げ、チームが1年分を払うと決めたことで運命が変わった。",
+        "layer2": "深掘り——2025年にWorldTour初年度（世界選9位）、2026年はジロで9日間マリアローザを着て総合6位＋ヤングライダー賞。2027は『もっと責任を』と、ツールとブエルタの両方への出場を志願している。無名の若手が数年で化ける好例。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-didnt-have-any-money-afonso-eulalio-went-from-considering-quitting-cycling-to-giro-ditalia-breakthrough/",
+            "d": "2026-12-06"
+          }
+        ],
+        "status": "確定＝本人証言と戦績。"
+      },
+      {
+        "id": "20261207-milan-lidltrek",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/SCjThtz8oE5jArwFHNogBN.jpg",
+        "headline": "【レース・2027の布陣／昨日12/6】ジョナタン・ミラン『ピーダスンとは良い理解がある』——リドル・トレックにガンナ＆メーウス＆ガル加入、“内部競争”説を一蹴",
+        "layer1": "スプリンターのミランは『ピーダスンとは良い理解がある』『カレンダーは分け合える』と内部競争の懸念を否定。新加入のメーウスも『僕のチームの一員になる』とライバル視しない。",
+        "layer2": "深掘り——2027はガンナ・メーウス・ガルが加入する“超重量級”。ミランは2025ツールのポイント賞、ピーダスンはジロ＆ブエルタのスプリント賞と住み分け済み。クラシックは厚みで、GTはポイント賞を狙う布陣。ミランは『ガンナとやっと同じチームで走れる』と歓迎。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-have-a-great-understanding-with-pedersen-jonathan-milan-dismisses-internal-competition-fears-at-lidl-trek/",
+            "d": "2026-12-06"
+          }
+        ],
+        "status": "確定＝本人コメントと2027加入選手。"
+      },
+      {
+        "id": "20261207-squiban",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/qAdmtTS9iSCXxHzPzJPdgh.jpg",
+        "headline": "【レース・女子／昨日12/6】マエヴァ・スキュバン『もう少し自由がほしい』——2027は総合を狙う、クライマー過密のUAE女子で役割を再設計",
+        "layer1": "24歳の仏クライマー（UAEチーム ライムド）。2026はアシスト役中心で、勝利はトロフェオ・マラチとクロノ・デ・ナシオン。『来年はGCを狙う自由を少しほしい』と語った。",
+        "layer2": "深掘り——彼女のツール区間2勝は『2025年』の話で、2026は区間勝利なし。チームはロンゴボルギーニ、ヴウォダルチク、ガルシアとクライマーが過密。ブラジのモビスター移籍で枠は空くが、2027の起用はまだチームと協議中で未確定。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/i-hope-i-can-have-a-little-more-freedom-maeva-squiban-wants-to-aim-for-general-classification-results-in-2027/",
+            "d": "2026-12-06"
+          }
+        ],
+        "status": "確定＝本人発言。曖昧＝2027起用は未定。"
+      },
+      {
+        "id": "20261207-cx-ruddervoorde",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/Fn3JKbDjTv6DBaoFHHjxM7.jpg",
+        "headline": "【レース・クロス／昨日12/6】ファントーレンハウトが“シンタクラースクロス”連覇、プロ通算40勝目——スーパープレスティージュ第5戦ルッデルフォールデ、2位クーン+7秒",
+        "layer1": "ミヒル・ファントーレンハウト（パウウェルス・ザウゼン）が0:58:19で勝利、プロ通算40勝目でシンタクラースクロス連覇。2位クーン+7秒、3位ワイセーレ+16秒。女子はインゲ・ファンデルヘイデンが今季初勝利。",
+        "layer2": "深掘り——ナイス不在の一戦で“職人”が主役に。上位3人が16秒差という接戦は、今季のクロスが群雄割拠である証。虹を狙うファンアールトの復帰（12/19アントワープ）を前に、2番手以降の勢力図が動いている。",
+        "sources": [
+          {
+            "t": "Cyclingnews（Superprestige Ruddervoorde ME 結果）",
+            "u": "https://www.cyclingnews.com/races/superprestige-ruddervoorde-2026/elite-men/results/",
+            "d": "2026-12-06"
+          }
+        ],
+        "status": "確定＝公式リザルト。"
+      },
+      {
+        "id": "20261207-tour-of-bright",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/cQFa7HELEGk4bWyYDUNWiD.jpg",
+        "headline": "【レース・南半球の夏／昨日12/6・完結】ルーク・プラップがマウント・バッファロー“ザ・ホーン”の砂利を制し総合4連覇——ストラバKOMも『1:06:35』に更新",
+        "layer1": "ツアー・オブ・ブライト最終日、7kmの砂利登坂『ザ・ホーン』（全67.1km）で決着。プラップ（ジェイコ・アルウラ）が逃げ続けたハリー・シャノンを残り12kmで捕え、最後の砂利コーナーで抜け出して区間＆総合を制し、総合4連覇。",
+        "layer2": "深掘り——プラップは30.58kmの登りで『1:06:35』のストラバKOMを更新。『彼を捕まえるのは本当にしんどかった』。シャノンは早めの逃げに乗り『自分のペースでプラッピーを待った』と健闘。ジュリアン・ボードリーが区間3位で総合2位浮上、オブライエンが総合3位。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/it-was-bloody-hard-to-catch-him-luke-plapp-conquers-the-gravel-of-the-horn-after-chasing-down-harry-shannon-on-mount-buffalo-to-take-final-stage-and-overall-at-tour-of-bright/",
+            "d": "2026-12-06"
+          }
+        ],
+        "status": "確定＝レース結果と本人コメント。"
+      },
+      {
+        "id": "20261207-bravo-cas",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fit/width:1920/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/cyclinguptodatecom/images/2026-09/henriquebravo-6a9972ac64006.jpg@webp",
+        "headline": "【経営メモ・市場／契約紛争・12月】20歳の有望株アンリケ・ブラヴォの移籍がスポーツ仲裁裁判所(CAS)へ——スーダルが『契約は2028年まで』と争う、ピナレロQ36.5の“引き抜き”に",
+        "layer1": "ブラジルの20歳クライマー、ブラヴォのピナレロQ36.5移籍を巡り、スーダル・クイックステップが契約（2028年末まで）の履行を主張してCASに付託。負ければ罰金＋3カ月の出場停止、Q36.5は12カ月の新規契約禁止の可能性があるという（escapecollective）。",
+        "layer2": "深掘り——代理人は『デボ（育成）契約は10月に解除済み、交渉はその後』と反論、3チームが関心と。9月時点でスーダルCEOフォレは『絶対に移籍は認めない』と明言していた（cyclinguptodate）。経営視点では、育成契約と“上位チームによる青田買い”の綱引きが法廷闘争にまで発展する時代＝若手の囲い込みは契約の作り込みが肝、という示唆。",
+        "sources": [
+          {
+            "t": "Escape Collective（Daily News）",
+            "u": "https://escapecollective.com/dailynews/",
+            "d": "2026-12"
+          },
+          {
+            "t": "CyclingUpToDate（背景）",
+            "u": "https://cyclinguptodate.com/cycling/some-teams-think-they-can-buy-everything-because-they-have-a-lot-of-money-soudal-quick-step-refuses-to-sell-one-of-the-most-exciting-young-climbers-despite-q365-interest",
+            "d": "2026-09-16"
+          }
+        ],
+        "status": "確定＝CASへの付託（escapecollective）。曖昧＝裁定の時期・結果は未定。"
+      },
+      {
+        "id": "20261207-cn-carbon-rank",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://usercontent.one/wp/www.velofanatics.com/wp-content/uploads/2025/12/best-chinese-carbon-road-bike-wheels-2026-800x800.png?media=1794213040",
+        "headline": "【経営メモ・市場／自社の競合マップ・年末セール明け】中華カーボン直販の“底値”は12/1〜12/5で出そろい終局——海外メディアの2026“実力ランキング”上位はウィンスペースと新興タクス",
+        "layer1": "年末の直販セールはエリートホイールズが12/1、ウィンスペース（12〜32%オフ）が12/4、YOELEOが12/5で区切り、“底値”は一段落（Cyclists Hub）。価格の祭りが終わった今は、製品力での比較に戻る局面。",
+        "layer2": "深掘り——英語メディアVeloFanaticsの2026ランキングは①ウィンスペース Lún MEGA D45（万能フラッグシップ）②同 Lún Hyper Light（軽量）③新興タクス『Bluefin C88NEO』（“最良のエアロ＆コスパ”評）④エリート Drive Helix⑤BTLOS RG36……の順。うち（8LIEN/CRW/GOOSYNN等）の直接の競合は“ウィンスペース＋新興タクス”で、海外評価は空力と価格で動く。※ランキングは一ブログの評価で、風洞値などは独立検証されていない点に留意。",
+        "sources": [
+          {
+            "t": "Cyclists Hub（Black Friday Deals 2026・終了日）",
+            "u": "https://www.cyclistshub.com/chinese-carbon-black-friday-deals",
+            "d": "2026-12"
+          },
+          {
+            "t": "VeloFanatics（Best Chinese Carbon Wheels 2026）",
+            "u": "https://www.velofanatics.com/best-chinese-carbon-wheels-2026/",
+            "d": "2026-12"
+          }
+        ],
+        "status": "確定＝セール終了日と各社ランキングの掲載。曖昧＝ランキングの性能値は独立検証なし（※要裏取り）。"
+      },
+      {
+        "id": "20261207-merida-reacto",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://granfondo-cycling.com/wp-content/uploads/sites/3/2026/03/Merida_Reacto_2026_Test_Review_WEB-01323-2000x500.jpg",
+        "headline": "【パーツ・機材／昨日12/2】メリダがWorldTour復帰——新型『Reacto Team（CFX）』をスーダル勢に供給、フレーム＋フォークで150g軽量化",
+        "layer1": "メリダが1年の不在を経てトップレースに復帰し、スーダル・クイックステップとAGインシュアランス・スーダルに軽量エアロの新型『Reacto Team』を供給する。CFXカーボンで現行CF5比フレーム＋フォーク150g減（bikeradar、ステューヴェンがロゴ消しで試走中）。",
+        "layer2": "深掘り——狙いは『エアロの利点を山岳ステージまで持ち込む』こと。現行CF5実測7.18kg（Lサイズ・フレーム950g）に対し、CFXなら同構成で約7kg＝UCI下限6.8kgに迫る。日本でもメリダは主力ブランドで、WorldTour復帰は店頭の商談材料になる。別途TTバイク『Time Warp』とCX『Mission CX』も用意。",
+        "sources": [
+          {
+            "t": "BikeRadar",
+            "u": "https://www.bikeradar.com/news/merida-confirms-new-reacto-team-bike",
+            "d": "2026-12-02"
+          }
+        ],
+        "status": "確定＝供給チームと150g軽量化。曖昧＝完成車の正式重量・スペックは今後発表。"
+      },
+      {
+        "id": "20261207-ireland-grand-depart",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/2024/01/chris-boardman-1998-tour-de-france.jpg",
+        "headline": "【トレンド・招致／昨日12/4】アイルランドが1998年以来のツール『グラン・デパール』招致を検討、世界選も——ロッシュとケリーが名を連ねる",
+        "layer1": "アイルランド政府がツール・ド・フランスの開幕地（1998年以来）招致を検討、UCIロード世界選のホストにも関心。スポーツ相は『協議は初期段階』としつつ、関係機関と調整中と認めた。",
+        "layer2": "深掘り——10月の提案は『2032年・クレア／リムリック／ゴールウェイ（ワイルド・アトランティック・ウェイ）』を軸に、スティーブン・ロッシュとショーン・ケリーが推進チームに参加。2023年に政治的膠着で頓挫した南北共同招致（約3,000万ユーロ規模）以来の再挑戦。2027開幕地は既にエジンバラ。",
+        "sources": [
+          {
+            "t": "road.cc",
+            "u": "https://road.cc/news/ireland-planning-new-tour-de-france-grand-depart-and-world-championships-bid-three-years-after-failed-cross-border-attempt",
+            "d": "2026-12-04"
+          }
+        ],
+        "status": "確定＝政府・連盟のコメント。曖昧＝対象年（2032想定）は連盟が明言せず。"
+      },
+      {
+        "id": "20261207-lappartient-nighttest",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/qXgnenCtiPnmKGcpfVYDUY.jpg",
+        "headline": "【トレンド・アンチドーピング／X起点・昨日12/6】UCIラパルティエン『深夜検査はやめない、選手は圧を感じる必要がある』——ポガチャルの“存在しない”発言を巡る論争の続き",
+        "layer1": "UCI会長が『深夜検査は続けるべき、選手はいつでも起こり得ると知る必要がある』と英Observerに。ツールでポガチャルとヴィンゲゴーが早朝（6〜23時の枠外）に検査された件が発端で、Xでも議論が続く。",
+        "layer2": "深掘り——深夜検査はITAが“マイクロドーピング対策の例外措置”として導入、法的承認が要る。ポガチャルの『今の集団の大多数にドーピングは存在しない』にMPCCが反論した流れの続き。ラパルティエンは『ポガチャルは1日に3回検査され得る＝自転車は厳しく検査されている』と主張。関連してテハダ（XDSアスタナ）が生体パスポート異常で暫定出場停止、契約解除に。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/doping/we-will-never-give-up-the-fight-against-doping-uci-president-david-lappartient-affirms-role-of-night-time-testing-as-seen-at-tour-de-france/",
+            "d": "2026-12-06"
+          }
+        ],
+        "status": "確定＝会長コメントと経緯。X発の論争は入口で、裏取りは本記事。"
+      },
+      {
+        "id": "20261207-beginner-cold",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://c02.purpledshub.com/uploads/sites/39/2023/03/GettyImages-1278057529-b3e2d89-e1677751044665.jpg",
+        "headline": "【初中級・冬の自己防衛／オノレの“医師の制止を振り切った話”に乗せて】風邪で乗る? やめる?——『首から下』ルールで線を引く3点",
+        "layer1": "プロは落車明けでも無理を押し通すが、初中級が冬に同じことをすると逆に長引く。クロス・室内シーズンで体調を崩しやすい今、『乗っていいか』の線引きを持っておく。",
+        "layer2": "深掘り（3点）——①『首から上』だけ（鼻水・鼻づまり）なら低強度で可。②『首から下』（胸の咳・発熱・体の痛み・安静時心拍上昇・だるさ）は完全休養＝5〜7日休み、10〜14日かけて徐々に戻す。③乗るなら屋内でソロ・低強度・換気。インフルは心筋炎・肺炎のリスク、強い運動はリンパ球を一時的に下げて免疫を落とす。迷ったら休む＝冬のいちばん速い“近道”。",
+        "sources": [
+          {
+            "t": "Cyclingnews（オノレの事例＝今朝のトリガー）",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-told-myself-that-i-would-go-all-in-after-a-week-in-intensive-care-mikkel-honore-went-against-medical-advice-to-continue-2026-season/",
+            "d": "2026-12-06"
+          },
+          {
+            "t": "BikeRadar（Cycling with a cold・医療アドバイス）",
+            "u": "https://www.bikeradar.com/advice/health/cycling-with-a-cold",
+            "d": "2023-03"
+          }
+        ],
+        "status": "確定＝一般的な医療アドバイス（首から下ルール）。普遍ネタを今朝のオノレ話で起こした。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、9本。師走の週末は『2027の設計図』が主役です——ポガチャルの開幕戦はUAEツアー、クスが離脱に初めて含み、ブレナンの平常心。機材は3Tの『1×13速』、業界はUCI改革とNYの自転車都市論争まで。鮮度を満たす本数に絞り、質を優先しました。",
     "cards": [
