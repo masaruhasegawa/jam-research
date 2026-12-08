@@ -1,5 +1,259 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-09",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。移籍・新チーム・新ジャージの発表ラッシュで2027年の地図が一気に動きました。中華カーボンは米プロ女子チームの『冠』へ、ピナレロはカンパ＆豪の超軽量ホイールと組む——一方でレース界は『車との事故』が止まりません。",
+    "cards": [
+      {
+        "id": "20261209-shackley-ds",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/uMUViQnP4TSfAdkXPnZecV-2100-80.jpg",
+        "headline": "【🔥今日の一本・レース／人間ドラマ・昨日12/7】心臓の病で22歳で引退したアナ・シャックリーがキャニオン・スラムに『監督（DS）』で帰還——『この仕事が、自転車界に残る“目的”をくれた』",
+        "layer1": "心臓の不整脈で2023年に現役を退いた英国のアナ・シャックリーが、約3年の時を経てキャニオン・スラムのスポーツ・ディレクター（DS）として集団に戻る。10月のプレシーズン合宿から始動した。",
+        "layer2": "何があったのか——検査で不整脈ほか心臓の異常が見つかり、『植込み型除細動器（ICD）』の手術を受けてその場で競技を断念。当時22歳、U23欧州選手権で銀を獲った直後だった。選手として走れなくなっても自転車に関わり続ける道として、下部コンチネンタルチームの監督業を経てのトップ復帰。本人は『この役割が、自転車界に残る目的をくれた』、チームも『潜在能力と新鮮な視点、純粋な情熱が際立っていた』と。才能が病で断たれても“別の形で戻る”——選手の第二の人生という、速報より深いレースの物語。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/anna-shackley-returns-to-canyon-sram-in-sports-director-role-that-provides-purpose-thats-allowed-me-to-stay-in-the-sport/",
+            "d": "2026-12-07"
+          }
+        ],
+        "status": "確定＝心臓疾患での引退・ICD手術・2027キャニオン・スラムDS就任（本人/チーム談話あり）。曖昧＝現在の年齢は記事に明記なし。"
+      },
+      {
+        "id": "20261209-gravel-worlds-2027",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/nu9bZd9wLZV6XNy8pFf6Cn-2100-80.jpg",
+        "headline": "【レース・新コース／昨日12/8発表】2027グラベル世界選は『本物の山岳』——仏オート＝サヴォワ、男子130km・3,800m up、名物峠は平均8.6%を3回登る",
+        "layer1": "UCIグラベル世界選2027のコースが発表。スイス国境に近い仏オート＝サヴォワ、シャブレ山地が舞台で、男子は8/26木に130km・累積3,800m、女子は8/27金に110km・3,400m。従来より明確に山岳寄り。",
+        "layer2": "なぜ“本物の山”か——発着はプレ＝ラ＝ジュー、3周回のクロックワイズ。鍵は『モンテ・ド・バサショー』（4.3km／平均8.6%）で、男子は3回・女子は2回これを登る。大半が未舗装のダート。平坦パワー型より“登れるグラベルライダー”が勝つ設計で、ロードの山岳巧者がグラベル世界選に流れてくる流れを後押ししそう。マサルの関心どころ＝こういう登坂主体のグラベルこそ、軽量な中華カーボン（ワイドタイヤ対応リム）の出番が増える。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/a-truly-mountainous-route-revealed-for-2027-uci-gravel-world-championships-in-haute-savoie/",
+            "d": "2026-12-08"
+          }
+        ],
+        "status": "確定＝開催地・日程・距離・累積標高・名物峠の反復回数（主催発表ベース）。"
+      },
+      {
+        "id": "20261209-schmid-q365",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/jajTYA9Vs2jALrrCitkVZm-2560-80.jpg",
+        "headline": "【レース・移籍／昨日12/8】マウロ・シュミットがピナレロQ36.5へ『全部の条件がそろった』——“孤立しがちなピドコック”に、強力な第二の矢",
+        "layer1": "2026年にツール初区間勝利を挙げたマウロ・シュミット（スイス）が、ジェイコ・アルウラ（WorldTour）からプロチームのピナレロQ36.5へ。格は一段下がるが、本人は『全部の条件がそろった』と前向きな移籍と説明。",
+        "layer2": "ピドコックにどう効くか——シュミットは2026のアルデンヌで好調（アムステル6位・フレーシュ2位・リエージュ11位）。『ビッグレース終盤でピドコックは孤立しがちだった』と本人が指摘し、“動ける仲間”が増えることでチームが数的優位を作り、受け身の追走ではなく自分たちから仕掛けられるようになる、と。ジッロ・チッコーネも加入予定で、丘陵クラシックの“顔ぶれ”は世界屈指に。スイス企業がスポンサーのスイスチームで、恩師ダグ・ライダーとの再会も動機。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/transfers/all-the-boxes-were-ticked-mauro-schmid-explains-move-to-pinarello-q36-5-and-how-he-can-help-tom-pidcock-in-2027/",
+            "d": "2026-12-08"
+          }
+        ],
+        "status": "確定＝移籍とアルデンヌ戦績、チッコーネ加入、本人の発言。"
+      },
+      {
+        "id": "20261209-pinarello-partington-campag",
+        "genre": "wheel",
+        "genreLabel": "WHEEL",
+        "genreJa": "ホイール",
+        "hot": false,
+        "image": "https://escapecollective.com/content/images/2026/12/pinarello-q36-campag.webp",
+        "headline": "【ホイール・機材供給／昨日12/8】ピナレロQ36.5が2027年に『カンパニョーロ（コンポ）＋パーティントン（豪・超軽量カーボンホイール）』と提携——名門と無名ガレージの異色タッグ",
+        "layer1": "エスケープ・コレクティブ報。ピナレロQ36.5が2027年に、コンポをカンパニョーロ、ホイールをオーストラリアの新興『パーティントン』で組む提携を発表した。",
+        "layer2": "何がニュースか——①カンパニョーロは近年、投資会社SPAC（ピナレロと縁がある）が少数株を取得し、“WorldTour復帰”観測が出ていた。その布石が形になった可能性。②パーティントンは、ピドコックが世界選で自国代表としてドグマに履いた『R-Series』で知られる、手作り系の超軽量カーボンホイールの小ブランド。名門コンポ＋ガレージ発ホイールという対照が面白い。マサル的視点＝“少人数の尖ったカーボンホイールがプロの土俵に上がる”流れは、中華を含む新興勢にとって追い風の話。",
+        "sources": [
+          {
+            "t": "Escape Collective",
+            "u": "https://escapecollective.com/pinarello-q36-5-announces-campagnolo-and-partington-partnerships/",
+            "d": "2026-12-08"
+          },
+          {
+            "t": "BikeRadar（パーティントン背景）",
+            "u": "https://www.bikeradar.com/news/pidcock-partington-wheels-road-world-championships-2026",
+            "d": "2026-09"
+          },
+          {
+            "t": "Cycling Weekly（カンパ株取得）",
+            "u": "https://www.cyclingweekly.com/products/campagnolo-sells-minority-stake-to-investment-group-with-links-to-pinarello",
+            "d": "2026-09"
+          }
+        ],
+        "status": "確定＝提携発表の事実（Escape見出し・12/8）。曖昧＝ホイールの重量/本数やコンポ型番など仕様は有料記事で未確認、カンパの“WorldTour復帰”は観測寄り＝要続報。"
+      },
+      {
+        "id": "20261209-winspace-ccb-kenetik",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/Wpx3yF477WxPZwSRXdiWxG-2088-80.jpg",
+        "headline": "【経営メモ・市場／自社ブランドの“信任”・昨日12/8】中華カーボン『ウィンスペース』が米プロ女子チームの冠に——元WWT王者ガルニエがロードキャプテンで復帰",
+        "layer1": "米ニューイングランド拠点の女子コンチネンタル『CCBケネティク presented by Winspace』が2027年12人体制を発表。元ウィメンズWorldTour王者メーガン・ガルニエが監督からロードキャプテンに転じる。",
+        "layer2": "マサルに効く読み——“中華カーボン＝安かろう”の時代はとっくに終わり、ウィンスペースのようなブランドが海外プロチームの『タイトル（冠）』に名を連ねる段階に来た。プロの土俵で名前が走ること自体が、日本で中華カーボンを売るうえでの“信任”になる（『プロも使っている』は接客で効く）。先月はウィンスペースが米女子コンチ昇格チームの冠にも入っており、流れは一本道。ガルニエは3度の全米ロード王者で、チームは2027をスペイン・カルペ合宿から始動、初戦は4月の米レッドランズ。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/the-race-feeling-came-back-very-quickly-megan-guarnier-confirmed-as-road-captain-for-12-rider-ccb-kenetik-p-b-by-winspace-in-2027/",
+            "d": "2026-12-08"
+          }
+        ],
+        "status": "確定＝チーム名（冠がWinspace）・12人体制・ガルニエの役割・合宿/初戦。"
+      },
+      {
+        "id": "20261209-ys-road-outlet",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://prcdn.freetls.fastly.net/release_image/189875/4/189875-4-bf5119b6bb155e51ce668ae5bbc6948c-1200x630.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+        "headline": "【経営メモ・市場／国内の商戦フェーズ・今週末】ブラックフライデー（12/7で終了）の次は『試乗会・アウトレット』——ワイズロード大試乗会12/12・ホダカ倉庫一掃12/13",
+        "layer1": "国内の年末商戦は、BFセール（ワイズロード・オンラインは12/7で終了）が一巡し、『実車を触らせて売る』フェーズへ。12/12（土）味の素スタジアム「あじペン広場」でワイズロードの大規模試乗会（140超ブランド・無料、講習会・アウトレット・成約特典つき）、12/13（日）はホダカ本社倉庫（埼玉・越谷）のアウトレット一掃が続く。",
+        "layer2": "店目線の深掘り——“値引き合戦”の次に来るのは『体験で納得させて単価を守る』動き。140超ブランドが並ぶ試乗会は、ネット直販（中華含む）には出せない“跨って決める”体験そのものが商品。背景として、国内は在庫が潤沢で型落ちの20〜30%引きが珍しくない状態が続いており、安売りだけでは消耗する。だからこそ試乗・講習・成約特典で“接点”を作る方向に各社が寄せている。うちの差別化も同じ線＝価格ではなく『跨って選べる・買った後に駆け込める』。",
+        "sources": [
+          {
+            "t": "PR TIMES（ワイズロード試乗会）",
+            "u": "https://prtimes.jp/main/html/rd/p/000000004.000189875.html",
+            "d": "2026-12"
+          },
+          {
+            "t": "PR TIMES（ワイズロードBFセール）",
+            "u": "https://prtimes.jp/main/html/rd/p/000000003.000189875.html",
+            "d": "2026-11"
+          }
+        ],
+        "status": "確定＝ワイズロード試乗会12/12・味の素スタジアム・140超ブランド、BFオンライン12/7終了（PR TIMES）。曖昧＝ホダカ倉庫12/13は昨年同様の年末恒例（開催告知ベース）、在庫潤沢・20〜30%引きは年半ばの市況記事が出所で“傾向”として扱う。"
+      },
+      {
+        "id": "20261209-worldtour-kits-2027",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/yHv4bNNh9ByhEyNFPS6PPZ-2000-80.jpg",
+        "headline": "【トレンド・新ジャージ／昨日12/8】2027年のWorldTour新ジャージが続々お披露目——グルパマFDJが2022年以来の“白基調”、デカトロンは『気流』モチーフ",
+        "layer1": "2027シーズンの各チーム新ジャージの発表が始まった。新ウェアスポンサー『カラス』を迎えたグルパマFDJユナイテッドが青→白基調へ大胆に刷新（2022年以来の白ベース、赤袖は残す）。デカトロンCMA CGMは『気流に着想』した柄に微調整し両袖をミントに。NSNが第一号、ヒューマン・パワード・ヘルスやウノエックス（ナイキ提携）も公開。",
+        "layer2": "見どころ——グルパマの白化はUAEの路線に寄せた印象で、“白は汚れが目立つ＝強さの自信”という読みも。カラスはウェア専業として近年プロで存在感を増しており、スポンサー交代がデザインを動かす典型例。視覚で伝わるネタなので、マサル的にはショート/記事で『今年の流行色・デザイン読み』として使いやすい一本。写真は実際のジャージ公開カット。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/all-the-new-worldtour-team-kits-for-2027-the-first-teams-unveil-striking-new-designs-for-the-new-season/",
+            "d": "2026-12-08"
+          }
+        ],
+        "status": "確定＝各チームの新ジャージ公開と主な変更点。曖昧＝『白＝自信』等は解釈。"
+      },
+      {
+        "id": "20261209-evenepoel-redlight-x",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://domestique-cycling.b-cdn.net/production/Group-229-2.png?width=1800&height=945&quality=75&crop=1600%2C840%2C0%2C30",
+        "headline": "【トレンド・X起点／昨日12/6拡散】エヴェネプールが『赤信号無視』でバズ——だが撮影者が『右折して信号で待っていた』と訂正、“切り取り”騒動",
+        "layer1": "スペイン・カルペ（コスタ・ブランカ）での合宿トレーニング中、エヴェネプールが赤信号を無視したように見える動画がインスタで拡散し、再生約100万回。だが投稿者（Yolanda Oficial）本人が後に『彼は右折して信号で待っていた＝止まっていた』と訂正した。",
+        "layer2": "裏取りの結論——“バズ＝事実”ではない好例。全体の動作が映っておらず、停止線越えが切り取られて炎上した形。仮に停止線を越えていてもスペインでは200ユーロ程度の反則金対象というが、本人への処分は確認されていない。チーム（レッドブル）は取材時点でノーコメント。文脈として、エヴェネプールはロンド（ツール・ド・フランドル）の踏切赤信号無視で約1,395ユーロの罰金リストにも名前が挙がっており“またか”で燃えやすい。日本でも2026年4月の青切符以降『自転車の信号無視』は反則金6,000円の対象＝“人の信号無視”に世間が敏感な時期。盛らず、必ず元動作まで見る姿勢が大事。",
+        "sources": [
+          {
+            "t": "CyclingUpToDate",
+            "u": "https://cyclinguptodate.com/cycling/another-red-light-controversy-for-remco-evenepoel-viral-video-doesnt-tell-the-full-story",
+            "d": "2026-12-06"
+          },
+          {
+            "t": "Domestique",
+            "u": "https://www.domestiquecycling.com/en/news/remco-evenepoel-faces-criticism-over-red-light-in-viral-video-but-filmer-disputes-claims/",
+            "d": "2026-12"
+          }
+        ],
+        "status": "確定＝動画の拡散（約100万回）・投稿者の訂正・レッドブルはノーコメント。曖昧＝処分の有無は未確定。"
+      },
+      {
+        "id": "20261209-vanaert-comic",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/PYeWYHed9pqNMqdk2Ezfr3-1024-80.jpg",
+        "headline": "【トレンド・読み物／昨日12/8】ワウト・ファンアールトが『漫画の主人公』に——12歳のヴァントゥー行きから2026ルーベ優勝まで、収益は脊髄損傷支援へ全額寄付",
+        "layer1": "ファンアールトのキャリアを描いた32ページのコミック『Wout: Race Through Time』が登場。父と12歳で訪れたモン・ヴァントゥーに始まり、2021年ツール勝利を経て2026年パリ～ルーベ制覇で結ぶ。収益は全額、脊髄損傷を支援する国際団体『Wings for Life』へ。",
+        "layer2": "小ネタの深掘り——作画はベルギーのThijs De Cloedt、文章は父Marec、個人スポンサーのレッドブルが企画。本人は『キャリアに高い期待はあったが、まさか漫画のキャラクターになるとは』。狙った読者は“沿道で僕が勝てば叫び、負ければ罵る人たち”＝ファンそのもの。価格12.95ユーロ、蘭/仏/英版。寄付先が脊髄損傷支援というのも、落車の多いこの競技らしい選び方。ショップのクリスマス読み物ネタに。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/cycling-culture/for-the-people-who-shout-when-i-win-and-curse-when-i-lose-wout-van-aert-becomes-a-real-comic-book-hero/",
+            "d": "2026-12-08"
+          }
+        ],
+        "status": "確定＝書籍の内容・作者・価格・言語・寄付先・本人談話。"
+      },
+      {
+        "id": "20261209-red-s",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/mgawS9fWY5zyvjqf5gHHs5-2560-80.jpg",
+        "headline": "【初中級・体づくり／昨日12/8】プロ集団がようやく向き合う『RED-S（エネルギー不足）』——“痩せれば速い”の落とし穴、体重は“1つの数字”でなく“範囲”で管理",
+        "layer1": "Cyclingnewsが、WorldTour各チームの『RED-S（スポーツにおける相対的エネルギー不足）』対策を特集。食べる量が練習＋生命維持に足りず、ホルモン・骨・気分・パフォーマンスが崩れる状態で、女性の“月経の消失”が典型だが男性も起こる。",
+        "layer2": "初中級が持ち帰れる芯——①プロは体重を“1つの目標値”でなく『範囲』で管理し始めた（NSN）。②EFは体についての発言を禁じる合意文書を持つほど“言葉”に注意。③新加入にはDEXA・血液検査・面談でベースラインを取る。初中級の実践訳＝“冬に体重を絞る”は危険、まず『練習ぶんはきちんと食べる』。生理が止まる・常に寒い・故障と不調が続く・気分が落ちる、は黄信号。『痩せれば速い』は短期の罠で、長期は骨折とホルモン崩壊で遅くなる。無料教材Project RED-Sも紹介されている。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/making-race-weight-does-not-have-to-mean-riders-are-compromising-on-their-health-how-the-worldtour-peloton-is-finally-dealing-with-red-s/",
+            "d": "2026-12-08"
+          }
+        ],
+        "status": "確定＝各チームの具体策・UCIの2025年対応・選手事例（Ewersの休養など）。"
+      },
+      {
+        "id": "20261209-pros-hit-by-cars",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/qBfY96NMDcnxf3wU9FY4zg-1024-80.jpg",
+        "headline": "【初中級・自己防衛／昨日12/7】コスヌフロワも車に跳ねられた——“プロが次々と車にやられる”冬、冬の路上で初中級が外さない3点",
+        "layer1": "UAEチーム・エミレーツXRG（ポガチャルと同僚）のコスヌフロワが、合宿前の練習中に高齢ドライバーの車に跳ねられた。ヘルメットとホイールが割れたが大きな怪我はなく、頭部の軽傷疑いでチーム医師が練習を止めた。彼は12/8にスペイン合宿へ発つ予定だった。",
+        "layer2": "“偶然”ではない連鎖——直近だけでもオコーナー（アンドラでひき逃げ、足を骨折）、フィンレー・ターリング（ブエルタ・ア・ポルトガルで車に轢かれ死亡）、ファンバーレ（10月に車と接触し手首手術）、ログリッチ（7月に接触）、ネルルカー（英国で重傷）。プロでもこれだけ起きる＝一般のローディーはもっと身近。初中級が今日からできる3点＝①『後ろ・前・反射』の光（日没が早い冬は昼も点灯、デイライト点滅）、②交差点と路肩復帰は“アイコンタクト取れるまで出ない”、③単独ロングより“逃げ場のある道”を選ぶ。日本も2026年4月から青切符で路上の緊張が増している今こそ。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/safety/benoit-cosnefroy-the-latest-pro-to-get-knocked-off-his-bike-by-a-driver/",
+            "d": "2026-12-07"
+          }
+        ],
+        "status": "確定＝コスヌフロワ被害の経緯（父の談話ベース）と一連の被害者リスト。曖昧＝コスヌフロワは“UAE所属”で、ポガチャルと同チームという整理は当方（記事は“チームメイト”とは明記せず）。"
+      },
+      {
+        "id": "20261209-ravemen-pr2400",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/peY7hGHyoMquJpKoKfAh6M-1500-80.jpg",
+        "headline": "【パーツ・機材／昨日12/8評】レイヴメンの前照灯『PR2400』が92.5点——2,400lm・IPX8（水没1m超）・USB-C充電＋他機器へ“給電”、冬の実用番長",
+        "layer1": "Cyclingnewsがレイヴメンのフロントライト『PR2400』をレビューし、総合92.5%（性能10/コスパ10）。価格£159.99／$179.95、最大2,400lm、8,000mAh、304g。road用4モード（900〜100lm）とMTB用3段（2,400〜600lm）。",
+        "layer2": "冬に効く実用点——①IPX8（水深1m超に耐える）で雨・雪に強い、②USB-C入力に加えUSB-A出力でサイコンやスマホに“給電”できるモバイルバッテリー機能、③OLED画面・無線2ボタンリモコン・マグネット付きQRマウント。最大出力での連続点灯は最低1時間40分（追加機能ぶんバッテリーは短め、立ち漕ぎ時の眩惑を遮る“ひさし”が無いのが弱点）。前のカードの“車との事故”とセットで、冬の被視認性＝安い・確実な投資という話に落とせる。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/cycling-kit-accessories/ravemen-pr2400-bike-light-review/",
+            "d": "2026-12-08"
+          }
+        ],
+        "status": "確定＝価格・スペック・採点・長所短所（レビュー準拠）。数値は媒体の実測＋公称。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、9本。今日の主役は『次の世代が前に出る日』——19歳セイシャスが母国世界選を2027の一丁目一番地に据え、デカトロンが13人の女子チームを立ち上げ。悲しい報せも、オリンピック7冠のバーカーが練習中の脳震盪で引退。師走の新鮮ネタを昨日・今日発で揃えました。",
     "cards": [
