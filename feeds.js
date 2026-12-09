@@ -1,5 +1,254 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-10",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。年明け一発目の名物レースが『資金難で中止』——シーズンの入口が消える衝撃から一日が始まります。一方で機材は『広がる』フェーズへ：ファクターの超ワイドフォークがX流出、エリートの中華カーボンは1kg切り。ピドコックは『もうミスはできない』と2027へ。",
+    "cards": [
+      {
+        "id": "20261210-marseillaise-cancel",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/jyeSUV3vAGvERTMs8JTTTS-900-80.jpg",
+        "headline": "【🔥今日の一本・経営メモ／レース経済の悲鳴・昨日12/9】シーズン開幕戦GPラ・マルセイエーズが『2027年は中止』——自治体の補助減＋スポンサー離脱、『2028年に戻る』",
+        "layer1": "ヨーロッパのロードシーズンの“開幕戦”として親しまれてきたGPシクリスト・ド・マルセイユ ラ・マルセイエーズ（第48回、2027年1月31日予定）が、資金難で来年の開催を中止すると発表した。主催ESCS協会のマルク・ポジアル会長が『2027年版は開催しない』と明言。",
+        "layer2": "何が起きているのか——原因は『自治体からの財政支援の削減』と『複数の民間パートナーの喪失』。開催を強行すれば協会の財務基盤が危うくなるとして、1年“休む”判断。『2028年には必ず戻る』と誓った。マサル的に効く読み＝これは遠い欧州の話に見えて、“自転車イベントのスポンサー経済が冷えている”という業界全体の体温。プロの一日レースですら地元補助とスポンサーが抜けると立ち行かない。国内の試乗会・ショップイベントの協賛獲得やメーカー支援の見通しを立てるとき、『2026→2027は金が締まる年』という前提で動くのが安全。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/we-will-return-in-2028-long-standing-early-season-one-day-race-cancelled-amid-financial-difficulties/",
+            "d": "2026-12-09"
+          }
+        ],
+        "status": "確定＝2027年中止・理由（自治体補助減/民間パートナー喪失）・会長談話・2028復帰表明。曖昧＝不足額の具体数字は非開示。"
+      },
+      {
+        "id": "20261210-pidcock-2027-plans",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/sp9fULpppkxK2MTWuS5idT-2560-80.jpg",
+        "headline": "【レース・人間ドラマ／昨日12/9】ピドコック『もうあんなミスはできない』——2027は“より冷徹に”、ミラノ〜サンレモの敗戦は『自分から先に仕掛けるべきだった』",
+        "layer1": "トム・ピドコック（ピナレロQ36.5）がCyclingnewsに2027年へ向けた反省と暫定プランを語った。『もうあんなミスはできない』と、脚が良いのに攻め切れなかった場面や戦術の選択ミスを自ら列挙した。",
+        "layer2": "具体的にどこを悔やんだか——①スプリントのやり方とスプリント練習（膝痛につながったと指摘）、②必要のなかったジロ・デッレミリアでの飛び出し、③ポガチャルに僅差で敗れたミラノ〜サンレモは『自分が先に（スプリントを）始めるべきだった』。暫定日程はムルシア〜ハエン〜アルガルヴェ〜ストラーデ・ビアンケ〜ミラノ-トリノ〜サンレモ〜カタルーニャ〜アルデンヌ〜ツール・ド・スイス〜ツール〜世界選と超豪華。ただしコース未発表ゆえ1月に変わる前提。マサル視点＝“才能はあるが詰めが甘い”と言われ続けた男が、カンパ＆パーティントンの新機材元年に『冷徹さ』を自分に課す——2027古典の見どころの一つ。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/i-cant-really-be-making-those-mistakes-anymore-tom-pidcock-admits-he-must-be-more-clinical-in-2027-as-he-reveals-provisional-race-plans/",
+            "d": "2026-12-09"
+          }
+        ],
+        "status": "確定＝本人の反省内容と暫定日程（本人談・Cyclingnews）。曖昧＝日程はコース未発表で変更含み。"
+      },
+      {
+        "id": "20261210-fdj-suez-2027-goal",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/n6akfBrk5GpA9N8PbuVvHK-2560-80.jpg",
+        "headline": "【レース・女子／昨日12/9】2026を席巻したFDJユナイテッド＝スエズ、2027の“最大の目標”は勝利数ではない——『違う勝ち方ができる、革新できる』",
+        "layer1": "2026年の女子界を勝利数で席巻したFDJユナイテッド＝スエズが、2027年の“最大の目標”は意外にも「もっと勝つこと」ではない、とCyclingnewsに語った。チームは『私たちは違う勝ち方ができるし、革新もできる』と強調。",
+        "layer2": "何を狙うのか——数で押す段階は過ぎ、“勝ち方の質”と戦術の革新、そしてチームの長期的な積み上げへ軸足を移す、という趣旨。強豪が頂点に立った翌年に陥りがちな『守りの年』ではなく、あえて自分たちのスタイルを更新しにいく姿勢。マサル的に効く読み＝女子レースは“勝てば満足”から“どう勝つか・どう見せるか”の時代へ。これはショートやブログで『なぜ女子レースが今おもしろいか』を語る良い切り口になる。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/we-can-win-differently-we-can-innovate-fdj-united-suez-dominated-in-2026-but-their-biggest-goal-for-2027-isnt-what-you-think/",
+            "d": "2026-12-09"
+          }
+        ],
+        "status": "確定＝2026の優位と『違う勝ち方・革新』という2027方針（チーム談・Cyclingnews）。曖昧＝具体的な数値目標やレース割りは記事で未詳。"
+      },
+      {
+        "id": "20261210-glasgow-cx-worldcup",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/aPsxPE3a2rHXz788HdAgBE-2000-80.jpg",
+        "headline": "【レース・クロス／今週末12/13】シクロクロスW杯が『12年ぶりに英国』——スコットランド初開催グラスゴー、ブラント筆頭に超豪華スタートリスト、地元メイソンが主役狙う",
+        "layer1": "UCIシクロクロスW杯第3戦が、今週末12/13（日）にスコットランド・グラスゴーのケルヴィングローヴ公園で開かれる。W杯が英国に来るのは12年ぶり（前回2014年ミルトン・キーンズ）、スコットランドでは史上初。チケットは完売、追加3,000枚で収容1.5万人に拡大。",
+        "layer2": "誰が走るか——女子はW杯連覇中のルシンダ・ブラントを筆頭に、セイリン・アルバラド、アマンディン・フケネ、タボールで初勝利のサラ・カサソーラ、ゾーイ・バクステッド、シリン・ファンアンローイ（『超泥レースになる』と予告）。男子はファントゥーレンハウトに、地元リンリスゴー出身のキャメロン・メイソン（直近スーパープレスティージュで快勝）が“ホームの大一番”で挑む。英女王者アナ・フリン（エジンバラ）も地元の目玉。U19も新設。マサル視点＝泥とホームの熱狂というクロスの醍醐味が詰まった一戦、週末の“観る”ネタに最適。",
+        "sources": [
+          {
+            "t": "road.cc（12/9ライブブログ・スタートリスト/コース）",
+            "u": "https://road.cc/news/cycling-live-blog-9-december-2026",
+            "d": "2026-12-09"
+          },
+          {
+            "t": "Escape Collective（開催背景）",
+            "u": "https://escapecollective.com/cx-world-cup-heads-to-glasgow-in-december-2026/",
+            "d": "2026-03-03"
+          }
+        ],
+        "status": "確定＝12/13グラスゴー開催・12年ぶり英国・完売/増枠・主要スタートリスト。曖昧＝詳細なコース図とスタート時刻は要確認。"
+      },
+      {
+        "id": "20261210-dowsett-greenedge",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/SjohbBKs5V3SKCmUHVEGzd-2100-80.jpg",
+        "headline": "【レース・人間ドラマ／昨日12/9】元アワーレコード保持者アレックス・ダウセットが豪グリーンエッジに“技術パフォーマンスM”で復帰——血友病を抱えて走った男の第二章",
+        "layer1": "かつてアワーレコード（1時間走）保持者だったアレックス・ダウセット（英）が、オーストラリアのグリーンエッジ・サイクリング組織に『テクニカル・パフォーマンス・マネージャー』として加わった。選手を退いた後のバックルームでの新たな役割。",
+        "layer2": "なぜ心に残るか——ダウセットは血友病（血が止まりにくい難病）を公表しながらプロを続け、2015年にアワーレコードを樹立した稀有な選手。引退後も自転車の中で“機材と数値で勝たせる側”に回る道を選んだ。シャックリー（心臓病で引退→DS復帰）に続く『走れなくなっても別の形で残る』流れ。マサル視点＝機材・空力・データで1秒を削る仕事は、ショップの“フィッティング／機材提案で速くする”思想とも地続き。選手の第二の人生は、速報より深く刺さる物語。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/former-world-hour-record-holder-joins-backroom-staff-at-australian-squad-greenedge-cycling/",
+            "d": "2026-12-09"
+          }
+        ],
+        "status": "確定＝ダウセットのグリーンエッジ就任・役職（Cyclingnews）。背景の血友病/アワーレコードは既知情報。"
+      },
+      {
+        "id": "20261210-uae-marble-gold-kit",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/mRptu5Ct8Z4DWMGzh6cHb3-2100-80.jpg",
+        "headline": "【トレンド・新ジャージ／昨日12/9】王者UAEチーム・エミレーツXRGが2027新ジャージ公開——“赤”を捨てて『大理石＋ゴールド』の高級路線へ",
+        "layer1": "ポガチャルを擁する最強軍団UAEチーム・エミレーツXRGが、2027年の新ジャージを発表。これまでの象徴だった赤系アクセントを外し、『マーブル（大理石）＋ゴールド』の配色に一新した。",
+        "layer2": "何を狙った配色か——王座に君臨するチームが“勝者の風格”を大理石とゴールドで表現した、いわば『格』の可視化。昨日お届けしたグルパマFDJの白基調やデカトロンの気流モチーフに続く、2027ジャージお披露目ラッシュの一角。マサル視点＝強いチームの新ジャージは、毎年レプリカ・小物の“欲しい”を生む商機。『今年のUAEは大理石柄』は接客の小ネタになり、配色トレンド（彩度を抑えた高級路線）はアパレル仕入れの目利きにも効く。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/uae-team-emirates-xrg-reveal-new-look-for-2027-featuring-marble-and-gold-colour-scheme/",
+            "d": "2026-12-09"
+          },
+          {
+            "t": "Escape Collective",
+            "u": "https://escapecollective.com/red-bull-bora-hansgrohe-adds-visa-as-a-secondary-sponsor/",
+            "d": "2026-12-09"
+          }
+        ],
+        "status": "確定＝UAEが2027で赤を外し大理石＋ゴールドへ刷新（Cyclingnews）。曖昧＝サプライヤー/詳細素材は記事で未詳。"
+      },
+      {
+        "id": "20261210-factor-wide-fork-leak",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/049bfbab-1534-41ac-9377-8960ec146e4a/bd123904-c93a-40b3-a67b-9a92fcca2b0a/thumbnails/a304e8f7-3c3f-40ec-b257-fd50356aa284.png?appId=32337f2f-7841-4ef6-a233-d1f001580530&platform=WEB&w=1200",
+        "headline": "【パーツ・機材最前線／X流出・昨日12/9】ファクターの未発表エアロロードがバーレーン合宿で流出——グラベル用の『超ワイドフォーク』をロードに移植か",
+        "layer1": "Xに投稿された動画で、スペインのバーレーン・ヴィクトリアス合宿に未発表のファクター製ロードが映り込んだ。現行オストロVAM（最終更新2024年2月）の後継とみられ、注目は“脚の通り道が広い”超ワイドなフォーク。",
+        "layer2": "何が新しいのか（裏取り）——BikeRadarによれば、このフォークは9月発表のグラベル車『エララ』の“プラナー・フォーク・インテグレーション”由来で、ファクター・ワンのバヨネット式ではなく通常ステアラー。狙いは『幅広の脚で層流を乱し、ライダーの動く脚がより“乱れた空気”の中を通ることで、脚とホイール＝タイヤ周りの空気が効率よく流れる』という空力理論。後三角は現行オストロVAM寄り。※現状は“Xの流出動画”が出所＝未発表で、仕様・クリアランス・価格・時期・実測空力値はいずれも不明。マサル視点＝『広いフォーク＝速い』は本当か、各社が今まさに賭けている最前線。実測が出るまでは“話題先行”として扱うのが誠実。",
+        "sources": [
+          {
+            "t": "BikeRadar",
+            "u": "https://www.bikeradar.com/news/unreleased-factor-bike-with-ultra-wide-fork-leaks-from-bahrain-victorious-training-camp",
+            "d": "2026-12-09"
+          }
+        ],
+        "status": "確定＝X流出動画の存在・ワイドフォーク（エララ由来）の形状・ファクターの空力説明（BikeRadar）。曖昧＝未発表ゆえ仕様/クリアランス/価格/時期/実測空力は全て不明（※Xで話題、実測は要裏取り）。"
+      },
+      {
+        "id": "20261210-elitewheels-drive-ultra",
+        "genre": "wheel",
+        "genreLabel": "WHEEL",
+        "genreJa": "ホイール",
+        "hot": false,
+        "image": "https://www.cyclistshub.com/wp-content/uploads/2026/12/Elitewheels-DRIVE-Ultra-Introduced.avif",
+        "headline": "【ホイール・中華カーボン／12/2発表】エリートホイールズが『1kg切り』カーボンスポーク新作ドライブ・ウルトラ40D/50D——独NONPLUS共同開発ハブ、スポークは1本ずつ交換可",
+        "layer1": "中華カーボンの実力派エリートホイールズが、12/2にカーボンスポーク採用の新作『ドライブ・ウルトラ 40D／50D』を発表（プレスリリースは12/7）。公称“サブ1kg（1kg切り）”のロード用ホイールセットで、ドイツのNONPLUSと共同開発したハブを積む。",
+        "layer2": "何が刺さるか——スポークは3.2mmの両ねじカーボンで前18本・後24本、しかも『1本ずつ交換できる』設計。カーボンスポークは“折れたら終わり/高額修理”の不安がつきまとうが、単品交換できるならアフターの現実味が増す。マサル視点＝①“中華も自社開発ハブ＋欧州協業”で中身を語れる時代、②弊社の8LIEN/CRW/GOOSYNN/NEPEST勢を売るとき『カーボンスポークは修理どうするの?』は必ず出る質問——“1本交換可か否か”を仕入れ・接客の判断軸にできる。※公称重量は実測で裏取りしてから数字を出すのが安全。",
+        "sources": [
+          {
+            "t": "Cyclistshub",
+            "u": "https://www.cyclistshub.com/elitewheels-drive-ultra-introduced/",
+            "d": "2026-12-07"
+          }
+        ],
+        "status": "確定＝12/2発表・カーボンスポーク本数・NONPLUS共同開発ハブ・1本交換可・サブ1kg公称（Cyclistshub）。曖昧＝実測重量/実売価格は要裏取り。"
+      },
+      {
+        "id": "20261210-dutch-ebike-plates",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/roadcc/bike-number-plate-riese-und-muller-nevo-speed-pedelec_0.jpg",
+        "headline": "【経営メモ・市場／規制トレンド・昨日12/9】オランダ政府案『全Eバイクにナンバープレートと登録を』——500万人超に影響、“自転車の自動車化”は日本の青切符時代にも効く補助線",
+        "layer1": "road.cc報。オランダ政府が新たな自転車安全計画の一環として、“すべてのEバイク（電動アシスト）にナンバープレートと登録を義務付ける”案を検討していると報じられた。実現すれば500万人超のライダーに影響する大規模な規制。",
+        "layer2": "なぜ日本のショップに効くか——自転車を“もっと車に近い乗り物”として管理する流れは欧州発で強まっており、日本の『青切符（2026年4月〜16歳以上に反則金制度）』と同じ方向の潮流。客の不安（取り締まり・ルール・反則金）は年々“接客で必ず触れる話題”になる。マサル視点＝①安全・ルール順守を“売り”にできる店が信頼される時代、②Eバイク／電アシの販売では『登録・保険・ルール』の説明がそのまま付加価値に。規制は面倒ではなく“丁寧に説明できる店”の差別化材料になる。※オランダの案は検討段階で未確定。",
+        "sources": [
+          {
+            "t": "road.cc (eBikeTips)",
+            "u": "https://road.cc/ebiketips/news/all-e-bikes-could-require-number-plates-and-registration-under-dutch-governments-new-cycling-safety-plans",
+            "d": "2026-12-09"
+          }
+        ],
+        "status": "確定＝オランダ政府が全Eバイクのナンバー/登録義務化を検討と報道（road.cc）。曖昧＝あくまで検討段階・施行時期/範囲は未定。日本の青切符との“方向性の一致”は解釈。"
+      },
+      {
+        "id": "20261210-driver-danger-winter",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/2026/12/Steven-Squires-sentenced-to-life-in-prison-for-cyclists-murder.jpg",
+        "headline": "【初中級・自己防衛／昨日12/9】ひき逃げ運転手にカナダで“終身刑”——プロも冬に次々はねられるいま、初中級が路上で命を守る3点",
+        "layer1": "road.cc報。カナダでサイクリストのロッド・ケリーさんをひき逃げで死なせた運転手に終身刑が言い渡された。英国でも高齢ドライバーが交差点から出てサイクリストに重傷（頸部・背中・肋骨・肩甲骨骨折＋肺の一部虚脱）を負わせた事件が12/7に裁判へ。この冬はベン・オコーナーら“プロが次々と車にやられる”異常事態が続く。",
+        "layer2": "初中級が外さない3点（潜って得た実務）——①『被視認性』：冬は日照が短く薄暮が長い。昼間用デイライト（点滅テールランプ＋リフレクター）を“昼でも点ける”。暗色ウェアより反射材の面積がものを言う。②『交差点を信じない』：事故の多くは“脇道から出てくる車”。交差点・合流では必ずアイコンタクトが取れるまで加速しない、車の前輪の向きを見る。③『ドラレコ／リアレーダー』：万一の立証と、後方接近の“気づき”の両方に効く。報道が『車にはねられた』と書きがちな受け身表現に流されず、“自分の身は自分で可視化して守る”のが現実解。マサル視点＝冬の安全トークはそのまま灯火類・反射材・レーダーの提案につながる。",
+        "sources": [
+          {
+            "t": "road.cc（終身刑）",
+            "u": "https://road.cc/news/life-sentence-for-hit-and-run-driver-who-murdered-cyclist-in-canada",
+            "d": "2026-12-09"
+          },
+          {
+            "t": "road.cc（12/9ライブブログ・頸部骨折の件/プロ被害）",
+            "u": "https://road.cc/news/cycling-live-blog-9-december-2026",
+            "d": "2026-12-09"
+          }
+        ],
+        "status": "確定＝カナダの終身刑判決・英国の裁判（12/7）・この冬のプロ被害（road.cc）。3点は一般的な安全実務の整理。"
+      },
+      {
+        "id": "20261210-32inch-wheel-frontier",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/049bfbab-1534-41ac-9377-8960ec146e4a/618a8d9a-1e9e-49fa-a58c-f6c31653310d/thumbnails/4fa0b79c-db74-4f97-836d-4ccdea02017f.jpg?appId=32337f2f-7841-4ef6-a233-d1f001580530&platform=WEB&w=1200",
+        "headline": "【トレンド・機材の“次の規格”／12/1】ピレリが『32インチ』タイヤに本腰、ロックショックス新フォークも流出——“ホイール径がまた変わる”地殻変動",
+        "layer1": "BikeRadar報。ピレリが32インチ（29インチより大径）のスコーピオンRHをフィールドテスト中で、2027年初頭の正式リリースを狙う。トレック未発表の32インチXC車で実戦投入され、ユタのXCOで2位に入った。プレス画像にはロックショックス新型SIDアルティメットらしきフォークも写り込んだ。",
+        "layer2": "ロードにどう波及するか——いまはMTB/XC発の話だが、“タイヤとホイールはまだ大きく・広くなる余地がある”という潮流そのものが論点。マキシス（Aspen）に続き、シュワルベ/ヴィットリアが来年の製品化を計画、ケンダ/テラヴェイル/ヴィーも開発中。ロードでも40mm級ワイド化（ラウフBC-R）やワイドフォーク（本日のファクター）と同根で、『転がり・エアロ・接地のバランスを径とワイド化で取り直す』実験が各カテゴリ同時進行。マサル視点＝“規格が動く年”はホイール・タイヤの買い替え需要と相談が増える。弊社カーボンのワイドリム対応を“次の規格に備える一台”として語れる。※32インチは検証段階、ロードへの直接移植はまだ先。",
+        "sources": [
+          {
+            "t": "BikeRadar",
+            "u": "https://www.bikeradar.com/news/pirelli-scorpion-rh-32in-tyres",
+            "d": "2026-12-01"
+          }
+        ],
+        "status": "確定＝ピレリ32インチの実戦テスト/2027初頭予定・各社の32インチ計画・RockShox新フォーク流出（BikeRadar）。曖昧＝ロードへの波及は現時点で解釈・時期未定。"
+      },
+      {
+        "id": "20261210-festive-deals-signal",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/sUCpGpaHPXt7gUQPkbRDym-655-80.png",
+        "headline": "【経営メモ・市場／競合の値引き温度・昨日12/9】海外大手ECは“ブラックフライデー後も”最大51%オフの年末ギフト合戦——国内は『値引きの次』で勝負",
+        "layer1": "Cyclingnewsが『サイクリストへのクリスマスギフト18選、シグマ・スポーツで最大51%オフ』を掲載。ブラックフライデー（国内の多くは12/7で終了）が終わっても、海外大手ECは年末ギフト需要に向けて“半額級”の在庫処分・値引きを継続している。",
+        "layer2": "ショップ経営にどう効くか（競合の値引き温度を読む）——海外ECの最大51%オフは、型落ちウェア・アクセサリ・小物中心の“在庫を現金化する”動き。弊社が同じ土俵（単純値引き）で殴り合うのは消耗戦。マサル視点＝①値引きの主戦場は小物・アパレルで、“フィッティング／中華カーボンの実物確認／アフター”は価格では奪われない領域、②年末〜1月は客が『海外で安い』を持ち込みやすい時期なので、“正規・保証・ローカルアフター”を言語化して提示するのが効く（先日のエイビアン正規流通の話と同じ構図）。『安い理由』と『うちで買う理由』を1枚で説明できる店が残る。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/cycling-kit-accessories/buying-christmas-gifts-for-a-cyclist-here-are-my-18-festive-picks-from-sigma-sports-with-up-to-51-percent-off/",
+            "d": "2026-12-09"
+          }
+        ],
+        "status": "確定＝海外大手ECが年末に最大51%オフのギフト値引きを継続（Cyclingnews掲載）。経営への示唆は解釈（値引き合戦を避け付加価値で差別化）。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。移籍・新チーム・新ジャージの発表ラッシュで2027年の地図が一気に動きました。中華カーボンは米プロ女子チームの『冠』へ、ピナレロはカンパ＆豪の超軽量ホイールと組む——一方でレース界は『車との事故』が止まりません。",
     "cards": [
