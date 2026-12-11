@@ -1,5 +1,263 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-12",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、13本。きのう12/11は“契約と離脱”の一日——ピクニックのライセンス却下→CAS提訴、トレックの8,730台リコール、ラファの大リストラ。レースはレムコがクラシック総攻めを宣言、そしてトゥゼが静かに引退しました。",
+    "cards": [
+      {
+        "id": "20261212-touze-retire",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/qUM4UApybBA4xumZQNH4mf.jpg",
+        "headline": "【🔥今日の一本・レース／人間ドラマ・昨日12/11・続報】コフィディスのダミアン・トゥゼ（30）が引退——『終わってよかったと思う』、脾臓破裂・腸穿孔、病院は“地獄への旅”だった",
+        "layer1": "今年2月ツアー・オブ・オマーン第4ステージ、ゴール約40km手前でボトルを飲もうとしてキャッツアイ（路面の反射鋲）に乗り上げ、ガードレール越しに砂利の溝へ転落。脾臓破裂・腸穿孔・脚の骨折という瀕死の大落車から復帰を目指していたトゥゼが、ついに引退を表明した。",
+        "layer2": "11/5にうちでも『まるで地獄だった』と再建を目指す姿を取り上げたが、体が戻らなかった。本人は病院間の移送を『地獄への旅』、現地病院を『大惨事（カーネイジ）』と呼び、命に関わる感染症も経験——落車から約10日後にベルギーへ緊急搬送され手術。いまも腹部の不調が『良くならず』炭水化物の消化に難がある。だから『終わってよかった』と。速報の“その後”にある現実。きっかけはボトルと路面の突起という、誰にでも起きうる発端だった。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/news/french-rider-retires-after-horror-crash-and-hospital-hell",
+            "d": "2026-12-11"
+          }
+        ],
+        "status": "確定＝本人の引退表明と負傷・後遺の内容（Cycling Weekly）。11/5の“再建を目指す”からの続報。"
+      },
+      {
+        "id": "20261212-picnic-cas",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/3VfeKjt2aykGZixxs4gkvn.png",
+        "headline": "【レース・激震／昨日12/11】ピクニック・ポストNLが2027年WorldTourライセンス却下→『直ちにCAS提訴』——男女とも最高峰から転落の危機",
+        "layer1": "UCIが2027年のWorldTeamライセンスをピクニック・ポストNL（男女）に与えないと決定。チームは『この決定は衝撃だ、同意できない。直ちにスポーツ仲裁裁判所（CAS）に提訴する』と即応した。",
+        "layer2": "UCI規定ではライセンス判断の不服申立先はCASのみ。提訴中、UCIは男子上位4・女子上位2のProTeamをWorldTour戦に招待する運用で、現状ピクニックはそこから外れる。2026年の不振で、申立が通らなければ“自動招待の上位4”にも入れない恐れがある。似た前例は2013年のカチューシャ——CASが申立を認め、WorldTour枠が復活した。“恐怖の文化”疑惑・サプライヤー破綻に続く痛打で、名門が一夜で格下げの瀬戸際に。※却下の正式理由は未公表。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/picnic-postnl-begin-legal-battle-with-uci-after-shock-rejection-of-worldtour-licences-for-2027/",
+            "d": "2026-12-11"
+          },
+          {
+            "t": "road.cc",
+            "u": "https://road.cc/news/picnic-refused-licence",
+            "d": "2026-12-11"
+          }
+        ],
+        "status": "確定＝UCIの却下とチームのCAS提訴方針。曖昧＝却下の正式理由は未公表（要続報）。"
+      },
+      {
+        "id": "20261212-remco-msr",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/TiJ6gPbk6upBFU55f8SQ3j.jpg",
+        "headline": "【レース・クラシック総攻め／昨日12/11】エヴェネプール、2027はミラノ〜サンレモ初出場——『5つ全部勝つのが大きな夢』、春はモニュメント総なめ狙い",
+        "layer1": "マヨルカ合宿でレムコ・エヴェネプールが2027春の計画を公表。オムロープ初出場→ミラノ〜サンレモ（3/20）初出場→ロンド→アムステル→リエージュまでクラシックを総攻めする。パリ〜ルーベは今回見送り。",
+        "layer2": "日程はオムロープ(2/27)、パリ〜ニースかティレーノ、ミラノ〜サンレモ(3/20)、E3(調整中)、ロンド(4/4)、アムステル(4/18)、フレーシュ(調整中)、リエージュ(4/25)。本人『モニュメント5つ全部勝つのが大きな夢』『リエージュまでほぼフルのクラシックを走れる準備ができたと感じた』。その後5〜6月に休養を挟み7月ツールは単独エース、8月世界選、10月ロンバルディア。ルーベは『まだ何年もある』と将来に含みを残した。ポガチャルの怪我明けと重なる春——“もう一人の主役”が石畳にも手を伸ばす。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/remco-evenepoel-to-make-milan-san-remo-debut-in-2027-as-he-expands-classics-calendar-ahead-of-tour-de-france-bid/",
+            "d": "2026-12-11"
+          }
+        ],
+        "status": "確定＝本人の2027計画と日程（Cyclingnews）。一部レースは調整中。"
+      },
+      {
+        "id": "20261212-lipowitz-giro",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/xgLoaxHhnrBeLBV2wx2KfG.jpg",
+        "headline": "【レース・2027布陣／昨日12/11】リポヴィッツが『一歩引く』——2027はジロでレッドブル“三枚看板”、本命ツールは2028に照準",
+        "layer1": "フロリアン・リポヴィッツが2027年ジロ・デ・イタリア（5月）を、ヤイ・ヒンドレー、ジュリオ・ペリッツァーリと並ぶレッドブル3リーダーの一角で走る。ツールはレムコ・エヴェネプールが単独エース。",
+        "layer2": "スポーツ統括のデンプスターは『序列はある』——リポヴィッツとヒンドレーが共同リーダー、ペリッツァーリは一段下の控え、と整理した。リポヴィッツは2025ツール総合3位、2026ツールは第16ステージTTで落車リタイア。本人『誰もグランツールで単独エースの重圧は背負いたくない』『一歩引いた方がいい』と語り、本命は2028ツール、2027コースはTTの長いレムコ向きとの読み。2024ジロは第6ステージで病気リタイア——雪辱の舞台でもある。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/training-camps/maybe-its-better-to-step-a-little-bit-back-florian-lipowitz-to-take-a-stab-at-the-giro-d-italia-as-part-of-red-bulls-three-leader-approach/",
+            "d": "2026-12-11"
+          }
+        ],
+        "status": "確定＝本人・チーム幹部の発言（Cyclingnews）。"
+      },
+      {
+        "id": "20261212-kopecky-tdu",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/pAmMEjNMHGtgsATp4AtwKK.jpg",
+        "headline": "【レース・女子／昨日12/10】コペッキが初のツアー・ダウンアンダーで開幕——『違うアプローチを』、いつものオムロープを離れ豪州へ",
+        "layer1": "ロッテ・コペッキ（SD Worx-Protime）が2027シーズンを、3日間の女子サントス・ツアー・ダウンアンダー（1/22〜24）で開幕する。初出場で、例年のオムロープ開幕から一転した。",
+        "layer2": "本人『毎年TDUを見て、すべてがクールでリラックスして見える…でもフルガスのレース』『違うアプローチを楽しみにしている』。近年は怪我と高い期待で苦しいシーズンが続いた、心機一転の遠征だ。TDU後は1/30のケイデル・エヴァンス・グレートオーシャンロードへ。レースディレクターのオグレディは彼女の参戦を『イベントにとって大きな瞬間』と歓迎した。女王の“南半球開幕”は、来季の勢力図を占う前哨戦になる。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/a-different-approach-lotte-kopecky-shakes-up-2027-season-start-by-heading-to-tour-down-under-for-the-first-time/",
+            "d": "2026-12-10"
+          }
+        ],
+        "status": "確定＝本人の2027開幕計画と日程（Cyclingnews）。"
+      },
+      {
+        "id": "20261212-trek-marlin-recall",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/ozXDPbnhh9KX5e9HKvphNH.jpg",
+        "headline": "【経営メモ・市場／安全・昨日12/11】トレックが入門MTB『マーリン』8,730台をリコール『直ちに乗るのをやめて』——ヘッドチューブの素材不純物でフォーク脱落の恐れ",
+        "layer1": "トレックが入門MTB『マーリン4/5/6/7』（2026・2027年モデルの一部）計8,730台（うちカナダ約1,055台）を北米でリコール。ヘッドチューブ金属のシーム付近にある素材の不純物からクラックが入り、フォークがフレームから分離しうる転倒リスクが理由だ。",
+        "layer2": "販売は6〜10月、価格は$600〜1,400。負傷報告は今のところゼロ。対象かはシリアル番号チェッカーで確認し、該当車はディーラーで廃棄→無償交換。トレックは『ご不便をおかけし深くお詫びする』とした。ショップ目線の学び——“入門価格帯×大量生産”でも素材欠陥は起きる。国内でも『フレームのクラック＝即停止』という初期対応と、メーカー保証（交換・廃棄の流れ）を客にその場で説明できる体制が、信頼と再来店につながる。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/news/trek-recalls-8-700-bikes-due-to-manufacturing-defect-tells-people-to-immediately-stop-riding",
+            "d": "2026-12-11"
+          }
+        ],
+        "status": "確定＝リコール台数8,730・対象モデル・原因・遡上措置（Cycling Weekly／米CPSC）。"
+      },
+      {
+        "id": "20261212-rapha-reset",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/2026/12/Copy-of-RAPHA_SS26_ProTeam_JF__V1A4961_Grey-1024x683.jpg",
+        "headline": "【経営メモ・市場／ブランド経営・12/10】ラファが『リセットの時』——英本社145→70人へ半減報道、9期連続の最終赤字、クラブハウスも追加閉店",
+        "layer1": "高級サイクルウェアのラファが大リストラへ。報道ではロンドン本社を145→70人へ削減、クラブハウスも追加閉店（メルボルン・コペンハーゲンが年内閉鎖予定、先行してマンチェスターも）。",
+        "layer2": "営業損失は倍増して£560万、純損失は9期連続。9月にCEOフラン・ミラーが退任していた。エスケープ・コレクティブは、ウォルマート創業家ウォルトン家が再建のためアーカンソーの自動車・トラクター販売CEOを“正式な役職なし”で招いたと報道（＝未確認）。ラファ自身は『活気ある長期成長と持続性に向けた体制づくり』と説明する。先月うちで“レッドブルのウェアサプライヤー復帰”を取り上げた裏で、本体はこの状態。高級路線でも“直販ブランドの冬”は厳しい——価格と在庫の持ち方への示唆。※人員半減・ウォルトン家関与は報道ベースで要裏取り。",
+        "sources": [
+          {
+            "t": "road.cc",
+            "u": "https://road.cc/news/rapha-confirm-reset",
+            "d": "2026-12-10"
+          }
+        ],
+        "status": "確定＝リストラ着手と赤字（road.cc）。曖昧＝人員半減の数字・ウォルトン家の関与は報道ベース、要裏取り。"
+      },
+      {
+        "id": "20261212-uci-roadmap",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/cMGdz3SrdrMi5SiUTeZMdK.jpg",
+        "headline": "【経営メモ・市場／業界改革・昨日12/11・続報】UCI『現状維持は選択肢にない』——プロ自転車改革の4年ロードマップ、経済モデルは2030目標",
+        "layer1": "UCIが改革ステアリング委員会（UCI・PCC・主催者AIOCC・チームAIGCP・選手CPAら）の合意を受け、4年計画の改革ロードマップを発表。ラパルティエン会長は『現状維持は選択肢にない』と述べた。",
+        "layer2": "槍玉は“過密なカレンダー”と“複雑すぎる出場ルール”（ファンに分かりにくい）、加えて安全・公正・ファン体験・スポンサー依存の経済モデル。今後1年で提案を起草し技術作業部会で検証する——まず「プロダクト（構成・カテゴリ・カレンダー・出場規則）」、続いてファン向け共通デジタル基盤と、戦力均衡のための財務ルール。最初の変更は早くて2029年、経済モデルは2030目標。先週報じた24チームの新団体CCGとも“UCIの傘の下”で歩調を合わせる狙い。GPマルセイエーズ中止やピクニック却下と地続きの“財政の悲鳴”への、UCIからの回答だ。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/rules/the-status-quo-is-not-an-option-uci-issues-roadmap-for-professional-cycling-reform-over-next-four-years/",
+            "d": "2026-12-11"
+          }
+        ],
+        "status": "確定＝UCIロードマップの発表内容（Cyclingnews）。12/5のUCI改革方針からの続報。"
+      },
+      {
+        "id": "20261212-specialized-gravel",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/uapxJtcUXmr7krxvRwHyFB.jpg",
+        "headline": "【経営メモ・市場／グラベル経済・昨日12/10】スペシャライズドが“オフロード”を『グラベル』へ改称——元WTプロ・ブックウォルターを招き5人体制、ユタに新サポート拠点",
+        "layer1": "スペシャライズドが2027年、チームを『スペシャライズド・オフロード』から『スペシャライズド・グラベル』へ改称。元WorldTourプロのブレント・ブックウォルターをHead of Sportに迎え、ソルトレイクシティ（ユタ）に新サービスコース＆レース支援拠点を構える。",
+        "layer2": "顔ぶれはマッツ・ヴュルツ・シュミット、ソフィア・ゴメス・ビジャファニェ、キーガン・スウェンソン、ゲーリケ・スフルーズ、マット・ビアーズの5人（離脱はMTB6冠のラングヴァドのみ）。2026はグラベル・アースSとライフタイム・グランプリで王座、アンバウンド200も全員5位以内。機材はロバル（Roval）ホイール＋ボディジオメトリ、SRAM・ロックショックス・ヴェロシオ。ブランドが“ブランド名にグラベル”を掲げる＝グラベルが売り場として独立した証。日本でも太タイヤ×ドロップの入口商材として、ホイール・タイヤの提案余地が広がる。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/specialized-gravel-more-equipped-than-ever-with-addition-of-former-worldtour-pro-brent-bookwalter-as-coach-for-five-rider-team/",
+            "d": "2026-12-10"
+          }
+        ],
+        "status": "確定＝チーム改称・体制・ロスター・拠点（Cyclingnews）。"
+      },
+      {
+        "id": "20261212-foray-fold",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/2026/12/2026-Foray-Bike-outdoors-with-rider--1024x683.jpeg",
+        "headline": "【パーツ・新機軸／昨日12/11発表】英フォーレイの“フルサイズ級”カーボン折りたたみ——特許ステアリングで前端剛性、£3,699〜、初回50台限定",
+        "layer1": "新興英ブランド、フォーレイが折りたたみ車を発表。カーボンフレーム＋創業者が6年かけた特許ステアリング機構で『長いステアリングコラムのたわみを減らし、フルサイズ車の操舵精度と前端剛性』を謳う。",
+        "layer2": "折り畳みサイズ720×655×350mm（ブロンプトン585×565×270mmより大きめ）、18インチ×50mmタイヤ、トレール60mm、ゲイツのベルトドライブ、マグラ油圧ディスク、エルゴンのサドル／グリップ。構成はForay A 1（£3,699・シングル）／A 9（£4,699・9速ハブ）／A 14（£5,499・ローロフ14速）／E 1（£6,499・Zehus250Wハブモーター）。『既製の汎用部品で普通のショップが整備できる』が売り。road.ccは未試乗＝走行性能・重量は未公表。試乗はQ2 2027・納車Q3 2027、初回50台（返金可の50%デポジット）。“高級折りたたみ”の新顔。",
+        "sources": [
+          {
+            "t": "road.cc",
+            "u": "https://road.cc/tech-news/can-a-folding-bike-really-ride-like-a-full-size-bike-foray-thinks-it-has-the-answe",
+            "d": "2026-12-11"
+          }
+        ],
+        "status": "確定＝スペックと価格（road.cc）。曖昧＝走行性能・重量は未公表（試乗前）。"
+      },
+      {
+        "id": "20261212-ebike-kit-prosecution",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/2026/12/Screenshot-2026-12-11-132149-1024x683.png",
+        "headline": "【初中級・自己防衛／昨日12/11】違法Eバイク変換キット販売で英2店が有罪——500Wで速度超過＋火災リスク、『評判ある店で買え』",
+        "layer1": "ロンドン・タワーハムレッツ区がEバイク変換キットの違法販売で2店を摘発、有罪に。ローマン・バイクス（店主£3,600）とロンドン・バイクス（取締役£10,000）が罰金・費用を科された。英法は出力250W・15.5mphで制限、売られたキットは500Wだった。",
+        "layer2": "裁判官は違法改造車を『とてつもなく危険』『悪用されれば大混乱を招く』と断じた。危険は二つ——①出力・速度の超過、②違法バッテリーの火災リスク（英国では2023年にEバイク火災で11人が死亡）。電気安全団体は『必ず評判ある正規小売・メーカーで』と呼びかけた。店主の1人は『小遣い稼ぎのつもりだった』、仕入れは『中国の人物から大口注文を持ちかけられた』と供述。初中級への教訓は明快——“安い出力アップ”の裏に発火と違法のリスク。正規・適法な製品を選ぶ理由がここにある。",
+        "sources": [
+          {
+            "t": "road.cc (ebiketips)",
+            "u": "https://road.cc/ebiketips/news/bike-shops-prosecuted-for-selling-lethal-illegal-e-bike-conversion-kits",
+            "d": "2026-12-11"
+          }
+        ],
+        "status": "確定＝有罪・罰金額・経緯・判事コメント（road.cc）。"
+      },
+      {
+        "id": "20261212-gtavi-bikes",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/RgEmmohhpHTm38Rr5VVD2C.png",
+        "headline": "【トレンド・X起点／12/10】GTA VIに自転車6種——でも『全部同じ乗り味、ガレージに保管すらできない』、“自転車＝移動手段じゃない”が透けると話題",
+        "layer1": "大作ゲーム『グランド・セフト・オートVI』に6種の自転車が登場。だがサイクリング・ウィークリーのレビューは『どれもスプリントで最高速に達し操作感もほぼ同じ、しかも車やバイクと違い自転車はガレージに保管できない＝手元に残せない』と指摘した。",
+        "layer2": "登場車はウォルター・クラッシャー（旧式マッスルバイク）、タフBMX、ウォルター・ロンバイク（シェア自転車）、ウォルター・クルーザー（50年代風）、デル・ペロ・スコーチャー（ハードテイルMTB）、エンデュレックス・エアロバイク（ピナレロDogma F似、推定約39.1mph）。筆者は『小さな不満』としつつ、“自転車はレジャーで実用の移動手段ではない”という社会通念をゲームが暗に追認している、と文化論に広げた。Xでもローディーが反応——“最速バイクがDogmaそっくり”が小さなバズに。※Xの盛り上がりは入口、裏取りは本記事。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/news/grand-theft-auto-vi-features-six-distinct-bicycle-designs-unfortunately-they-all-ride-the-same-and-you-cant-keep-any-of-them",
+            "d": "2026-12-10"
+          }
+        ],
+        "status": "確定＝ゲーム内の自転車種とレビュー内容（Cycling Weekly）。Xでの反応は“入口”として提示、裏は記事。"
+      },
+      {
+        "id": "20261212-best-cycling-cities",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/B6F47MYk98CPapsrVBaMS7.jpg",
+        "headline": "【トレンド・読み物／昨日12/11】世界“自転車に優しい街”ランキング2026——1位は満点の米マキナック島、英国では“アウトレットの町”ビスターが異例の高評価",
+        "layer1": "PeopleForBikesの年次『自転車に優しい都市』2026年版が公開。世界3,422都市を0〜100点で採点し、主に“守られた自転車レーン・専用路・安全な横断”といったインフラの質を評価する。",
+        "layer2": "1位は米マキナック島（満点100、そもそも自動車が原則禁止の島）、米オールドオーチャードやクレステッド・ビュートも100点。大都市ではブルックリンが最上位（世界207位・70点）。英国では“ロンドン市（シティ）”が最高（世界114位・78点）、ケンブリッジも78点。異例だったのはオックスフォードシャーの人口約4.1万の町ビスター——ファッションアウトレットで知られるが英10位・世界238位で、カーディフやエジンバラ、バース、ヨークを上回った。“インフラ重視”の採点は、青切符時代の日本で『どこに金をかけると安全が伸びるか』の補助線になる。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/news/a-new-list-of-the-best-cities-to-cycle-in-had-been-released-with-one-bizarre-british-location-scoring-very-highly",
+            "d": "2026-12-11"
+          }
+        ],
+        "status": "確定＝ランキングの主旨・上位都市・英国内順位（Cycling Weekly／PeopleForBikes）。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、10本。オフシーズンは“人の物語”が主役です。ピドコックは『僕らはサーカスの操り人形だ』と選手の安全へ本音、ヴィンゲゴーは『ワウトのルーベに自分の方が泣いた』と全快を報告、ダイガートは母国で再起。市場はグラベルの$80万マネーとスーダルから『クイックステップ』の名が消える節目を。",
     "cards": [
