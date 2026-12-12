@@ -1,5 +1,230 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-13",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、11本。昨日12/12はファンデルプールが『今季CX見送り』予想を覆して電撃参戦、ピクニックのWTライセンス問題は当事者バルギルが『倒産級の一撃だ』と悲鳴、レッドブルは『予算キャップを』と警鐘——業界が揺れた土曜でした。",
+    "cards": [
+      {
+        "id": "20261213-mvdp-cx",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/SakffTpXQjL9hGVdZwx6gg.jpg",
+        "headline": "【🔥今日の一本・レース／昨日12/12・電撃復帰】ファンデルプールが『今季はCX見送り』予想を覆し7戦のシクロクロス参戦を発表——12/19アントワープ開幕、ファンアールトと最大6度の“世界王者対決”",
+        "layer1": "今季はシクロクロスをほぼ回避かと見られていたマチュー・ファンデルプールが一転、12/19アントワープを皮切りに世界選（1/31オーステンデ）まで7戦（うち1戦は未確定）のCXプログラムを発表した。Xでもファンが沸いている。",
+        "layer2": "日程はアントワープ12/19・コクサイダ12/20・ハーフェレ12/26・ゾンホーフェン1/3・ハム1/23（未確定）・ホーヘルハイデ1/24・世界選オーステンデ1/31。ファンアールトも9戦のCX日程を公表済みで、両者が激突するのはワールドカップ数戦＋世界選、ハム次第で最大6回。2025-26の世界選は母国オランダのフルストだったが、2026-27はベルギー・オーステンデが舞台になる。",
+        "sources": [
+          {
+            "t": "エスケープ・コレクティブ（速報）",
+            "u": "https://escapecollective.com/dailynews/",
+            "d": "2026-12-12"
+          },
+          {
+            "t": "Cyclingnews（ファンアールト日程で裏取り）",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/wout-van-aert-reveals-nine-race-cyclo-cross-calendar-leading-up-to-bid-for-fourth-world-championships-title/",
+            "d": "2026-11"
+          }
+        ],
+        "status": "確定＝MVDPが7戦のCX参戦を発表（1戦未確定）・開幕は12/19アントワープ／曖昧＝ハム1/23の出走可否と最終的な対決回数。"
+      },
+      {
+        "id": "20261213-barguil-picnic",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/EdBYBNc5CKi9U39ZRBFZE9.jpg",
+        "headline": "【レース・人間ドラマ／昨日12/12・続報】ワレン・バルギルが悲痛『これは我々を終わらせる“ノックアウトの一撃”だ』——ピクニック・ポストNLのWTライセンス却下に「すべてが我々を潰すために行われている」",
+        "layer1": "UCIが財務面を理由にピクニック・ポストNLの2027WorldTourライセンスを却下（チームはCAS提訴中）。在籍3年のバルギルがレキップ紙に「我々にとってこれは倒産級のノックアウトの一撃だ」と胸中を明かした。",
+        "layer2": "バルギルは「あのシーズンで、スポンサーに一体何を売れるのか」と資金難を吐露。CASで敗れればProTeam降格となり、グランツール出場の保証を失いワイルドカードも不透明に。チームは2026年UCIランキング30位・勝利はわずか3という不振で、『恐怖の文化』を巡る独立調査やラピエール親会社倒産に伴うバイクサプライヤー探しも同時に重くのしかかる。",
+        "sources": [
+          {
+            "t": "Cyclingnews（発言元はレキップ）",
+            "u": "https://www.cyclingnews.com/pro-cycling/the-knockout-blow-that-will-be-our-undoing-warren-barguil-downbeat-on-picnic-postnl-status-as-uci-reject-worldtour-license-application/",
+            "d": "2026-12-12"
+          }
+        ],
+        "status": "確定＝バルギルがライセンス却下を悲観・チームはCAS提訴中／曖昧＝CASの判断とグランツール招待の可否。"
+      },
+      {
+        "id": "20261213-remco-tour",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/TGXFWo4E3BoY7sA5qnQoAH.jpg",
+        "headline": "【レース・2027の野望／昨日12/12】エヴェネプール『勝てると信じていなければ、そもそもスタートしない』——2027ツール本気宣言、立ちはだかるのはやはりポガチャル",
+        "layer1": "レムコ・エヴェネプールが2027年ツール・ド・フランスへ『勝ちにいく』と明言。「勝てると信じて挑まないなら、スタートする必要もない」と語った。",
+        "layer2": "本人は最大の壁をポガチャルと認め「簡単か？ とんでもない」。TTでも「彼は常に絶好調だから、15〜20秒しか奪えなくても驚かない」と現実も直視する。2026年は幾度もポガチャルの前に2位で、「彼がいなければ僕の戦績は違っていた」としつつ、その挑戦をむしろ『モチベーション』と前向きに捉えているのが今の心境だ。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/if-we-would-not-believe-i-can-try-and-go-for-the-win-we-would-not-have-to-start-remco-evenepoel-bullish-but-realistic-ahead-of-2027-tour-de-france-bid/",
+            "d": "2026-12-12"
+          }
+        ],
+        "status": "確定＝2027ツールで総合優勝を本気で狙うと公言／曖昧＝実際のTTタイム差やチーム体制は今後次第。"
+      },
+      {
+        "id": "20261213-uscx-nats",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/ZzXJFW9SgSpvBVytap3Rw.jpg",
+        "headline": "【レース・CX速報／昨日12/12】全米シクロクロス選手権でU23王者が決定——女子はカヤ・マスグレイブ、男子はギャレット・ベショア、エリートは今週末フェイエットビルで",
+        "layer1": "米アーカンソー州フェイエットビルで開催中の全米CX選手権。金曜夜のU23で、女子はカヤ・マスグレイブ（コンペティティブ・エッジ）、男子はギャレット・ベショアが戴冠した。",
+        "layer2": "U23女子は2位エリザベス・ナイト、3位エイダ・ワトソン。注目のエリート男女は今週末に決着する見込みで、米国の次世代が欧州CXへ挑む登竜門だ。同じ週末は欧州でもグラスゴーのワールドカップ（本日12/13・ケルビングローブ）が重なり、師走のシクロクロスが一気に加速する。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/races/usa-cycling-cyclocross-national-championships-2026/u23-women/results/",
+            "d": "2026-12-12"
+          }
+        ],
+        "status": "確定＝U23王者はマスグレイブ（女子）とベショア（男子）／曖昧＝エリート男女の結果は週末に判明。"
+      },
+      {
+        "id": "20261213-budget-cap",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/yRgcL3bheZJU2gWRz3mzUj.jpg",
+        "headline": "【経営メモ・市場／業界経済・昨日12/11】レッドブル代表デンク『危険な状況だ、予算キャップを』——ピクニック却下の翌日、推定€65mと€20mの“格差”に警鐘、F1を引き合いに",
+        "layer1": "ピクニックのライセンス却下の翌日、レッドブル・ボーラ代表ラルフ・デンクがWorldTourに『予算キャップ』導入を要求。「WorldTourは非常に高額になっている、危険な状況だ」と述べた。",
+        "layer2": "デンクはF1を引き合いに「最良の形は予算キャップだけでなく、まったく新しい経済モデルだ」と主張。推定ではUAEが約€65m、レッドブルもそれに迫る一方、ピクニックの2026年予算は約€20mとされ、17位と最富豪の差は巨大だという。ただしレッドブルは、多くの有力チームが支持する改革団体CCGには「すぐには参加しない」と距離を置く。前日にはVisaを新スポンサーに発表したばかりだ。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/its-a-dangerous-situation-red-bull-boss-calls-for-budget-cap-in-pro-cycling-after-picnic-postnl-licence-refusal/",
+            "d": "2026-12-11"
+          }
+        ],
+        "status": "確定＝デンクが予算キャップ導入を公に要求／曖昧＝各チーム予算は推定値、改革の実現時期は不透明。"
+      },
+      {
+        "id": "20261213-alula-exit",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/xutwKpW9hABXababEB6YUN.jpg",
+        "headline": "【経営メモ・市場／スポンサー撤退・12/11更新】名門ジェイコのタイトルから『アルウラ』が消える気配——UCI2027登録は“ジェイコ・グリーンエッジ”、中東情勢で更新協議が停滞",
+        "layer1": "UCIの2027年WorldTour登録リストに、豪ジェイコのチームが『チーム・ジェイコ・グリーンエッジ』名で記載された。約5年半タイトルスポンサーを務めたサウジ『アルウラ』の去就が宙に浮いている。",
+        "layer2": "チームは「更新協議は停滞しているが継続中」とし、理由に『中東の現状』を挙げる。エスケープ・コレクティブは先月、アルウラ撤退とオーナー（ジェリー・ライアン）による新たな長期スポンサー確保を報じたが、チーム側は関係が完全終了とは言っていない。男女＋女子コンチの3チーム体制で登録し、新加入は男女計14人（サム・ウェルスフォード、ミカイラ・ハーヴィーら）、2027ジャージはMAAPが手掛け近日公開予定だ。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/ucis-list-of-confirmed-2027-worldtour-teams-appears-to-confirm-alulas-exit-from-cycling-sponsorship-with-jayco-greenedge/",
+            "d": "2026-12-11"
+          }
+        ],
+        "status": "確定＝UCI登録名はジェイコ・グリーンエッジ／曖昧＝アルウラの最終的な継続可否（※要続報）。"
+      },
+      {
+        "id": "20261213-chinacarbon-test",
+        "genre": "wheel",
+        "genreLabel": "WHEEL",
+        "genreJa": "ホイール",
+        "hot": false,
+        "image": "https://www.cyclistshub.com/wp-content/uploads/2021/03/best-chinese-carbon-wheels-tested.avif",
+        "headline": "【ホイール・中華カーボン／12/4更新・横断テスト】海外検証系が“中華カーボン11本”を実走採点——最高はスーパーチーム4.6、エリート/YOELEO/Lúnが上位、買うのは日本の人",
+        "layer1": "海外の検証系サイトが中華カーボンホイール11本を実走採点（5点満点）。首位はスーパーチーム・オールカーボン4.6、エリートウィールズDRIVE SL4.3、YOELEO NxT SL2・ファースポーツC5・パーティクルGCX45・Lún HYPERが各4.2と続いた。",
+        "layer2": "評の要点。YOELEO NxT SL2は“最良コスパ”で横風安定・速度維持・スチールスポークで整備性も良いが、コンプレッサー無しだとチューブレスが嵌めにくい。Lún（ウィンスペース）HYPERは剛性・堅牢・速さに定評、MEGAは「最も硬い」反面で快適性2/5、荒れた路面はゴツゴツ。エリートEDGE（3.8）は軽量で初心者向きだが、速く硬い走りには非推奨。※アフィリンク併設媒体のため点数は割り引いて読むのが安全。うち（8LIEN/CRW/GOOSYNN等）の立ち位置を測る“定点観測”として有用。",
+        "sources": [
+          {
+            "t": "Cyclists Hub（11本実走テスト）",
+            "u": "https://www.cyclistshub.com/best-chinese-carbon-wheels/",
+            "d": "2026-12-04"
+          }
+        ],
+        "status": "確定＝横断テストの採点と順位（12/4更新）／曖昧＝アフィリエイト併設媒体の主観採点のため要割引。"
+      },
+      {
+        "id": "20261213-rudy-astral",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/2026/08/2026-Rudy-Project-Astral-Arc-glasses-1024x682.jpg",
+        "headline": "【パーツ・機材／昨日12/11評】ルディプロジェクトの新アイウェア『アストラルArc』が9/10——28gの軽さと“全天候レンズ”、英£129、冬の英国路面にも好適",
+        "layer1": "road.ccがルディプロジェクトの新サングラス『Astral Arc』（£129）を9/10で高評価。「軽量でフィット完璧、多様な条件で機能する高品質なアイウェア」とした。",
+        "layer2": "長所は見た目の良さ・オールラウンドなレンズ・28gの軽さ。短所は価格の高さと「最初はやや風が通る」フィット感。冬の曇天や薄暗いライドでも見やすいレンズ特性が評価され、通年使える“一軍”候補だ。アイウェアは視界＝安全に直結するので、転倒・飛び石の多い冬は初中級にも効く投資になる。",
+        "sources": [
+          {
+            "t": "road.cc",
+            "u": "https://road.cc/review_v2/rudy-project-astral-arc-glasses-review-great-looks-great-lenses-and-well-suited-to-uk-riding",
+            "d": "2026-12-11"
+          }
+        ],
+        "status": "確定＝road.ccで9/10・£129・実測28g／曖昧＝国内価格や入手性は要確認。"
+      },
+      {
+        "id": "20261213-sdworx-kit",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/PAGH7MdnePqdzLdHaMjsSR.jpg",
+        "headline": "【トレンド・新ジャージ／昨日12/11】女王SDワークス・プロタイムが2027新ジャージ公開——ウェアを『スポーツフル』へ刷新、名物のカラーブロックは継続",
+        "layer1": "女子最強SDワークス・プロタイムが2027年の新ジャージを発表。ウェアサプライヤーをスペシャライズドからイタリアの『スポーツフル』へ切り替え、名物の色ブロックは残した。",
+        "layer2": "デザインは2026年の路線を踏襲した“刷新”で全面刷新ではない。コペツキ、ブレデウォルト、シュレンプフが着用して披露した。スポーツフルは「強い伝統と勝利への渇望から生まれた」と表現。選手面ではウィーベスがコペツキ・ブレデウォルトと並ぶリーダーで加入、ケルボールも2年契約で合流する一方、マルクス、ヴァス、引退のチェッキーニらが離脱、ファンデルブレヘンの去就は未発表だ。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/sd-worx-protime-debut-with-sportful-for-a-refreshed-2027-kit/",
+            "d": "2026-12-11"
+          }
+        ],
+        "status": "確定＝2027はスポーツフル製ジャージ・ウィーベス加入／曖昧＝ファンデルブレヘンの進退は未発表。"
+      },
+      {
+        "id": "20261213-pothole-beginner",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/roadcc/castle-road-clevedon-1024x683.jpg",
+        "headline": "【初中級・自己防衛／ハーパーの“穴”落車に乗せて】冬は路面の『穴（ポットホール）』が牙を剥く——暗がりで見落とさない3点",
+        "layer1": "ピナレロQ36.5のクリス・ハーパーが昨日12/12、ポットホール（路面の穴）に突っ込んで落車し、顔面と両手を負傷したとInstagramで公表。TDU開幕（約5週間後）のリーダー就任直後の災難だ。",
+        "layer2": "プロでもやられる冬のポットホール対策3点。①暗所・濡れ・落ち葉の下に穴は隠れる＝ライトは“前方遠く”まで届く配光を選び、下りや高速区間では目線を手前でなく遠くへ置く。②道路の左端・縁は穴と段差が多い＝無理に端へ寄らず、後方の安全を確認しつつ少し内側のラインを取る。③空気圧は“高すぎ”をやめ、太めタイヤ＋適正低圧で角のヒットを和らげる（チューブレスなら尚良い）。海外では“見えない亀裂”が数cmでも重傷例あり、路面不良は報告・証拠写真を残すと補償でも有効だ。",
+        "sources": [
+          {
+            "t": "エスケープ・コレクティブ（ハーパー落車）",
+            "u": "https://escapecollective.com/dailynews/",
+            "d": "2026-12-12"
+          },
+          {
+            "t": "road.cc（ポットホール訴訟の実例）",
+            "u": "https://road.cc/content/news/cyclist-sues-council-after-crashing-invisible-pothole-314639",
+            "d": "2026"
+          }
+        ],
+        "status": "確定＝ハーパーがポットホール落車で顔面・両手を負傷／曖昧＝負傷の全容は未公表。普遍ネタ（冬の自己防衛）を直近の実例で起こした。"
+      },
+      {
+        "id": "20261213-shop-robbery",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/2026/12/Screenshot-2026-12-11-174614-1024x650.png",
+        "headline": "【経営メモ・市場／ショップ防犯・昨日12/11】英自転車店で白昼の強盗未遂『死ぬかと思った』——Eバイク持ち去り→覆面4人がドアをこじ開け、店が学んだ防犯策",
+        "layer1": "英バークシャーの自転車店バークシャー・サイクルCoで強盗未遂。男がEバイクを掴んでドアへ向かい、店員が取り返すと男はワインボトル様の物を振り回して逃走、約15分後に覆面4人（1人は刃物様の物を所持）がドアをこじ開けようとした。店員は「一時は死ぬかと思った、恐ろしかった」。",
+        "layer2": "発生は12/3夕方、施錠された前ドアが侵入を阻んだ。店は①ドアにベル（鳴り物）を暫定設置②防犯カメラ映像を警察へ提供③陳列車の固定を強化④客の入店動線を絞る、と対応した。警察は当時出動せず（事後対応は「良好」）。高単価のEバイク・完成車を店頭に並べる店は狙われやすく、日本の店でも“持ち出し導線・施錠・カメラ・在庫の見せ方”は決して他人事ではない。",
+        "sources": [
+          {
+            "t": "road.cc",
+            "u": "https://road.cc/news/at-one-point-i-thought-i-was-going-to-die-bike-shop-employee-shares-terrifying-details-of-attempted-robbery",
+            "d": "2026-12-11"
+          }
+        ],
+        "status": "確定＝店が強盗未遂を証言・12/3発生/12/11報道／曖昧＝ワインボトルの男と覆面4人の関連は警察未確認。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、13本。きのう12/11は“契約と離脱”の一日——ピクニックのライセンス却下→CAS提訴、トレックの8,730台リコール、ラファの大リストラ。レースはレムコがクラシック総攻めを宣言、そしてトゥゼが静かに引退しました。",
     "cards": [
