@@ -1,5 +1,206 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-14",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、10本。昨日12/13はスコットランド初のCX世界杯で地元メイソンが涙の初表彰台、同じ日に19歳が『廃棄物』と自転車を去る——歓喜と影が隣り合わせの一日でした。鮮度優先で質を取り、レースの人間ドラマ厚め。新鮮なXバズが薄い日だったので無理には足していません。",
+    "cards": [
+      {
+        "id": "20261214-cx-glasgow",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/73oovVZJjLkhqUDUYvMrt6-2000-80.jpg",
+        "headline": "【🔥今日の一本・レース／人間ドラマ・昨日12/13】スコットランド初開催のCX世界杯で地元キャメロン・メイソンが最終周の猛攻で初のW杯表彰台——『切れ目のない歓声の壁』、優勝はファントゥーレンハウトが泥の中を独走",
+        "layer1": "12年ぶり英国開催（グラスゴー・ケルビングローブ公園）のシクロクロスW杯第3戦。泥と技術的な下りの消耗戦を、ミカエル・ファントゥーレンハウトが序盤から前に出て独走で制した（1:00:16）。2位は今季初戦のエミール・フェルストリンゲ、3位に英国王者キャメロン・メイソンが最終周でイェンテ・ミヘルスを振り切り、母国で初のW杯表彰台に立った。",
+        "layer2": "先回り——メイソンは16番手発進から1周目で5番手まで上げ、ゴールで感極まった。地元メディアは『切れ目のない歓声の壁（One continuous wall of noise）』と報じ、その声援が最後のひと押しになった。完走しても優勝から3分以内はわずか10人という荒れたコースで、ファントゥーレンハウトは3戦を終えてW杯総合首位へ。女子はサラ・カサソラが連勝、ジュニアはスコットランドのザンダー・グレアムが優勝と、地元の若手も主役になった。",
+        "sources": [
+          {
+            "t": "Cyclingnews（メイソン表彰台）",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/one-continuous-wall-of-noise-cameron-mason-emotional-as-he-picks-up-a-first-uci-cyclo-cross-world-cup-podium-at-home-on-scottish-soil/",
+            "d": "2026-12-13"
+          },
+          {
+            "t": "Cyclingnews（男子エリート結果）",
+            "u": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-glasgow-2026/men-elite/results/",
+            "d": "2026-12-13"
+          }
+        ],
+        "status": "確定＝順位・タイム・会場・周回数。"
+      },
+      {
+        "id": "20261214-martinet",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fcyclinguptodatecom%2Fimages%2F2026-12%2Fvalentin-martinet-6b1e90554df3b.jpg",
+        "headline": "【レース・人間ドラマ／昨日12/13】19歳ヴァランタン・マルティネが自転車を去る——『この制度に捨てられた廃棄物だと感じる』、セイシャスの元同僚が語る育成の影",
+        "layer1": "2007年生まれ・シャンベリ出身のヴァランタン・マルティネ（19）が、プロ契約に届かないまま競技を引退した。フランス・ジュニア時代の2024年にはポール・セイシャスと同僚。デカトロンCMA CGMのU23を経て、L'Équipeに『多くの人が共有する夢を諦める選択をした。今日、私はこの制度に捨てられた《廃棄物（déchet）》だと感じる』と語った。",
+        "layer2": "先回り——彼が挙げた背景は、学業との両立の難しさ（多くがオンライン学校で競技と私生活の均衡が崩れる）と、2026年のU23出走が3〜5月の約7日にまで激減したこと。セイシャス（19歳でレッドブル移籍、母国世界選を狙う）のような《勝ち上がる才能》の陰で、同じ世代が静かに消えていく——育成ピラミッドの《振るい落とし》の現実。結果速報の裏にある、なぜ心が動くかという話。",
+        "sources": [
+          {
+            "t": "Cycling Up To Date",
+            "u": "https://cyclinguptodate.com/cycling/former-paul-seixas-teammate-leaves-cycling-at-age-19-i-consider-myself-waste-discarded-by-this-system",
+            "d": "2026-12-13"
+          }
+        ],
+        "status": "確定＝本人のL'Équipe発言・経歴。曖昧＝引退の直接要因は本人も明言せず、複合的。"
+      },
+      {
+        "id": "20261214-vangils",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/2UvYcVwr88CsVq6VcxmvUM-1024-80.jpg",
+        "headline": "【レース・2027の設計図／昨日12/13】マキシム・ファンヒルス『レムコとは彼女より長い時間を過ごすことになる』——レッドブルで春の古典レースに照準",
+        "layer1": "レッドブル・ボーラ・ハンスグローエのマキシム・ファンヒルスが、2027年はクラシック（石畳・丘陵の一日レース）に焦点を絞ると明言。移籍してきたレムコ・エヴェネプールと春を共に戦うことになり、『レムコとは彼女より長い時間を過ごすことになる』と冗談めかして語った。",
+        "layer2": "先回り——なぜ《古典特化》か。エヴェネプールは2027にオムロープとミラノ〜サンレモ初出場、ロンド＆リエージュ本命、パリ〜ルーベは回避、ツール復帰という《春の総なめ》計画（既報）。ファンヒルスはその布陣で丘陵系クラシックの《第二の矢》になり得る。王者2人（ファンデルポール／ポガチャル）に対抗するには、チームの厚み＝複数のカードが要るという潮流の延長線上にある。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-will-see-remco-more-than-my-girlfriend-maxim-van-gils-outlines-classics-focus-for-2027/",
+            "d": "2026-12-13"
+          }
+        ],
+        "status": "確定＝本人発言・方針。曖昧＝具体的な出走表はシーズン前で未確定。"
+      },
+      {
+        "id": "20261214-onley",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/agXayzGB9xSA9rJHmnm4t4-2560-80.png",
+        "headline": "【レース・人間ドラマ／昨日12/11】オスカー・オンリー『プレッシャーは全部、自分からくる』——病と落車の初年度を越え、母国エディンバラ発ツールへ",
+        "layer1": "イネオス移籍1年目を病気・落車・不運に苦しんだ22歳オスカー・オンリー（スコットランド）が、ブエルタ総合6位＋新人賞（白ジャージ）、ジロ・デッレミリア3位で終盤に復調。『プレッシャーは全部、自分からくる。チームはそれを増やさなかった』と語り、2027の自分に手応えを示した。",
+        "layer2": "先回り——名将ブレイルスフォードとの関係と2027。ブエルタでは彼が帯同し、『言わなくても僕の考えを読み、落ち着かせてくれた』。2027は《本来の自分に戻る》ことが目標で、特に7/2開幕のツール《エディンバラ・グランデパール》を『一生に一度の機会』と熱望。新人ベンジャミン・ノバルには『最初の2年は結果を求めず育てるべき』と、自身の苦い1年目を踏まえた助言も。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/all-the-pressure-definitely-comes-from-me-oscar-onley-on-getting-back-to-his-best-his-relationship-with-dave-brailsford-and-how-ineos-should-manage-their-newest-super-talent/",
+            "d": "2026-12-11"
+          }
+        ],
+        "status": "確定＝本人発言・成績。"
+      },
+      {
+        "id": "20261214-uscx-natz",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/2kVQPVofM2ov6HF3bqaNtg-2400-80.jpg",
+        "headline": "【レース・人間ドラマ／一昨日12/12】全米シクロクロス選手権、19歳アリッサ・サーキソフがエリート制覇——勝利を病室の同僚トフィク・バシルに捧ぐ",
+        "layer1": "米フェイエットビルの全米CX選手権エリート女子。19歳のアリッサ・サーキソフ（CXD Trek、パンナム王者）がU23でなくエリートに出場し、序盤から抜け出して54分09で優勝（2位クサック＋1分、3位アセルティン）。男子はエリック・ブルナーが独走で2連覇を達成した。",
+        "layer2": "先回り——サーキソフは勝利を『今日ここにいられなかった同僚、トフィク・バシルに捧げる』と語った。バシルは10月のトレーニング中に車と正面衝突する重大事故に遭い、テネシーの病院のICUへ。自身初の全米選手権出場が叶わなかった若手だ。プロが次々と車にはねられる冬、育成世代にも同じ危険が及んでいる現実が、母国選手権の歓喜に影を落とす。2位クサックは血だらけの膝でゴールした幼なじみだった。",
+        "sources": [
+          {
+            "t": "Cyclingnews（エリート女子結果）",
+            "u": "https://www.cyclingnews.com/races/usa-cycling-cyclocross-national-championships-2026/elite-women/results/",
+            "d": "2026-12-12"
+          }
+        ],
+        "status": "確定＝順位・本人コメント。曖昧＝バシルの姓は媒体により『Bashir／Beshir』と表記揺れ、容体の詳細は続報待ち。"
+      },
+      {
+        "id": "20261214-rockshox-recall",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/049bfbab-1534-41ac-9377-8960ec146e4a/07125475-418b-46b4-b117-03596d9e1966/thumbnails/5b1e45f8-5e57-485f-8e9b-243c7a1d11de.jpg?appId=32337f2f-7841-4ef6-a233-d1f001580530&platform=WEB&w=1200",
+        "headline": "【経営メモ・市場／高級部品のQC・昨日12/11】スラムがロックショックス最新ZEBフォークを世界リコール『乗るのをやめて』——空気抜けで底突き、修理は無償",
+        "layer1": "スラム（SRAM）が最新世代（MY27）のロックショックスZEBフォーク（Ultimate／Flight Attendant／Select＋／Select）の一部を世界的にリコール。シリアル07T6〜42T6が対象で、『該当車は乗るのをやめて（stop-ride）』という強い通達。10月に発し、その後全世界に拡大した。",
+        "layer2": "先回り——何が起きるのか。アッパーチューブが規格外で、エアスプリングのロックリングが完全に噛み合わず、走行中に外れて急激な空気抜け→予期せぬ底突き→落車の恐れ。修理はスラムが無償（部品・工賃とも）で販売店経由、負傷報告は通達時点でゼロ。マサル的な含意＝高級ブランドでもQC事故は起きる。ハイエンド客ほど『保証とアフター』で選ぶ時代で、正規流通・補修対応の有無が信頼の分かれ目になる（中華カーボンを扱う上でも同じ論点）。",
+        "sources": [
+          {
+            "t": "BikeRadar",
+            "u": "https://www.bikeradar.com/news/rockshox-zeb-my27-recall",
+            "d": "2026-12-11"
+          }
+        ],
+        "status": "確定＝対象モデル・シリアル・症状・無償修理・stop-ride。曖昧＝対象本数は非公表。"
+      },
+      {
+        "id": "20261214-enve-melee-v2",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/DCiudERFKBZQdDBtgDWQij-2560-80.jpg",
+        "headline": "【経営メモ・市場／高級 vs 中華・12/10評】ENVEが新型ロード『Melee V2』——欧米高級が《全部入り》を出す一方、中華カーボンは同等を大幅安。並べてどう見せるか",
+        "layer1": "ホイール名門ENVEのロードバイク『Melee』が第2世代に。Cyclingnewsの先行動画レビューは『実に見事な一台』とし、クラス最軽量級の重量・強い空力・良好なハンドリング・美しい外観を長所に挙げ、『価格を考えれば欠点は少ない』と評した。問いは『スペシャライズドTarmacに並ぶか』。",
+        "layer2": "先回り——数字は要続報。この先行版は動画中心で、重量・価格・タイヤクリアランスの具体値は未開示（詳細レビューは別ページ）。マサル的な含意＝ENVEのような欧米高級が《全部入り》の新型を投入する一方、中華カーボンは近いスペックを大幅安で出す。買うのは日本の人——『高級の価値（所有感・ブランド・正規アフター）』と『中華の価格』を、客に並べてどう納得してもらうか、という売り場の設計そのものの話。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/bikes/early-access-watch-our-video-review-of-the-enve-melee-v2-before-anyone-else/",
+            "d": "2026-12-10"
+          }
+        ],
+        "status": "曖昧＝重量・価格の公称値は未開示、詳細レビュー待ち。確定＝第2世代としてレビュー公開。"
+      },
+      {
+        "id": "20261214-esports-worlds",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/049bfbab-1534-41ac-9377-8960ec146e4a/1e1418ac-b5a2-4ee2-a055-ebca09503bcf/thumbnails/121bf406-0613-4230-8fa5-e4b092fc4058.jpg?appId=32337f2f-7841-4ef6-a233-d1f001580530&platform=WEB&w=1200",
+        "headline": "【トレンド・冬の室内／12/8】eスポーツ自転車《世界選手権》でポーランドの医学生シチェルスキが王者に——冬＝室内トレーナーが動く季節",
+        "layer1": "コペンハーゲン開催・MyWhoosh上のUCIサイクリングeスポーツ世界選手権で、23歳の医学生パヴェウ・シチェルスキ（ポーランド、252点）が優勝。3連覇中のヤソン・オスボーンは10位に沈んだ。女子はニュージーランドのメアリー・ケイト・マッカーシーが329点で3連覇を果たした。",
+        "layer2": "先回り——これは《経営に効く》季節ネタでもある。寒い日本の冬は、客が室内トレーナー・サブスク（Zwift／MyWhoosh）に投資する最大の商戦期。世界選手権が《総合ポイント制＋コース選択（楽な平坦か、点の多い丘か）》で、ワット勝負でなく戦術勝負になった＝《ただのローラー》から競技へ進化している証拠。スマートトレーナー・大画面・空調・サブスク提案は、冬のロードバイク店の立派な売り場になる。",
+        "sources": [
+          {
+            "t": "BikeRadar",
+            "u": "https://www.bikeradar.com/news/pawel-scierski-and-mary-kate-mccarthy-crowned-uci-esports-world-champions",
+            "d": "2026-12-08"
+          }
+        ],
+        "status": "確定＝優勝者・ポイント・形式・会場。曖昧＝男子表彰台の順位は媒体で数値差異あり（2〜3位はPedersen／Teugelsで概ね一致）。"
+      },
+      {
+        "id": "20261214-moots-vamoots",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/049bfbab-1534-41ac-9377-8960ec146e4a/63900867-a5db-4b0a-84cf-19bec475482b/thumbnails/47ab9c6c-a03f-49db-8a3f-09b8502b1534.jpg?appId=32337f2f-7841-4ef6-a233-d1f001580530&platform=WEB&w=1200",
+        "headline": "【パーツ・機材／12/10】ムーツが第5世代チタン『ヴァムーツ』——35mmタイヤ対応＆自社一体コックピット、フレームセット$5,499",
+        "layer1": "米コロラドのムーツ（Moots）が看板チタンロード『ヴァムーツ』を第5世代に刷新。実測35mmまでのタイヤクリアランス（最適は30mm）、ENVE製に代えて自社の一体型フロントエンド（D型コラム→チタンステム内装）、自社加工のSRAM UDHドロップアウトを採用。電動専用で、フレーム$5,499、フォース$10,599、レッドAXS$12,999。",
+        "layer2": "先回り——《流行に乗らない》のが売り。他の多くがオールロード／グラベル寄りに幅を広げる中、ムーツは『あくまでロード性能』に軸足を残し、快適性は35mmの余裕で足すという設計思想。チタンの乗り味＋一体コックピットの現代化で、《一生もの》を求める層に刺さる。価格は円換算で高騰する輸入高級の典型で、中華カーボンの《同等性能・大幅安》という対抗軸を国内客に説明する好材料にもなる。",
+        "sources": [
+          {
+            "t": "BikeRadar",
+            "u": "https://www.bikeradar.com/news/2027-moots-vamoots",
+            "d": "2026-12-10"
+          }
+        ],
+        "status": "確定＝仕様・米価格。曖昧＝日本・EU・豪価格は未定（海外は米ドル換算の直販）。"
+      },
+      {
+        "id": "20261214-winter-ride",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/HZJ5rWGUNo2WoaFj3ThbkC-2494-80.jpg",
+        "headline": "【初中級・冬の心と体／昨日12/11】『12月は気が滅入る、だから自転車に乗ろう』——冬に続けるための3つの処方箋",
+        "layer1": "サイクリング・ウィークリーの読み物。年末の慌ただしさに押し潰されそうな時こそ外に出て走ろう、という内容で、スポーツ心理士ジョセフィン・ペリーの助言を紹介。『緑（木々）や青（水辺）の中での運動』は不安を和らげ、集中と気持ちの整理に効くという。",
+        "layer2": "先回り——初中級が冬に《挫折しない》3点。①数字を手放す：ワットやタイムを気にせず『楽しみと感謝』で乗る。②仲間と乗る：社会的なつながりが継続の支えと説明責任になる。③現実的に：家族や予定で外に出られない日はローラー（室内）で割り切る。クリスマス時期は人によって心が重くなる——走ることは《義務》でなく《避難所》にできる、という視点が効く。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/news/december-is-overwhelming-go-for-the-bike-ride",
+            "d": "2026-12-11"
+          }
+        ],
+        "status": "確定＝記事内容・専門家（ジョセフィン・ペリー）の助言。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、11本。昨日12/12はファンデルプールが『今季CX見送り』予想を覆して電撃参戦、ピクニックのWTライセンス問題は当事者バルギルが『倒産級の一撃だ』と悲鳴、レッドブルは『予算キャップを』と警鐘——業界が揺れた土曜でした。",
     "cards": [
