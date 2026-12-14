@@ -1,5 +1,249 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-15",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。移籍の衝撃からドーピング論争、国内の試乗イベントに中華カーボンの新作まで、年末の『今』を底まで潜りました。",
+    "cards": [
+      {
+        "id": "20261215-seixas-uae2028",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/NxHBm59knaAMhUAUCnqS3.png",
+        "headline": "【🔥今日の一本・レース／移籍の衝撃・昨日12/14】セイシャスが2028年からUAEへ『すでに契約済み』とイタリア紙——ポガチャル＆デルトロと同居、仏の逸材が“金よりプロジェクト”を選ぶ",
+        "layer1": "イタリア紙『イル・ジョルナーレ』（記者ピエール・アウグスト・スタジ）が12/14、若き仏のエース候補ポール・セイシャスがUAEチーム・エミレーツXRGと2028年からの契約に『すでにサインした』と報道。現デカトロンCMA CGMとの契約は2027年末まで。",
+        "layer2": "裏まで潜った——構図は深い。セイシャスは2027年はデカトロンに残りツール出場、2028年からポガチャル／デルトロと同じ屋根の下へ、とされる。『金ではなくプロジェクトで選んだ』という筋書き。ただし当事者（本人・UAE・デカトロン）はいずれも未確認で、現時点は“報道ベース”。確定ではない。次世代エースが最強チームに吸い寄せられる流れは、勢力集中への議論を改めて呼ぶ。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/paul-seixas-to-join-forces-with-tadej-pogacar-french-superstar-has-reportedly-already-signed-agreement-with-uae-team-emirates-xrg-for-2028/",
+            "d": "2026-12-14"
+          }
+        ],
+        "status": "曖昧＝移籍は『イル・ジョルナーレ』報道のみで公式未確認（※要裏取り）。確定＝デカトロンとの現契約が2027年末までであること。"
+      },
+      {
+        "id": "20261215-pogacar-doping-mpcc",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/tqFkTgNH9PWFxcQchYMUBm.jpg",
+        "headline": "【レース・ドーピング論争／X起点・12月初旬の報告書で再燃】ポガチャル『今の集団の大多数にドーピングは存在しない』にMPCCが反論『消えてなどいない』——2026年だけで15人が資格停止",
+        "layer1": "ポガチャルがガゼッタ紙で『今のプロ集団の大多数にドーピングは存在しない』『自分と大多数を保証できるか→イエス』と発言。これにMPCC（信頼できる自転車運動）が年次『信頼性レポート』（12月初旬）で『ドーピングは集団から消えていない』と反論し、Xでも賛否が割れた。",
+        "layer2": "Xは入口、裏はレポートで取った。数字まで潜ると——摘発数は約3年横ばい、2026年だけで15人が規定違反で資格停止、その多くは下部（コンチネンタル）カテゴリー。MPCCは鎮痛剤や一酸化炭素リブリーザー等の“グレーゾーン”にも警鐘。重要なのは、MPCCはポガチャル個人を名指しせず、彼への具体的な疑惑・証拠は一切提示していない点。『クリーンになった』と断定するには早い、という温度差の物語。",
+        "sources": [
+          {
+            "t": "Cyclingnews（MPCC反論）",
+            "u": "https://www.cyclingnews.com/pro-cycling/doping/doping-has-not-disappeared-from-the-peloton-mpcc-counter-tadej-pogacars-claims/",
+            "d": "2026-12-04"
+          },
+          {
+            "t": "Escape Collective（ポガチャル発言）",
+            "u": "https://escapecollective.com/pogacar-doping-doesnt-exist-now-for-the-majority-of-the-peloton/",
+            "d": "2026-12"
+          }
+        ],
+        "status": "確定＝MPCCの反論・15人停止・3年横ばいはレポート記載。曖昧＝ポガチャルへの個別疑惑は無し。X発は入口として記載。"
+      },
+      {
+        "id": "20261215-pogacar-bbc-award",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/Ght4iDN94EGqSchYxMTHZV.png",
+        "headline": "【トレンド・快挙／昨日12/14】ポガチャルがBBC『世界スポーツ大賞』受賞——自転車選手としてアンクティル以来“63年ぶり”、F1・冬季五輪勢を抑える",
+        "layer1": "タデイ・ポガチャルがBBCの『ワールド・スポーツ・スター・オブ・ザ・イヤー』を一般投票で受賞。F1王者アントネッリや冬季五輪勢、マラソン世界記録のサウェらを抑えた。",
+        "layer2": "深掘り——自転車選手の受賞はジャック・アンクティル（1963年）以来63年ぶり。ツール5勝目を含む圧倒的シーズンが評価された。興味深いのは、前カードのドーピング論争と“同時進行”であること。競技外では世界的に称賛され、競技の強さゆえに疑いも向く——この両面こそが今のポガチャルの象徴。称賛と疑念を併せて“今”を見せたい。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/tadej-pogacar-voted-bbc-world-sport-star-ahead-of-formula-1-winter-olympics-and-athletics-stars-cyclings-first-winner-since-1963/",
+            "d": "2026-12-14"
+          }
+        ],
+        "status": "確定＝受賞・63年ぶりは複数報道で一致。"
+      },
+      {
+        "id": "20261215-niewiadoma-gery",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/6BbxnwyuVPQJr2ckQM8Ewk.jpg",
+        "headline": "【レース・人間ドラマ／女子・昨日12/14】ニーヴィアドマ＝フィニー『あれは大げさになりすぎた』——TDFフェムでのジェリとの一件を自ら語る",
+        "layer1": "カタジナ・ニーヴィアドマ＝フィニーが、ツール・ド・フランス・ファム第8ステージでのセリア・ジェリとの“接触”騒動について『本人と直接片付けたかっただけ。ここまで大きくなるとは思わなかった』と振り返った。",
+        "layer2": "深掘り——本人いわく『身体的な喧嘩ではなく個人的な問題』で、メディアが“ツールのドラマ”に仕立てたと感じている、と。選手同士が報道の過熱なしに解決できる余地を求めた格好だ。女子レースが注目を集めるほど、こうした小さな摩擦が増幅される——その構造への静かな問題提起でもある。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/i-felt-it-became-so-much-bigger-kasia-niewiadoma-phinney-says-reaction-to-celia-gery-tour-de-france-femmes-incident-was-overblown/",
+            "d": "2026-12-14"
+          }
+        ],
+        "status": "確定＝本人コメント。"
+      },
+      {
+        "id": "20261215-tarling-father",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/8LDJPgsXAodgWTgWEYMULC.jpg",
+        "headline": "【レース・安全／人間ドラマ・昨日12/14】フィンレー・ターリングの父『何も変わっていない』——死亡事故から3か月、遺族はいまだ公式な説明も“最終的な死因”も知らされず",
+        "layer1": "9月のツアー・オブ・ポルトガルで落車死した英の若手フィンレー・ターリングの父マイケルが『3か月経っても、我々家族は事故がどう起きたかの公式な説明を一つも受けていない』と訴えた。",
+        "layer2": "深掘り——当局が情報開示を拒み、遺族は他チームの証言から断片的に状況をつなぎ合わせているという。『フィンの両親である我々が、最終的な死因すら知らされていない。考えてみてほしい』。リポヴィッツらが訴えたレース安全の議論は、ここで“制度・情報開示の不備”という別の層へ進む。プロだけの話ではなく、走る全員の安全文化に通じる。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/safety/nothing-has-changed-finlay-tarlings-father-frustrated-with-lack-of-information-about-deadly-crash/",
+            "d": "2026-12-14"
+          }
+        ],
+        "status": "確定＝父のコメント・事故から3か月の経過。曖昧＝事故原因は未公表。"
+      },
+      {
+        "id": "20261215-blasi-uae-movistar",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/EkoQYJVmr8LqLRaXtN4dN3.jpg",
+        "headline": "【レース・人間ドラマ／女子・昨日12/14】ブエルタ女王パウラ・ブラシが語るUAEとの“苦い別れ”——『人としての思いやりの無さが理解できなかった』、2027はモビスターで再起",
+        "layer1": "ブエルタ・フェメニーナ覇者パウラ・ブラシが、UAEとの“決裂”を初めて率直に語った。『この人としての思いやりの無さが理解できなかった』と振り返り、2027年からモビスターで大きな目標に挑むと明かした。",
+        "layer2": "深掘り——強豪ワールドチームでも、スター選手が“扱い”に不満を抱えて去る現実。女子ワールドツアーは100人超が契約満了を迎える市場で、移籍の背景には成績だけでなく“居場所の尊厳”が絡む。ブラシの再起は、女子ペロトンの移籍力学（金・待遇・信頼）を映す一例として追う価値がある。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/i-couldnt-understand-this-lack-of-humanity-paula-blasi-opens-up-about-her-ugly-split-from-uae-the-ups-and-downs-of-her-confidence-and-her-big-goals-with-movistar/",
+            "d": "2026-12-14"
+          }
+        ],
+        "status": "確定＝本人コメント・モビスター加入。※一部は会員限定記事のため詳細は限定的。"
+      },
+      {
+        "id": "20261215-ysroad-demo-tokyo",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://prcdn.freetls.fastly.net/release_image/189875/4/189875-4-bf5119b6bb155e51ce668ae5bbc6948c-1200x630.png",
+        "headline": "【経営メモ・市場／国内イベント・12/12開催】ワイズロード『スポーツバイクデモ2026 in 東京』——60社140ブランド超・試乗車320台、過去最大規模の試乗会が味の素スタジアムに",
+        "layer1": "12/12（土）、ワイズロード主催の展示・試乗会『スポーツバイクデモ2026 in 東京』が味の素スタジアム“あじペン広場”で開催。国内外60社140ブランド超、50ブランド320台の試乗車を揃え、過去最大規模とされた。入場無料（事前申込制）、アウトレット販売や講習会も併催。",
+        "layer2": "経営の目線で深掘り——試乗イベントが過去最大になるのは『実物に触れたい』需要の表れ。EC全盛でも“体験”は店舗の最大の武器だ。140ブランドの横並びは、客が中華カーボンと欧米高級を同じ場で比べる機会でもある。うち（8LIEN／CRW／GOOSYNN等）が“同等性能で大幅安”をどう体験として見せるか——試乗・実測値・保証の3点で差がつく。年末の集客設計に効くヒント。",
+        "sources": [
+          {
+            "t": "PR TIMES（ワイズロード）",
+            "u": "https://prtimes.jp/main/html/rd/p/000000004.000189875.html",
+            "d": "2026-12-12"
+          }
+        ],
+        "status": "確定＝規模・会場・日程はプレスリリース記載。※参加者数・成約数などの結果は未発表。"
+      },
+      {
+        "id": "20261215-jp-market-price",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/zQoffAbQMVq59YpG3jn4bC.jpg",
+        "headline": "【経営メモ・市場／価格動向・年末の在庫と二極化】国内ロードは“型落ち20〜30%引き”が珍しくない一方、アルテグラ級は旧最上位並みの価格へ——中価格帯が空洞化",
+        "layer1": "コロナ需要の反動で在庫が潤沢な状態が続き、型落ちモデルを中心に20〜30%引きが珍しくない。一方で関税・製造コスト上昇を背景に、アルテグラ級ロードがかつての最上位に近い価格帯へ。“値引きの下層”と“高止まりの上層”に割れ、中価格帯が薄くなる二極化が進む。",
+        "layer2": "経営に効く背景まで潜った——世界大手も苦戦。2025年はジャイアントの税引後利益が前年比42%減、キャニオンのEBITDAが34%減、シマノも営業益が21%減。原因は『祭りの後の飢饉』＝コロナ期の過剰在庫と値引き合戦だ。示唆：年末は型落ち処分の好機だが、“利益を削る値引き”に巻き込まれない値付けが要る。中価格帯が空洞化する今こそ、中華カーボンの『性能/価格』提案が最も刺さる層。",
+        "sources": [
+          {
+            "t": "Cycling Weekly（業界収益の背景）",
+            "u": "https://www.cyclingweekly.com/news/a-feast-and-a-famine-why-are-profits-falling-for-major-bike-brands",
+            "d": "2026-03"
+          },
+          {
+            "t": "pricey.jp（国内の値引き傾向）",
+            "u": "https://pricey.jp/web/articles/3501",
+            "d": "2026-06"
+          }
+        ],
+        "status": "経営情報②（市場動向の背景整理）。確定＝大手各社の減益は決算ベース。曖昧＝国内の値引き率は店舗・時点で差があり一律ではない（※要裏取り）。"
+      },
+      {
+        "id": "20261215-elitewheels-drive-ultra",
+        "genre": "wheel",
+        "genreLabel": "WHEEL",
+        "genreJa": "ホイール",
+        "hot": false,
+        "image": "https://mmx.prnasia.com/media/MS2047179/20261203062413EST_image_1.jpg",
+        "headline": "【ホイール・中華カーボン／新作・12/2発表】エリートホイールズ最上位『Drive Ultra 40D/50D』——独NONPLUSハブ採用で“ペア1kg切り”（990g±30）、カーボンスポーク",
+        "layer1": "中国ブランドのエリートホイールズが12/2、新フラッグシップのカーボンロードホイール『Drive Ultra 40D』『50D』を発表（プレスは12/7付）。重量はペアで40Dが990g±30、50Dが1,010g±30と“1kg切り”級。独製NONPLUS 45Tラチェットハブ（8°エンゲージ）、3.2mm二重ねじカーボンスポーク（前18/後24）、内幅23mm、3年保証。",
+        "layer2": "先回りで深掘り——“990g”は公称。カーボンスポーク＋独ハブという構成は欧米高級の定石を中華最上位が正面から踏んだ形で、価格は未公表ながら“同等構成で大幅安”の典型になりうる。注意点：ハブのラチェット音の好み、HG/XDRフリーの選択、そして公称と実測の差は要確認。うちの取扱い（YOELEO等）と並べる際、重量“公称vs実測”とハブ素性で説明すると説得力が出る。",
+        "sources": [
+          {
+            "t": "Thailand Business News（PR）",
+            "u": "https://www.thailand-business-news.com/pr-news/elitewheels-launches-drive-ultra-40d-and-50d-sub-1-kg-road-wheelsets-with-german-made-nonplus-hubs",
+            "d": "2026-12-07"
+          }
+        ],
+        "status": "確定＝発表日・重量・ハブ・スポーク構成はPR記載。曖昧＝価格未公表、実測重量は未検証（※公称）。"
+      },
+      {
+        "id": "20261215-picnic-lauf-2027",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://escapecollective.com/content/images/thumbnail/Lauf-BC-R-2-06-6c218136-2fb3-487a-8793-f36461e3c6e7.jpg",
+        "headline": "【パーツ・機材／機材サプライヤー交代・昨日12/12】ピクニック・ポストNLが2027年からラウフのバイクへ——破綻した親会社ラピエールと決別、グラベル名門が“変なエアロロードBC-R”で本気のロード参入",
+        "layer1": "ワールドツアーのピクニック・ポストNLが、2027年からバイクサプライヤーをラピエール（経営破綻したアクセル傘下）からラウフ（アイスランド発）に切り替えると報じられた。選手にはカルペ合宿の夕食で伝えられたという（ヴィーレルフリッツ経由）。",
+        "layer2": "機材として深掘り——ラウフは米グラベルで名を上げたブランドで、ロードは手薄。切り替えの核になるのが新型エアロロード『BC-R』だ。デュアルクラウン・フォーク、ヘッド角の調整機構、40mmタイヤクリアランス、フィット調整幅、さらにヘッドセット整備の“世界記録”狙いまで——型破りな設計。プロ供給＝量産耐久の試金石で、グラベル勢がロード最前線に挑む構図は、機材の常識が動くサインとして追う価値がある。",
+        "sources": [
+          {
+            "t": "Escape Collective",
+            "u": "https://escapecollective.com/picnic-postnl-to-ride-lauf-bikes-in-2027/",
+            "d": "2026-12-12"
+          }
+        ],
+        "status": "曖昧＝ラウフ供給はエスケープ・コレクティブ（ヴィーレルフリッツ引用）報道で、チーム/ラウフ公式発表は未確認（※要裏取り）。確定＝ラピエールが2027年に外れる方向。"
+      },
+      {
+        "id": "20261215-redbull-bora-rapha-visa",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/wrrMubEuMBp2noQmD6nRH3.jpg",
+        "headline": "【トレンド・新ジャージ＆スポンサー／昨日12/14】レッドブル・ボーラが2027新キットを発表——“レッドブルの缶”を映した4分割デザイン、袖には新大型スポンサー『Visa』",
+        "layer1": "レッドブル・ボーラ・ハンスグローエが、ラファとの協業スタートに合わせて2027キットを公開。白×濃紺を四分割にした“缶”を思わせるデザインで、袖上部には新たに発表された大型スポンサー『Visa』の大きなロゴが入る。",
+        "layer2": "深掘り——ラファのロビン・ヒュームいわく、狙いは缶の『際立つ視覚要素』を高性能キットに持ち込むこと。経営目線で効くのは“Visaの参戦”＝自転車になお大資本が流入している証拠で、スポンサー経済が冷え切ってはいない兆し。選手は1/19〜のツアー・ダウンアンダーで着用デビュー、ただしエースのエヴェネプールが実戦で袖を通すのは来季後半以降の見込み。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/red-bull-bora-hansgrohe-unveil-striking-new-rapha-kit-inspired-by-red-bull-cans/",
+            "d": "2026-12-14"
+          }
+        ],
+        "status": "確定＝キット公開・Visaスポンサー・ダウンアンダーでのデビューは発表内容。"
+      },
+      {
+        "id": "20261215-2027-trend-resale",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://www.bicycle-expert.net/wp-content/uploads/2026/12/dec36a53cb272f716051aab3d9917fb1.png",
+        "headline": "【初中級・選び方／2027へ・12月時点】“いま買う/いつ売る”の指針——ワイドタイヤ・ディスク標準・13速化が進むなか、リム＆11速は早めが得策の理由",
+        "layer1": "2027へ向けた国内向けの機材トレンド整理。(1)タイヤは28mmが標準化し30mm以上へ、(2)油圧ディスクがほぼ標準でリム用部品は入手難に、(3)電動・ワイヤレスが中位帯にも普及し“13速化”が視野（カンパ/スラムは既に13速、シマノは未発表ながら2027年と目される）。",
+        "layer2": "初中級の不安に先回り——“いつ売るか”まで踏み込む。買取相場の目線では、ディスク＆12速以降は現行標準で需要が安定しやすい一方、13速が一般化すると12速が“前世代”化するため売るなら早め。リムブレーキ/11速以前は部品枯渇で下落が続くので早めの売却が得策。電動車はバッテリー・充電器の状態と付属品の有無が査定を左右する。初めての一台や買い替えは『標準に乗るか、割安な型落ちで賢く乗るか』の二択で考えると迷いにくい。",
+        "sources": [
+          {
+            "t": "自転車専門メディア（bicycle-expert）",
+            "u": "https://www.bicycle-expert.net/archives/6260",
+            "d": "2026-12"
+          }
+        ],
+        "status": "確定＝トレンドの方向性（ワイド化・ディスク標準・13速化）は業界共通認識。曖昧＝シマノ13速は正式未発表、買取相場は市況で変動（※要裏取り）。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、10本。昨日12/13はスコットランド初のCX世界杯で地元メイソンが涙の初表彰台、同じ日に19歳が『廃棄物』と自転車を去る——歓喜と影が隣り合わせの一日でした。鮮度優先で質を取り、レースの人間ドラマ厚め。新鮮なXバズが薄い日だったので無理には足していません。",
     "cards": [
