@@ -1,5 +1,264 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-16",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。リドル・トレックの内紛から女子の契約・負傷、今週末のCX両雄対決、キャニオンのCX専用機、業界の『寒波』と中華カーボンの買い方まで、昨日今日を底まで潜りました。",
+    "cards": [
+      {
+        "id": "20261216-simmons-flanders-denied",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/DeVYxSyZwYxbsGBby4wSCe-2560-80.png",
+        "headline": "【🔥今日の一本・レース／内紛・X拡散・昨日12/15】クイン・シモンズのクラシック昇格要求をリドル・トレックが『却下』——『ペデルセンがボス』の原則は変わらず、本人の“挑発インタビュー”が炎上",
+        "layer1": "リドル・トレックのスポーツ統括グリシャ・ニアマンが12/15、クイン・シモンズの『2027はクラシックで勝たせてほしい』という要求を却下したと明言。『マッズ（ペデルセン）がクラシックのリーダー。シモンズもチームの一員として、チームのために働くことを受け入れねばならない』。11月のシモンズの“挑発的”発言（『ペデルセンが受け入れられないなら、それはそれだ』）がXで拡散し論争になっていた。",
+        "layer2": "Xは入口、裏は12/15の公式見解で取れた。深掘りすると——シモンズは北のクラシック（ロンド等）のメンバーから外れる。ただしツール・ド・フランスには残り、『21日間ずっと自分のため、とはいかないが、チャンスは確かにある』とニアマン。デンマークの専門家も『前提はあくまでマッズが1番』とシモンズを批判。若手の自己主張 vs チームの序列という、どのチームにもある緊張の縮図。断定せず、構図を見せたい一本。",
+        "sources": [
+          {
+            "t": "Cyclingnews（12/15・却下）",
+            "u": "https://www.cyclingnews.com/pro-cycling/training-camps/quinn-simmons-left-out-of-lidl-treks-cobbled-classics-plans-as-tour-of-flanders-leadership-request-is-denied/",
+            "d": "2026-12-15"
+          },
+          {
+            "t": "Cycling Up To Date（Xで拡散した発言）",
+            "u": "https://cyclinguptodate.com/cycling/quinn-simmons-wants-to-lead-and-win-at-tour-de-france-and-flanders-even-if-mads-pedersen-is-against-it-if-he-finds-that-difficult-to-accept-then-so-be-it",
+            "d": "2026-11"
+          }
+        ],
+        "status": "確定＝ニアマンの却下・ペデルセンがリーダー（12/15公式）。X発の“炎上”は入口として記載、発言自体は11月インタビュー。"
+      },
+      {
+        "id": "20261216-vanderbreggen-extend",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/Q4udWK3graxzLfiKJ8UWk-2000-80.jpg",
+        "headline": "【レース・人間ドラマ／女子・昨日12/15】アンナ・ファンデルブレーヘンがSDワークスと『2028年まで』契約延長——苦い2026を越え『まだ終わっていない』",
+        "layer1": "五輪・世界選の女王アンナ・ファンデルブレーヘンが、SDワークス・プロタイムと2年延長（2028年末まで）。『契約を2年延ばすのに迷いはなかった』。DS（監督）業を経て現役復帰した2年目で結んだ。",
+        "layer2": "深掘り——2026前半はビンダ2位、ブエルタ・フェメニーナ総合2位＋ステージ勝利、ジロでTT区間勝利＆総合表彰台と好調だった。だが後半は病気でTDFフェムを途中棄権、世界選オランダ代表からも外れた。『今取り戻した右肩上がりを、これからも続けられると確信している』とチーム。引退と復帰を経た選手が“もう一度上を目指す”物語。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/im-certainly-not-done-with-it-yet-anna-van-der-breggen-moves-past-tough-end-to-2026-season-to-lock-in-for-another-two-years-with-sd-worx-protime/",
+            "d": "2026-12-15"
+          }
+        ],
+        "status": "確定＝2年延長・本人/チームコメント。"
+      },
+      {
+        "id": "20261216-arrieta-lidltrek",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/huuNStE6MhWDLUoRTarFYK-2500-80.jpg",
+        "headline": "【レース・移籍／昨日12/15】ジロ区間勝者イゴル・アリエタがリドル・トレックへ——UAEで3年を経て巣立ち、アユソと“再結成”",
+        "layer1": "スペインのイゴル・アリエタ（24）がUAEを離れ、2027年からリドル・トレックへ。『彼らは僕の将来に大きな関心を示してくれた』。元チームメイトのフアン・アユソと再び組み、2027はステージレースを共闘する見込み。",
+        "layer2": "深掘り——アリエタは2026ジロ第5ステージ（ポテンツァ）で、終盤に落車し一瞬逆走しながらもグランツール初勝利を掴んだ苦労人。自らを『オールラウンダー』と位置づける。アユソ＝スケルモセの“序列”論と合わせると、リドル・トレックが若い実力者を次々と集め、2027のグランツール体制を厚くしている構図が見えてくる。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/they-showed-a-big-interest-in-my-future-giro-d-italia-stage-winner-igor-arrieta-primed-for-juan-ayuso-reunion-and-next-step-up-at-lidl-trek/",
+            "d": "2026-12-15"
+          }
+        ],
+        "status": "確定＝移籍・本人コメント。"
+      },
+      {
+        "id": "20261216-muzic-hip-surgery",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/WksQC67677DdJYMmAnELAL-2560-80.jpg",
+        "headline": "【レース・人間ドラマ／女子・昨日12/15】エヴィタ・ミュジックが股関節手術で『数か月離脱』——FDJユナイテッド・スエズ、ジェリに続く痛手",
+        "layer1": "FDJユナイテッド・スエズのエヴィタ・ミュジックが股関節骨切り術（骨を切って整える手術）を受け、『数か月』離脱するとインスタで発表。すでに離脱中のセリア・ジェリに続く主力の負傷で、冬のシーズンは終了、2027年の開幕数か月を棒に振る見込み（2月のバレンシアナも欠場濃厚）。",
+        "layer2": "深掘り——骨切り術は股関節のアライメント（骨の向き）を整える手術で、回復には時間がかかり、キャリアを左右し得る決断でもある。女子レースが盛り上がる一方、主力の長期離脱はチーム力に直結する。前日のニーヴィアドマ＝ジェリ騒動の“ジェリ”もまだ戦列外で、FDJは2027開幕を苦しいやりくりで迎えることになる。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/evita-muzic-joins-celia-gery-on-the-sidelines-for-fdj-united-suez-after-undergoing-hip-surgery/",
+            "d": "2026-12-15"
+          }
+        ],
+        "status": "確定＝手術・数か月離脱（本人発表）。曖昧＝復帰時期は未確定。"
+      },
+      {
+        "id": "20261216-cx-antwerp-backstedt",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/ZFuBS8iVgX5eXQN7SqE4Th-2100-80.jpg",
+        "headline": "【レース・CX／今週末12/19】シクロクロスW杯アントワープで今季初の“MvdP vs WvA”——バッカーはグラスゴーの地元声援に『みんなが名前を叫んでくれた』",
+        "layer1": "今週末12/19のシクロクロスW杯アントワープで、ファンデルプールとファンアールトが今季初対決。VdPは“今季CXは見送り”との予想を覆し7戦参戦を表明しており、ここが初戦。先週グラスゴー（英で12年ぶり開催）では、地元のゾーイ・バッカーが『切れ目のない歓声』の中で表彰台を僅差で逃した。",
+        "layer2": "深掘り——アントワープはVdPが2014年以降7勝を挙げてきた“庭”で、過去にVvAを5度2位に沈めた相性。主催者によればチケットは1日1,000枚ペースで売れ、満員が見込まれる。砂の難コースで、怪我明け・復帰組の両雄がどこまで仕上がっているかが見どころ。グラスゴーで地元が沸いたように、CXは“客が主役になれる”冬の祭り——日本のファンにも配信で届く。",
+        "sources": [
+          {
+            "t": "Cyclingnews（バッカー・グラスゴー）",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/everyone-was-screaming-my-name-zoe-backstedt-blown-away-by-glasgow-crowds-but-narrowly-misses-the-podium-at-uci-cyclo-cross-world-cup/",
+            "d": "2026-12-14"
+          },
+          {
+            "t": "Cyclingnews（VdP 7戦参戦）",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/mathieu-van-der-poel-reveals-seven-race-cyclo-cross-calendar-culminating-in-bid-for-ninth-world-title/",
+            "d": "2026-12-12"
+          }
+        ],
+        "status": "確定＝アントワープ12/19開催・VdP初戦・バッカーのコメント。曖昧＝当日の勝敗は未定。"
+      },
+      {
+        "id": "20261216-canyon-inflite-cfr",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/2026/12/2027-Canyon-Inflite-CFR-outside-complete-bike--1024x683.jpeg",
+        "headline": "【パーツ・機材／昨日12/15発表】キャニオンが新型シクロクロス専用機『Inflite CFR』——フレーム755g（160g軽量化）、完成車7.0kg、『ライバルがCXを捨てる中で専用機を出す』",
+        "layer1": "キャニオンが2027新型CX専用レーサー『Inflite CFR』を発表。フレーム755g（Mサイズ・未塗装、先代比160g減）、完成車7.0kg〜。最上位Team（デュラエースDi2）£6,700、Privateer £4,800、入門のCF 5は£1,999。タイヤは最大42mm対応（UCI規定上限の33mmを標準装着）。",
+        "layer2": "深掘り——記事の核心は『多くのブランドがグラベルへ流れ、CX専用機を捨てた』中での発表という点。スペシャのCruxはグラベル化し、キャノンデールもSuperSix EVO CXを廃盤にした。キャニオンは『CXはグラベルとは違う俊敏なハンドリングが要る』と専用機の意義を主張。VdPが今週末アントワープで乗るとみられるのもこの系統の車体。CX＝ニッチだが“残す”という逆張りの一台。",
+        "sources": [
+          {
+            "t": "road.cc",
+            "u": "https://road.cc/tech-news/canyon-launches-lighter-faster-inflite-cfr-as-rivals-abandon-dedicated-cyclocross-bikes",
+            "d": "2026-12-15"
+          }
+        ],
+        "status": "確定＝スペック・価格・発表（road.cc）。"
+      },
+      {
+        "id": "20261216-lidltrek-kit-2027",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/n7neAswC7FsPhVsB7zZGyC-1000-80.jpg",
+        "headline": "【トレンド・新ジャージ／昨日12/15】リドル・トレックが2027新キット——サンティーニと10周年、“幾何学”から“流れる”デザインへ",
+        "layer1": "リドル・トレックが男女の2027新キットを公開。キットメーカーのサンティーニとの提携10周年の節目。チームの青・赤・黄は維持しつつ、昨季の非対称スリーブをやめ、袖は黄色に。",
+        "layer2": "深掘り——直線的な幾何学柄から、色のグラデーションで“ダイヤモンド”を描く『より流れるような美学』へ刷新した。サンティーニは両WorldTourチームに加え、育成2チームと男子ジュニアまで供給する。各チームが2027キットを続々公開する年末恒例の流れの中で、“老舗の継続”を打ち出した一例。同じ12/15のシモンズ内紛とは対照的に、見た目は一枚岩を演出した格好。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/a-groovy-take-on-an-iconic-design-lidl-trek-unveil-updated-new-kits-for-2027/",
+            "d": "2026-12-15"
+          }
+        ],
+        "status": "確定＝新キット公開・サンティーニ10周年。"
+      },
+      {
+        "id": "20261216-beginner-cx-intro",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/VCdnQZmqt42W32ABr7dBh-1000-80.png",
+        "headline": "【初中級・入門／この週末が狙い目】シクロクロスって何が楽しいの?——VdP復帰＆配信充実の“いま”が、冬にCXを覗く好機",
+        "layer1": "今週末アントワープでファンデルプールが今季初戦、両雄対決も見られる。シクロクロスは秋〜冬の短時間・高強度レースで、配信ガイドも各所で出て観戦のハードルが下がっている。『ロードはオフだけど自転車を楽しみたい』初中級に、冬の入口としてCXは好適だ。",
+        "layer2": "先回り——“何から？”への答え。①観る＝1周3km前後を周回、約1時間で決着、順位が目まぐるしく動くので初心者でも飽きない。②やる＝専用CX車が理想だが、前カードの通り各社がグラベル化を進めており、太めタイヤのグラベル/CX兼用でも十分遊べる（UCIレースは33mm制限だが、草レースは自由）。③冬の練習として＝短時間・高強度は、日照が限られる冬でも効率がいい。まずは配信で“客が主役の祭り”を体感し、近所の草CXを覗くのが入口。",
+        "sources": [
+          {
+            "t": "Cyclingnews（CX観戦ガイド）",
+            "u": "https://www.cyclingnews.com/cycling-culture/streaming/how-to-watch-cyclo-cross-live-streams-tv-channels-and-schedule-for-all-races-and-major-championships-during-the-2026-27-season/",
+            "d": "2026-12-14"
+          },
+          {
+            "t": "road.cc（CX専用機 vs グラベル）",
+            "u": "https://road.cc/tech-news/canyon-launches-lighter-faster-inflite-cfr-as-rivals-abandon-dedicated-cyclocross-bikes",
+            "d": "2026-12-15"
+          }
+        ],
+        "status": "確定＝CX日程・配信ガイド・各社グラベル化は報道一致。普遍ネタを今週末の話題に乗せて提示。"
+      },
+      {
+        "id": "20261216-thule-connecticut",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://bicycleretailer.com/sites/default/files/images/article/thule_supports_460x375.jpg",
+        "headline": "【経営メモ・市場／業界の構造調整・12/8】Thule(トゥーレ)が米コネチカット工場を『2027年末で閉鎖』——年$5m削減、生産を集約",
+        "layer1": "ルーフ/自転車キャリアの名門Thuleが12/8、コネチカット州シーモアの生産・倉庫拠点（約1万m²）を2027年末で閉鎖すると発表。北米市場への供給は世界ネットワークで継続し、イリノイの工場は存続。新たに北米の地域オフィスを設ける。",
+        "layer2": "経営目線で深掘り——狙いは年約$5m（約7億円）のコスト削減と約$10mの資本解放（効果は2028年見込み）。州データでは同拠点は157人。コロナ特需の反動で北米の完成車販売が弱含み、欧州も在庫が高止まり——という業界全体の“寒波”の一コマだ。アクセルの破綻やジャイアントの減収の報も続く。輸入・在庫を抱える日本のショップにとっても、メーカー側の集約＝供給網の再編は他人事ではない。年末の値引き合戦の裏で、各社が“体を絞っている”局面と読む。",
+        "sources": [
+          {
+            "t": "Bicycle Retailer（BRAIN）",
+            "u": "https://bicycleretailer.com/industry-news/2026/12/08/thule-closing-connecticut-facility-end-next-year",
+            "d": "2026-12-08"
+          }
+        ],
+        "status": "確定＝閉鎖発表・コスト削減額（BRAIN報道）。曖昧＝削減人数は未公表。"
+      },
+      {
+        "id": "20261216-miche-deva-rd",
+        "genre": "wheel",
+        "genreLabel": "WHEEL",
+        "genreJa": "ホイール",
+        "hot": false,
+        "image": "https://media.delius-klasing.de/dpr_auto,fl_progressive,f_jpg,c_fill,g_face:center,h_675,w_1200/q_auto:eco/bike/0q5a9323_0c0fc34f10c385f44042818293e30115",
+        "headline": "【ホイール・カーボンスポーク／国内で話題・12/9掲載】ミケ初のカーボンスポーク最高峰『Deva RD』——21本(14+7)のカーボンブレードスポーク、52で1,305g",
+        "layer1": "イタリアのミケが、ブランド初のカーボンスポーク採用フラッグシップ『Deva RD』を発表し、国内メディアでも紹介されて話題に（cyclowired 12/9掲載）。前後21本（14+7組）のVonoaカーボンブレードスポークを採用。重量はDeva RD 52で1,305g、62で1,375g（±3%）。価格は公式€3,200（一部媒体では€3,500）。",
+        "layer2": "先回り深掘り——“カーボンスポーク”はいま機材の最前線トレンド。エリートホイールズのDrive Ultra（ペア1kg切り）やLún、YOELEOといった中華勢も続々投入しており、ミケの参入は『欧州の老舗も追随』という文脈で読める。確定＝重量・本数・構成はメーカー公表値。曖昧＝価格表記が公式と各媒体で食い違い（€3,200〜€3,500）、国内実売は要確認。うちの中華カーボン（8LIEN/CRW等）も“カーボンスポーク化＋軽量化”で同じ土俵に立てる——価格差をどう見せるかが勝負どころ。",
+        "sources": [
+          {
+            "t": "cyclowired（国内紹介）",
+            "u": "https://www.cyclowired.jp/news/node/391596",
+            "d": "2026-12-09"
+          },
+          {
+            "t": "bike-magazin（スペック/価格）",
+            "u": "https://www.bike-magazin.de/en/components/bike-wheels/miche-deva-rd-when-carbon-bikes-become-design-objects/",
+            "d": "2026"
+          }
+        ],
+        "status": "確定＝スペック（メーカー公表）。曖昧＝価格表記が媒体で相違、国内実売は未確認（※要裏取り）。"
+      },
+      {
+        "id": "20261216-chinese-carbon-buying",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://usercontent.one/wp/www.velofanatics.com/wp-content/uploads/2026/01/Best-Chinese-Carbon-Road-bikes-2027-1400x788.png?media=1794213040",
+        "headline": "【経営メモ・市場／中華カーボンの“買い方”・業界の寒波下でも底堅い】コスパ最強帯は約$1,000、分かれ目は『保証と初期不良』——うちは“保証はうちが持つ”で売る",
+        "layer1": "海外検証系（Cyclists Hub等）の2026年まとめでは、中華カーボンホイールの“買い”の芯は約$1,000帯。Winspace(Lún)はフレーム/上位、YOELEOは“コスパのホイール”という住み分け評価。一方でエリートホイールズはリムブレーキ版を終息させ、ディスク専用化＋値上げ（$1,199→$1,299）の動きも出ている。",
+        "layer2": "経営目線で深掘り——前カードの業界“寒波”で欧米の完成車が弱含む中でも、価格対性能で中華カーボンへの引き合いは底堅い。最大の弱点は“保証とごく稀な初期不良”——ここで『正規扱い＋国内アフター』を出せる店が勝つ。台湾CT Yehの試算では、NT$30,000以下なら①アルテグラC50 ②YOELEO SAT C50（より軽く割安）という並びも。うちは『中華＝安かろう』でなく『実測で戦える＋保証はうちが持つ』で売るのが筋。数字は媒体ベースで実売は変動するため要確認。",
+        "sources": [
+          {
+            "t": "Cyclists Hub（2026中華ホイール）",
+            "u": "https://www.cyclistshub.com/chinese-carbon/chinese-wheels/",
+            "d": "2026"
+          },
+          {
+            "t": "CT Yeh（コスパ特集）",
+            "u": "https://ctyeh.com/articles/611?lang=ja",
+            "d": "2026"
+          }
+        ],
+        "status": "曖昧＝ランキング/価格は媒体ベース・随時更新（※要裏取り、国内実売は別途確認）。業界②の経営メモとして整理。"
+      },
+      {
+        "id": "20261216-onley-tdu-2027",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/973uSvC5XQDo9U3ecyYcdd-2000-80.jpg",
+        "headline": "【レース・2027始動／昨日12/14】オスカー・オンリー、初WT勝利の地ツアー・ダウンアンダーで2027開幕——『大きな野望がある』",
+        "layer1": "英の22歳オスカー・オンリーが、2027シーズンをツアー・ダウンアンダー（豪・1月）で開幕すると発表。『大きな野望がある』。初めてのWorldTour勝利を挙げた思い出の地に戻る。",
+        "layer2": "深掘り——オンリーは病と落車に苦しんだ初年度を越えて台頭した成長株。欧州がオフの間に動く南半球の夏を“始動の地”に選んだのは、相性の良さと早い仕上がりで勢いをつける狙いだろう。ここで調子を上げた選手が春に化けることも多い。日本からも配信で追える“2027の最初の物語”。前カードのCX両雄対決と並び、冬はもう次のシーズンが静かに動き出している。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/some-big-ambitions-oscar-onley-returns-to-the-scene-of-his-first-worldtour-win-with-tour-down-under-season-start-in-2027/",
+            "d": "2026-12-14"
+          }
+        ],
+        "status": "確定＝TDU開幕・本人コメント。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。移籍の衝撃からドーピング論争、国内の試乗イベントに中華カーボンの新作まで、年末の『今』を底まで潜りました。",
     "cards": [
