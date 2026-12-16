@@ -1,5 +1,244 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-17",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。年末モードの業界から、ブロンプトンの『過去最大赤字＋創業51年で初の人員削減・AI全面導入』と、レッドブルの“ラリーカー追走”キット動画の炎上が刺さります。レースはセイシャスの2027青写真と、今週末のMvdP対WvA“今季初対決”を。なお今日は新鮮なホイール発表が無く、ホイール枠は無理に古ネタで埋めず見送りました。",
+    "cards": [
+      {
+        "id": "20261217-redbull-rallycar-kit",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/JMdizJN6Ty3eSh2tfSpDPA.jpg",
+        "headline": "【🔥今日の一本・トレンド／X論争・昨日12/16】レッドブルが新キット動画でラリーカーが選手を“追走”——『史上最速のキット発表』にCWが『無神経』、ターリング事故で安全が問われる最中",
+        "layer1": "レッドブル・ボーラが2027キットのPR動画を公開。マヨルカのトラムンターナ山系の峠をエヴェネプールがS-Works Tarmacで下り、その真後ろをダカール王者ナニ・ロマのレッドブル塗装ラリーカーが張り付いて追走する。『自転車キット発表として史上最速のアプローチ』と銘打った。",
+        "layer2": "CWのパット・キンセラは『景色も撮影も走りも見事だが無神経』と批判。レースに内在するリスクと、“落車を匂わせる”ためにわざわざ速い車を選手へ接近させる演出は別物だと指摘した。背景には8月のポルトガル一周で車との衝突で亡くなった19歳フィンレー・ターリング（父が『何も変わっていない』と告発）、6月の16歳シェーン・オブライエンの訓練中死亡、直近2週間でエリート3選手が車にはねられた事実、事故後にUCI公認コースへ無許可の車が最低6回侵入した件がある。ロマ本人も『ドライバーにはロールケージがあるが選手には何もない、だから落車は選手にとって重大だ』と認めるコメント。『安全が最大の論点のいま、なぜこの演出か』という反発がSNSで広がった。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/news/a-car-chasing-a-bike-rider-along-a-mountain-road-really-red-bull-right-now",
+            "d": "2026-12-16"
+          }
+        ],
+        "status": "確定＝動画公開とCWの批判記事（12/16）。曖昧＝SNSでの反応規模は定性的で、具体数は示されていない。"
+      },
+      {
+        "id": "20261217-seixas-2027-blueprint",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/TPAvCLmvkdtouiQ6a3rTAF.jpg",
+        "headline": "【レース・人間ドラマ／仏の逸材・2027始動】セイシャス、初戦はストラーデ＆ティレーノ——『ツールかジロか』は未定、最大目標は“母国”オート＝サヴォワ世界選",
+        "layer1": "デカトロンCMA CGMのチーム発表（リール）で、ポール・セイシャスが2027年の最初の確定戦をストラーデ・ビアンケとティレーノ・アドリアティコと明言。いずれも『心に近いレース』だという。",
+        "layer2": "一方でグランツール本番は未定。『2027ツールのスタートに100%立つとは言い切れない』とし、ジロ（5/8-30）かツール（7/2-25）かは“世界選への最適な準備”でチームが近く最終判断するとした。最大目標は、家族の近くで自分が自転車を始めた地である8/29のオート＝サヴォワ世界選ロード。2026ツール総合4位を『もっと上に』とも。ストラーデもリエージュもポガチャル相手に2位という悔しさを抱える。※『ツールかジロか』『リエージュ参戦』は本人・チームとも明言しておらず、断定しない。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/paul-seixas-reveals-early-season-italian-race-schedule-and-major-world-championships-focus-but-no-decision-yet-on-grand-tour-plans/",
+            "d": "2026-12-07"
+          },
+          {
+            "t": "Escape Collective",
+            "u": "https://escapecollective.com/seixas-plans-return-to-strade-bianche-and-tirreno-adriatico-debut/",
+            "d": "2026-12"
+          }
+        ],
+        "status": "確定＝初戦2つと世界選重視（12/7発表）。曖昧＝グランツールの選択は未決、リエージュ参戦も未確定。"
+      },
+      {
+        "id": "20261217-ayuso-spain-backlash",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/2026/12/Juan-Ayuso-sitting-on-a-Cybertruck-1024x682.png",
+        "headline": "【レース・安全／“反サイクリング”・昨日12/16】リドル・トレックのアユソ『住民が我々に疲れるのは理解できる』——スペイン・コスタブランカの集団走行摩擦、“集団の人数制限”に言及",
+        "layer1": "幼少期をハベア（コスタブランカ）で過ごしたフアン・アユソが、スペインでの“反サイクリング”感情を『理解できる』と発言。狭い道で大集団が追い越しを不可能にし『誰にとっても危険』だとして、集団の人数制限に言及した。",
+        "layer2": "発端は2週間前、プロの定番トレーニング坂コル・デ・ラテスで画鋲と『cyclists go home』の落書きが見つかった件。ほかにもグルパマFDJの集団がリベルで赤信号無視の罰金、300筆超の安全対策署名、カルペ市によるサイクリング観光規制の調査など緊張が続く。アユソは『解決策は分からないが、小さな村の住民が疲れ始めているのは分かる』『人数制限が合法かも分からない』と慎重だ。タルベナ町長は『問題は観光そのものでなく危険な走り方のほう』とも述べている。※日本の青切符時代の“走り方”論にも通じる補助線になる。",
+        "sources": [
+          {
+            "t": "road.cc",
+            "u": "https://road.cc/news/anti-cycling-backlash-in-spain-understandable-admits-lidl-pro",
+            "d": "2026-12-16"
+          }
+        ],
+        "status": "確定＝アユソ発言と背景の摩擦事例（12/16 road.cc）。曖昧＝人数制限は本人も実現性不明とする私見。"
+      },
+      {
+        "id": "20261217-brompton-record-loss-ai",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/2026/05/2026-Brompton-P-Line-Studio-folding-outdoors-1024x683.jpeg",
+        "headline": "【経営メモ・市場／業界の警告灯・昨日12/16】ブロンプトンが創業51年で“過去最大赤字＋初の人員削減”——CEO『AIを全面導入、さらなる削減は不可避』",
+        "layer1": "英ブロンプトンが2026年3月期に税引前損失約660万ポンド（過去最大）を計上し、51年の歴史で初の人員削減に踏み切った（790→776人、その後は約750人）。CEOウィル・バトラー＝アダムスは『AIを全面的に受け入れる』『さらなる人員減は避けられない』と明言した。",
+        "layer2": "売上は123.4百万ポンドへ+200万と増収だが、営業費が+420万（最低賃金・社会保険料の増、家賃が+75%＝約400万増）に膨らんだ。販売台数は75,263台と2021年以来の低水準（-4.2%）。前期は会計修正で13万ポンド黒字から76万ポンド赤字へ訂正された。ケント州アシュフォードの1億ポンド新工場は凍結し、デカトロンと組んで中国・独へ拡大する構え。アクセル（ラーレイ親会社）やRad Power Bikesの破綻を“業界の警告”と位置づけた。マサル向けの補助線＝『完成車ブランドの重い固定費』が逆に、在庫を抱えすぎない中華カーボン販売の身軽さを照らし出す。",
+        "sources": [
+          {
+            "t": "road.cc",
+            "u": "https://road.cc/news/brompton-posts-largest-ever-loss-and-cuts-jobs-for-first-time-in-its-history-and-ceo-admits-more-layoffs-inevitable",
+            "d": "2026-12-16"
+          }
+        ],
+        "status": "確定＝決算数値・人員削減・CEO発言（12/16 road.cc、2026年3月期）。"
+      },
+      {
+        "id": "20261217-visma-to-lease-a-bike",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/dSvENdmYs5bmi8zK8khZaE.png",
+        "headline": "【経営メモ・市場／スポンサー経済・昨日12/16】男子チームが2027から『Lease a Bike』に——Vismaが筆頭スポンサー退き“創設パートナー”へ、女子は『ラボバンク・Lease a Bike』",
+        "layer1": "ヴィスマ・リースアバイクの男子WTチームが、2027年から単に『Lease a Bike 男子プロサイクリングチーム』へ改称する。ノルウェーのソフト企業Vismaが筆頭スポンサーを退き、“創設パートナー”として関与を続ける。",
+        "layer2": "保有会社Yellow Bのもと、CEOリチャード・プルッヘは『2027シーズン開始からLease a Bike』と表現。女子WTチームは、2000年代に男子の冠だった蘭ラボバンクが戻り『ラボバンク・Lease a Bike』となる（男女で名が異なるのはこのため）。契約金額は非開示。別途、米ナイキがシューズ系ニンブルと組みキットにロゴ復帰（2027）という動きもあり、“冠は入れ替わるが外資・異業種が流入し続ける”構図が見える。※男子の冠料やナイキ契約額は未開示で、断定しない。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/news/visma-lease-a-bike-mens-team-to-be-just-lease-a-bike-in-2027",
+            "d": "2026-12-16"
+          }
+        ],
+        "status": "確定＝男子の改称と女子ラボバンク復帰（12/16 CW）。曖昧＝金額は非開示。"
+      },
+      {
+        "id": "20261217-british-cycling-membership",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/AteKJNYHBVaADpM9hWWyN7.jpg",
+        "headline": "【経営メモ・市場／需要の潮目・昨日12/15】英国サイクリング有料会員が1年で約7,000人減——2023年比で2割超減、約62万ポンドの赤字、だが『2027ツール英国開催が好機』",
+        "layer1": "英国サイクリング（British Cycling）の有料会員が、2026年3月期までの1年で6%減（117,475→110,113、約7,000人減）。2023年の137,968からは2割超の減少となった。",
+        "layer2": "会員収入は589万ポンドで横ばいだが、デジタル改革への先行投資で約62万ポンド（619,169ポンド）の赤字（前期は約1.7万ポンドの黒字）、2026/27は準備金も取り崩して投資を続ける。広報は『多くの組織と同様、厳しい財務環境と会員トレンドの変化に対応している』。一方で2027年のツール（エディンバラ発）＆ツール・ド・フランス・フェム（リーズ発）の英国グランデパールを『新世代を刺激する大きな好機』と位置づけ、“レガシー作り”を掲げた。※競技団体の会員減は欧州の需要軟化の一端で、国内の値引き・二極化とも地続きの話。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/news/british-cycling-membership-falls-by-7-000-but-huge-opportunity-awaits-in-2027",
+            "d": "2026-12-15"
+          }
+        ],
+        "status": "確定＝会員数・赤字額・2027好機コメント（12/15 CW、2025/26年度）。"
+      },
+      {
+        "id": "20261217-ef-assos-16bit-kit",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/aYfbsEc5nd3D6KDm7MQGJ5.jpg",
+        "headline": "【トレンド・新キット／昨日12/16】EF×アソスの2027キットは“16ビット”のピンク——『うるさくて、ピンクで、遊んだ』、グランツール特別仕様を示唆",
+        "layer1": "EFプロサイクリング（男女WT）が2027キットを公開。チーム名物のピンクを、1980年代ゲーム風の“16ビット・ピクセル”で全面リマップした遊び心のあるデザインで、アソスが2季目の供給となる。",
+        "layer2": "アソスの『A』エンブレムやEFロゴをドット絵化し、社内呼称AOSを『Assos Operating System』と改名、背面にはチームの格子柄を横切るピクセルのピンク・クロコダイルを配した。グランツールの特別ジャージを示唆する仕掛けもあるという。アソスCEOナヴェは『遊び心と郷愁だが、旗が落ちればゲームではない＝中身はWTの本気の性能』、EFのヴォーターズCEOは『うちは昔からうるさくて楽しい、選手にもっと攻めさせたい』。※デザインの好みは割れそうだが、“話題化＝露出”という狙いは明確。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/racing/its-loud-its-pink-and-we-had-fun-with-it-ef-pro-cycling-and-assos-launch-retro-digital-2027-kit",
+            "d": "2026-12-16"
+          }
+        ],
+        "status": "確定＝デザインと両CEOのコメント（12/16 CW）。"
+      },
+      {
+        "id": "20261217-uk-cycling-moment",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/YQf6B6VWwW3kfnZzZyY8ek-2400-80.jpg",
+        "headline": "【トレンド・読み物／昨日12/15】『英国民はポガチャルを知っている』——サイクリングは思ったほどニッチじゃない、“いま英国で起きている瞬間”をどう活かすか",
+        "layer1": "CWのアダム・ベケットが『サイクリングは英国で思うほどニッチではない』と論考。グラスゴーのCX世界杯の観衆、ポガチャルのBBC賞（一般投票）、2027ツール英国開催を“機運”の証拠に挙げた。",
+        "layer2": "具体的な裏付け＝グラスゴーのCX世界杯（英国開催は12年ぶり）に最大1.5万人、ポガチャルが2026年の“世界スポーツスター”に一般投票で選出（自転車選手では2003年のアームストロング以来）、エリン・ブースマンが若手賞、英国の男子UCIコンチネンタルは0→2チームに。2027年ツールは8か月弱後で男子エディンバラ発・ツールフェムはリーズ発。『無料地上波の生中継が無い痛手は想定ほどではなかった』とも。主張は『機運を参加人口に変えるにはクラブ・団体・ボランティアが要る』。※日本でも“競技の一般認知→実需”への橋渡しは同じ課題。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/racing/the-british-public-knows-who-tadej-pogacar-is-cycling-is-not-as-niche-as-we-thought-and-its-having-a-moment-in-the-uk-right-now",
+            "d": "2026-12-15"
+          }
+        ],
+        "status": "確定＝観衆1.5万人・BBC一般投票・2027英国開催（12/15 CW）。曖昧＝TV視聴数の具体値は記事に無し。"
+      },
+      {
+        "id": "20261217-zara-budget-cyclewear",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/WZ6Ff5Chf5XmqjTabptoRN.jpg",
+        "headline": "【初中級・ウェア／昨日12/16】ZARAが“安価サイクルウェア”を静かに再投入——PAS NORMAL風ミニマル、ジャージ約1万円・ビブタイツ約2.4万円",
+        "layer1": "アパレル大手ZARAが、スポーツ副ブランド『Athleticz』でサイクルウェアを再投入した。冬ロード・グラベル・温暖期・小物まで網羅するが“メンズのみ”（女性向けは問い合わせに未回答）。",
+        "layer2": "英国価格はジャージ£59.99〜69.99、ビブタイツ（ロングキュロット）£119、ウインドブレーカー£69.99〜99.99、ベスト£89.99、ベースレイヤー£59.99、ソックス2足£17.99、コットンキャップ£17.99など。デザインは“アースカラー＋ミニマル＋ブロック書体”でデンマークのPAS NORMAL STUDIOS風だが、価格はその“ほんの一部”。生地はCarvico（Primal系が使う経編）やCordura（Rapha系も使う素材）。※初中級の『最初の冬ウェアを安く揃えたい』需要に刺さる一方、“見た目は高級風・中身は価格なり”かは実物待ち。中華カーボンと同じ“コスパの見せ方”論でもある。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/deals/fashion-retail-giant-zara-quietly-relaunches-budget-cycling-collection-mimicking-the-minimalist-aesthetic-of-brands-like-pas-normal",
+            "d": "2026-12-16"
+          }
+        ],
+        "status": "確定＝ブランド・品目・英国価格（12/16 CW）。曖昧＝実使用の質や女性向け展開は未確認。"
+      },
+      {
+        "id": "20261217-magicshine-vivee50",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/2026/12/FiveCoolThings-2026-12-15-1024x683.jpg",
+        "headline": "【パーツ・冬の装備／昨日12/16】マジックシャイン『Vivee 50』リアライト（£29.99）——全方位リング発光＋“ブレーキ感知”＋集団同期フラッシュ",
+        "layer1": "road.ccの『Five Cool Things』（12/16）で、マジックシャインの新リアライト『Vivee 50』が登場。£29.99で、全方位から見えるリング状発光、ブレーキ感知センサー、集団で点滅を揃える“グループ同期”モード、充電式を備える。",
+        "layer2": "同回では仏オリジーヌのエアロ機Fraxion X（完成車約4,856ユーロ〜）、アルトゥラの夜間ヘルメット（LEDリア内蔵・£70→実売£42）、メリダのフラットバー通勤車Speeder 500（£1,500・SRAM Apex 12速・50mmタイヤクリア）、ブルックスの防水サドルバッグ（£110）も紹介。冬は視認性の季節で、安価なリアライトでも“ブレーキ感知”が付けば後続への情報量が上がる。※レビューは今後掲載予定で、実測の明るさ・電池持ちは要確認（価格は英£表示）。",
+        "sources": [
+          {
+            "t": "road.cc",
+            "u": "https://road.cc/tech-news/can-this-fast-french-fancy-compete-with-the-bigger-brands-plus-more-cool-things-were-reviewing-from-brooks-merida-altura-and-magicshine",
+            "d": "2026-12-16"
+          }
+        ],
+        "status": "確定＝各製品の仕様・価格（12/16 road.cc、各レビューは未完）。"
+      },
+      {
+        "id": "20261217-tacx-nera-trainer",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/VEkKUkq63bTdAiGGE6dchJ.png",
+        "headline": "【パーツ・室内／昨日12/14評】タックス『Nēra』スマートトレーナー（$999/£859）——“ロッカー無しで自然に動く”中位機、だが重い・Zwift接続が面倒",
+        "layer1": "サイクリングニュースがガーミン/タックスのスマートトレーナー『Nēra』をレビュー（12/14）。$999.99/£859.99/€999.99で、ベルト駆動フライホイール、本体内蔵の“揺れ”でロッカープレート無しに自然な乗り味、Wi-Fi内蔵が売り。",
+        "layer2": "仕様は最大2,200W・勾配20%・トルク55Nm、出力精度±1%（キャリブレ不要）、ANT+/BT/Wi-Fi、Zwift Cog/Click対応、重量24.7kg。評価は数値スコア無しで『洗練されたFluxで、NEOほどの飛躍ではない』。長所＝自然な乗り味・静音・堅牢・Wi-Fi内蔵。短所＝重く動かしにくい、Zwift接続の設定が煩雑で切断あり（EUサイバーセキュリティ規則の都合でBluetooth設定の変更が要る場合）、ERGが目標出力を保ちにくい。※冬の室内需要期、中位機でもこの価格帯＝国内の“値ごろ感”の目安になる。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/cycling-tech-components/smart-trainers/tacx-nera-smart-trainer-review/",
+            "d": "2026-12-14"
+          }
+        ],
+        "status": "確定＝仕様・価格・評価（12/14 Cyclingnews）。"
+      },
+      {
+        "id": "20261217-cx-antwerp-watch-guide",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/t7Wdn3ytdw2QZv9mo9yp2G.jpg",
+        "headline": "【初中級・観戦ガイド／今週末12/19-20】今季初のMvdP対WvA、どこで観る?——CX世界杯アントワープ(土)＆コクサイデ(日)、無料はVRT/RTBF・UCI公式YouTube",
+        "layer1": "CW更新のTVガイド（12/16時点）によると、今週末はシクロクロス世界杯が連戦。12/19(土)アントワープ（第4戦）、12/20(日)コクサイデ（第5戦）で、ファンデルプールとファンアールトが“今季初同戦”となる。",
+        "layer2": "視聴は地域別＝ベルギーはVRT/RTBF（無料、ただし全戦が無料ではない）、英国はTNT Sports/HBO Max、米加はFloBikes、豪はStan Sport、その他地域はUCI公式YouTube（無料・地域制限あり）。開始時刻はガイドに未記載。両者が顔を合わせるのは今季最大6戦とされ、今週末はその“開幕カード”にあたる。※VdP復帰で配信が充実し、冬にCXを覗く好機（スタート時刻は各局の当日表記で要確認）。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/racing/uci-cyclo-cross-world-cup-tv-guide",
+            "d": "2026-12-16"
+          }
+        ],
+        "status": "確定＝日程と視聴手段（12/16 CW更新）。曖昧＝開始時刻や無料配信の対象戦は個別に要確認。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。リドル・トレックの内紛から女子の契約・負傷、今週末のCX両雄対決、キャニオンのCX専用機、業界の『寒波』と中華カーボンの買い方まで、昨日今日を底まで潜りました。",
     "cards": [
