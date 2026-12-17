@@ -1,5 +1,225 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-18",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、11本。昨日12/17はチーム合宿＝メディアデー発の“2027の設計図”が一気に出た日でした。🔥はリドル・トレックの逸材アルバレスが『撮影会』で意識を失う落車——走行中ではなく“新ジャージの集合写真”での事故が刺さります。レースはTDFファム2028が北仏グラン・デパール＝『ルーベの石畳』入り、SDワークスがウィーベス失格でついにCAS提訴へ、クス『勝ちを争いたい』と移籍市場。経営はピクニックPostNLの“決算書”を解剖、そして旧トタル＝XEFIが24人に。なおホイールと初中級は今日は新鮮なネタが無く、無理に古ネタで埋めず見送りました。",
+    "cards": [
+      {
+        "id": "20261218-alvarez-photoshoot-crash",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/36pf3m3zZE9HeV6C77nBRg.jpg",
+        "headline": "【🔥今日の一本・レース／人間ドラマ・昨日12/17】リドル・トレックの逸材アルバレス（20）が“撮影会”で意識消失の落車——木の根の段差で前輪を取られ鎖骨骨折＋脳震盪、だが『翌日からローラー』",
+        "layer1": "来月プロ入りするスペインの新鋭エクトル・アルバレスが、トレーニングではなく“新ジャージの集合写真”撮影中（約20名で走行）に落車。道路を横切る木の根の段差で前輪を取られ、鎖骨骨折と脳震盪を負ったと明かした。",
+        "layer2": "骨折は『手術不要の安定型』で、本人は『そんなに悪くなかった』。意識については本人が『約20分気を失い、目覚めた』と語る一方、チームは医療スタッフ確認のうえ『20分“意識消失”ではなく“もうろう”状態だった』と修正——ここは食い違い。救急車を待ち病院で約7時間。驚くのは“回復の速さ”で、1日休んだだけで痛みなくローラー復帰、医師も脳震盪は『完治』と。2月のバレンシア州一周は早すぎる可能性があり、春の古典デビューに向けチームが慎重に戻す構え。教訓は“撮影の集団走行でも事故は起きる”。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/training-camps/hector-alvarez-was-knocked-unconscious-in-tree-root-crash-during-lidl-trek-photoshoot-as-rising-spanish-star-provides-injury-update/",
+            "d": "2026-12-17"
+          }
+        ],
+        "status": "確定＝鎖骨骨折（安定型・手術不要）＋脳震盪／撮影会での落車／曖昧＝『20分意識消失』は本人談、チームは『もうろう』と修正"
+      },
+      {
+        "id": "20261218-tdf-femmes-2028-roubaix",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/xcnaEGJRoNbcbe9wNYavyn.jpg",
+        "headline": "【レース・ルート発表／昨日12/17】ツール・ド・フランス・ファム2028は北仏オー＝ド＝フランス発——第2ステージに『パリ〜ルーベの石畳7区間』、女子グランツールに“地獄”が入る",
+        "layer1": "2028年のTDFファム（8/5開幕・全9日想定）のグラン・デパールが北フランス、オー＝ド＝フランス地方に決定。第2ステージ（サン＝カンタン→ワレール＝アランベール）に、ルーベ常連の石畳7区間が後半に集中して登場する。",
+        "layer2": "石畳の距離は本文16.5km・見出し/写真キャプション15.6kmと表記揺れあり（要確定）。第1ステージはアラス→ブローニュ＝シュル＝メールで2025年男子ツールを彷彿とさせる登坂フィニッシュ、最終日は10%超の激坂7つ＋未分類の締め。レース監督マリオン・ルースは『私自身がシュティ（北部っ子）』と地元愛を強調。2026はフォレリングが連覇、2027はロンドンでの初チームTTを含む英3ステージ。残りの区間は来秋発表。女子レースが“北の地獄”に踏み込む意義は大きく、機材（石畳＝太タイヤ・ワイドリム）の議論も熱くなる。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/roubaix-cobbles-to-feature-in-tour-de-france-femmes-as-2028-grand-depart-revealed/",
+            "d": "2026-12-17"
+          }
+        ],
+        "status": "確定＝2028TDFファムは北仏発・第2Sに石畳7区間／曖昧＝石畳の総距離（16.5km vs 15.6km）は媒体内で表記揺れ・要確定"
+      },
+      {
+        "id": "20261218-sdworx-wiebes-cas",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/8BovemMkHPgnhePiHuwvaD.jpg",
+        "headline": "【レース・法廷闘争／昨日12/17】SDワークスが“ウィーベス失格”でついにCAS提訴へ——5月ジロ女子第1ステージ、勝ったはずが『車体が最低重量未達』で取り消し、UCIの計測精度を問う",
+        "layer1": "SDワークス・プロタイムが、ローレナ・ウィーベスの“失格”をめぐりスポーツ仲裁裁判所（CAS）への提訴準備を進めていると、チームマネージャーのダニー・スタムが合宿で明言。5月のジロ・デ・イタリア女子第1ステージで勝利と思われたが、車体が最低重量に届かずステージ勝利が取り消されていた。",
+        "layer2": "約7か月、正式な動きは無かったが、社内弁護士が申立書を起草中で、提訴要件をめぐりCASと折衝が続いている（時期は未定）。チームは当時から『制裁の重さ』と『UCIの計量手順の信頼性』の両方に疑義。争点は二つ——①失った賞金とUCIポイントの補償、②もしCASが“UCIが車体を正確に計測できていなかった”と認めれば、物議を呼ぶ最低重量ルールの運用そのものを揺るがしうる。マサル的には“車体重量は量り方で揺れる”＝整備・計測の現場知識として面白い。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/training-camps/sd-worx-preparing-to-lodge-appeal-at-court-of-arbitration-for-sport-over-lorena-wiebes-bike-weight-disqualification-from-the-giro-d-italia-women/",
+            "d": "2026-12-17"
+          }
+        ],
+        "status": "確定＝SDワークスがCAS提訴の準備中・社内弁護士が起草／曖昧＝提訴の時期は未定・UCI最低重量の具体値はこの記事に明記なし（一般にロードは6.8kg）"
+      },
+      {
+        "id": "20261218-sepp-kuss-leadership",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/XhJFwXufv2annrMbPEqdme.jpg",
+        "headline": "【レース・移籍市場／昨日12/17】クス『もう一度、勝ちや表彰台を争いたい』——契約は2027年末まで、他チームの打診を認めつつ『他のプロジェクトもある』、2027はジロでヨルゲンソンを支える",
+        "layer1": "ビスマ・リースアバイクの“山岳アシスト長”セップ・クスが、スペインでのメディアデーで将来のグランツール総合争いへの意欲を否定せず。2023ブエルタ覇者は『別のグランツールで勝ちや表彰台を争えたら最高だ、難しいのは分かっているけど』と語った。",
+        "layer2": "契約は2027年末まで。『他チームから早くに打診があった』『他のプロジェクトもある』と認めつつ、チームとの対話は『良好』。あるポッドキャスト発言が将来に疑問符を付けていたが、契約最終年に選択肢を比べるのは“普通のこと”と火消し。2027はプロヴァンス＆カタルーニャ→ジロでマッテオ・ヨルゲンソンの総合アシスト（『5位よりステージ勝利の方が満足』）→ツールでヴィンゲゴー支援、という布陣。生涯アシストが“自分の総合”を口にし始めた、味のある人間ドラマ。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-would-love-to-be-fighting-for-the-win-sepp-kuss-hints-at-leadership-roles-as-his-contract-situation-remains-unresolved/",
+            "d": "2026-12-17"
+          }
+        ],
+        "status": "確定＝契約2027末まで・2027はジロでヨルゲンソン総合アシスト＋ツールでヴィンゲゴー支援／曖昧＝移籍や“自身の総合”は本人の意欲表明段階"
+      },
+      {
+        "id": "20261218-magner-rider-to-director",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/ay9UeNJ75dRFpuNhq3p8uJ.jpg",
+        "headline": "【レース・女子／人間ドラマ・昨日12/17】女子WTを1年で引退のアレクシス・マグナーが“姉のチーム”の監督に『迷わず』転身——選手から指揮官へ、米国内エリートで再スタート",
+        "layer1": "EFエデュケーション・オートリーで女子ワールドツアーを1年戦ったアレクシス・マグナーが、2027年から“姉”ケンダル・ライアンのチーム（Caldera Medical×Aurea Racing）の監督（DS）に転身する。",
+        "layer2": "姉ライアンはチーム共同オーナー兼リーダーで、2026年はアテネ・トワイライト・クリテ優勝、USプロ・クリテ5度目の王座。チームは5名の米国内エリート（2027メンバーにボスコ、デイエ、サラザールら）で、専属メカニックも常勤採用。マグナーはキャニオン・スラムで6シーズン、2018年ドレンツェ・アハト勝利の経歴。ライアンは『彼女の勝負根性と経験がプログラムを次の高みへ』と期待。小さなチームで“選手が指導側へ”という循環は、ショップがコミュニティを育てる視点にも通じる。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/alexis-magner-transitions-without-hesitation-from-womens-worldtour-to-director-role-for-sisters-us-road-team/",
+            "d": "2026-12-17"
+          }
+        ],
+        "status": "確定＝マグナーが2027からCaldera Medical×Aurea RacingのDSに就任"
+      },
+      {
+        "id": "20261218-antwerp-mvdp-wva",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fit/watermark:IMAGO%2FDeFodi%20Images/width:1920/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/www.indeleiderstrui.nl/images/2026-12/imago1070769276h.jpg@webp",
+        "headline": "【レース・CX／今季初対決・明日12/19】ついにアントワープでMvdP対WvA——ファンデルプールは『2024年1月から無敗』、砂のスヘルデクロスで今冬初の直接対決",
+        "layer1": "明日12/19のUCIシクロクロス世界杯アントワープ（スヘルデクロス）で、マチュー・ファンデルプールとワウト・ファンアールトが今冬のCX初戦をそろって直接対決。コースは昨年と同じで、走って抜ける砂区間が勝負どころ。",
+        "layer2": "MvdPは現世界王者で昨年のアントワープ覇者、しかも『2024年1月以来CXで負けていない』という驚異の連勝中＝明確な大本命。WvAは“砂に強い”が、両者とも今季初戦でコンディションは未知数。南風＋雨の予報で砂が泥化すれば番狂わせも。女子は13:40発・男子は15:10発（CET）、男子W杯総合首位はファントゥーレンハウト。冬＝CXは“今”動く季節、観戦のピークはこの週末（翌20日コクサイデ、26日ハヴェレと続き今冬最大6度の対決予定）。",
+        "sources": [
+          {
+            "t": "IDL Pro Cycling（プレビュー）",
+            "u": "https://www.idlprocycling.com/cyclo-cross/2026-antwerp-world-cup-preview-wout-van-aert-and-mathieu-van-der-poel-go-head-to-head-yet-again",
+            "d": "2026-12-15"
+          }
+        ],
+        "status": "確定＝12/19アントワープで両者出走予定・MvdPは2024年1月以来無敗／曖昧＝今季初戦ゆえ両者の仕上がりは未知・天候次第"
+      },
+      {
+        "id": "20261218-xefi-signings",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/BJyTHgWdM2UKvVp3FtBcWU.jpg",
+        "headline": "【経営メモ・市場／中華ブランドの前進・昨日12/16】旧トタルエナジーが『XEFI』として新加入8人を発表——陣容24人に、2027からは中華“Pardus”のバイクで戦う",
+        "layer1": "タイトルスポンサーの交代でチーム存続した仏プロチーム『XEFI』（旧トタルエナジー）が、新加入8人を発表。これで判明済みの陣容は最大30人中24人に。目玉はウノエックスから来るデンマークのパンチャー、アレクサンダー・カンプ（33）。",
+        "layer2": "他にデッカー（蘭・スプリンター）、デエアス（白）、パレニ（仏）、そして“円満解消”でスーダル・クイックステップを出るU23ヘント＝ウェヴェルヘム覇者ゲルダース（白）ら。チームは2027〜2029年、独CUBEから中国『Pardus』へバイクを切替え（SPK EVO G4／Robin EVO G3）——Pardusは山東省・泰山体育グループ傘下でリオ五輪から中国代表を支える。XDS（アスタナ）に続く“プロ土俵の中華ブランド”拡大で、うち（8LIEN/CRW等）の『中華カーボンは一流の舞台で使われている』という売り口上がまた一段と効く。",
+        "sources": [
+          {
+            "t": "Cyclingnews（XEFI新加入8人）",
+            "u": "https://www.cyclingnews.com/pro-cycling/transfers/xefi-names-eight-new-signings-including-top-danish-rider/",
+            "d": "2026-12-16"
+          },
+          {
+            "t": "BikeRadar（Pardusバイク供給）",
+            "u": "https://www.bikeradar.com/news/team-totalenergies-trades-cube-for-pardus-as-another-chinese-brand-joins-pro-cycling-peloton",
+            "d": "2026-10-27"
+          }
+        ],
+        "status": "確定＝XEFIが新加入8人発表（陣容24/30）・2027からPardus（中華）バイク／補足＝Pardus契約発表は10/27"
+      },
+      {
+        "id": "20261218-picnic-postnl-finances",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/JNk4Ctf4ZYRSgn8XgFFaK4.jpg",
+        "headline": "【経営メモ・市場／チーム経済の解剖・昨日12/17】ピクニックPostNLの“決算書”を読む——親会社の純資産はマイナス、だが営業損益は赤→黒へ、2027WTライセンスは『交付される前提』で成り立つ綱渡り",
+        "layer1": "2027年ワールドツアー・ライセンス却下に『直ちにCAS提訴』としたピクニックPostNL。オランダ商業会議所に提出された決算書をCyclingnewsが分析し、チーム財務の綱渡りが見えてきた。",
+        "layer2": "数字は“改善と危うさ”が同居。営業損益は2024年の▲619万ユーロ超から2025年は約71万ユーロの黒字へ、総売上も1,175万→1,768万ユーロに増。一方、親会社SMSサイクリングの純資産は2024年に▲18,806ユーロ。資金繰りはスポンサー料の“前倒し請求”で凌いでおり、決算書の継続企業（going concern）判断そのものが『ライセンスは交付される前提』に依存する——却下が覆らなければ土台が崩れる構図。男子は2026年3勝・UCIランク30位、女子は0勝・17位。『恐怖の文化』疑惑で独立調査も進行中。チーム経営＝“スポンサー経済”のリアルが詰まった一本。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/whats-at-stake-for-picnic-postnl-as-it-continues-to-pursue-2027-worldtour-licenses-we-dive-into-the-groups-most-recent-financial-results-to-reveal-more/",
+            "d": "2026-12-17"
+          }
+        ],
+        "status": "確定＝決算書ベースの数字（営業損益が赤→黒・親会社純資産マイナス・前倒し請求）／曖昧＝CAS提訴の結論は未確定"
+      },
+      {
+        "id": "20261218-leaseabike-wolftooth-pedals",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/GU7poXHuWbjppuwJjP3bmD.jpg",
+        "headline": "【パーツ・機材／昨日12/17】リースアバイクが“ワフー・スピードプレイ”を捨てる——Wolf Toothの新型&試作ロードペダルに全面移行、来年1月TDUで発表",
+        "layer1": "ビスマ・リースアバイクが、スペイン合宿の写真とインスタ投稿から、ワフー・スピードプレイから米Wolf Toothの新型＆試作ロードペダルへ全面移行する模様。Wolf Tooth側も『2027年は我々のペダルで走る』と認めた。",
+        "layer2": "両社は2028年まで技術提携。従来はチームが自前でワフーを購入し、他を使うには特別許可が要る体制だった。試作は“スタックハイトが低く、Q値調整可、裏面はエアロ造形”とメカニックが説明、開発名は『The System』で『史上最高性能のロードペダルを』と豪語。発表は来年1月のツアー・ダウンアンダー。ただし専用クリート（互換性）やエアロ効果は未検証で、実売での訴求点は“低スタック＝ペダリング効率とフィット”に落ち着きそう。ペダルは初中級の相談も多い部位、動向は要チェック。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/bikes/pro-bikes/new-and-prototype-wolf-tooth-pedals-spotted-as-lease-a-bike-to-switch-from-wahoo-for-2027/",
+            "d": "2026-12-17"
+          }
+        ],
+        "status": "確定＝2027はWolf Toothペダルへ移行・1月TDUで発表／曖昧＝専用クリート・エアロ効果・重量などの詳細は未発表"
+      },
+      {
+        "id": "20261218-jayco-maap-kit",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/Erzfr5vz9pE9mM3dHqKkVj.png",
+        "headline": "【トレンド・新キット／昨日12/17】ジェイコ・グリーンエッジ2027はMAAPで“さらに大胆”に——ライトグリーン地に白＆紫、名物グレーショーツが一転カラフルへ",
+        "layer1": "ジェイコ・グリーンエッジ（男女）が、豪MAAPとの3年目コラボで2027新キットを公開。ライトグリーンを基調に白と紫の大きな差し色、深い紫のショーツと、名物だった“グレーショーツ”が一気に華やかに。",
+        "layer2": "MAAPは『過激なデザインと新しい性能技術の融合』と表現、2年分のWTフィードバックを反映した4種の新レーススーツを含むコレクション。フィット・空力・生地を刷新。ジェネラルマネージャーのコープランドも『視認性と快適性』を称賛。注目は“AlUla”の表記が消えていること——チームは『更新交渉は停滞中だが継続』と説明で、スポンサー不透明さが続く。デビューは豪国内選手権（パース）→TDU。MAAPは2026ジロの公式ジャージ供給にも決定済み。2027は各チームの新キットが出そろう“デザインの季節”。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/jayco-greenedge-go-even-bolder-with-radical-new-maap-jersey-design-for-2027/",
+            "d": "2026-12-17"
+          }
+        ],
+        "status": "確定＝2027新キット公開・AlUla表記なし／曖昧＝AlUlaとの更新交渉は継続中で結論未定"
+      },
+      {
+        "id": "20261218-cannondale-ef-supersix-retro",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/hKPzCPdbifLQo4YHLeugN6.jpg",
+        "headline": "【トレンド・新車／昨日12/16】キャノンデールがEFの2027バイクを“レトロゲーム”塗装に——黒×ピンクのSuperSix Team Edition、フォークに『バグった化けクロコ』の隠し要素",
+        "layer1": "キャノンデールが、EFプロサイクリングの2027レースバイク『SuperSix EVO Team Edition（LAB71）』を公開。お馴染みの黒×ピンクを踏襲しつつ、“ドット絵とデジタルのグリッチ”＝レトロゲームに着想を得た塗装で、同日発表のアソス新キットと世界観を合わせた。",
+        "layer2": "ロゴはアウトライン化、フォーク脚には“バグった化けクロコ”や古いコード風の文字といった隠し要素（イースターエッグ）。ビジョンの新ホイールロゴも採用。車体は2026年に刷新済みの現行SuperSix EVOがベース。発売は3月、フレームセット$4,499（他価格は追ってTBA）、1月のTDUからお目見え。昨日お伝えしたEFの『16ビット』キットと対になる“機材×ファッション”演出で、プロの新車発表が“話題作り”そのものになっている好例。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/bikes/pro-bikes/cannondale-embraces-retro-gaming-nostalgia-with-the-2027-ef-supersix-team-edition-bike-design/",
+            "d": "2026-12-16"
+          }
+        ],
+        "status": "確定＝EF 2027バイクのレトロゲーム塗装公開・フレームセット$4,499・3月発売／曖昧＝完成車などの他価格はTBA"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。年末モードの業界から、ブロンプトンの『過去最大赤字＋創業51年で初の人員削減・AI全面導入』と、レッドブルの“ラリーカー追走”キット動画の炎上が刺さります。レースはセイシャスの2027青写真と、今週末のMvdP対WvA“今季初対決”を。なお今日は新鮮なホイール発表が無く、ホイール枠は無理に古ネタで埋めず見送りました。",
     "cards": [
