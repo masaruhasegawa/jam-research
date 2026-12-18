@@ -1,5 +1,222 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-19",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、9本。昨日のメディアデー発のUAE2027構想から、宮城・亘理の全日本CX、ラファ続報まで、ここ数日の“未出し”を厳選しました。",
+    "cards": [
+      {
+        "id": "20261219-uae-2027-blueprint",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/11/GettyImages-2284755528.jpg?auto=webp&width=1200&quality=75&fit=cover",
+        "headline": "【🔥今日の一本・レース／2027の設計図・昨日12/18】UAEが“1年で三大制覇”へ本気——デル・トロは『ジロ主将でツール回避』、ポガチャルはツール＋本命パリ〜ルーベ",
+        "layer1": "ベニドルムのUAEメディアデー発(12/18)。スポーツ部門が描く2027は、デル・トロを『ジロ主将』に据えてツールは回避、ポガチャルはツールを走り、最大の個人目標は『2年連続2位のパリ〜ルーベ』。ブエルタは後日判断、ミラノ〜サンレモは回避の公算で、狙いは「同年に三大グランツール制覇」。",
+        "layer2": "なぜジロ＝デル・トロなのか——ポガチャルがツール＆ブエルタに照準を置けば、残る一座はジロだから。デル・トロは2026ジロで第9ステージからマリア・ローザを着ながら最終山岳でサイモン・イェーツに逆転され、未だグランツール未勝利の『悔しさ』を抱える。UAEの2026は78勝(前年97から減)で、同年三大制覇は史上ヴィスマ(2023＝ログリッチ/ヴィンゲゴー/クス)のみ。ただしこれは公式確定前の“計画”で、本人も『2027の役割は見て決める』と含みを残す。",
+        "sources": [
+          {
+            "t": "road.cc(ライブブログ)",
+            "u": "https://road.cc/news/cycling-live-blog-18-december-2026",
+            "d": "2026-12-18"
+          },
+          {
+            "t": "Velo(Outside)",
+            "u": "https://velo.outsideonline.com/road/road-racing/dont-have-trauma-del-toro-giro-return/",
+            "d": "2026-11-07"
+          },
+          {
+            "t": "IDL ProCycling",
+            "u": "https://www.idlprocycling.com/cycling/isaac-del-toro-2027-program-uae-try-to-balance-the-ambitions-of-tadej-pogacar-del-toro-and-their-big-goal",
+            "d": "2026-11-21"
+          }
+        ],
+        "status": "曖昧＝UAE未公式確定。デル・トロのジロ主将・ポガチャルのツール本命はメディアデー発言に基づく媒体報。"
+      },
+      {
+        "id": "20261219-cx-japan-oda-5peat",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn-img.cyclesports.jp/wp-content/uploads/2026/12/IMG_3554-1.jpg",
+        "headline": "【レース・人間ドラマ／国内・12/13】織田聖が泥の亘理を制し全日本CX“5連覇”＝史上3人目——女子は渡部春雅が5年ぶり2度目の日本一",
+        "layer1": "12/13、宮城・亘理での第32回全日本選手権シクロクロス男子エリートで織田聖(弱虫ペダル)が優勝し、男子エリート史上3人目の『5連覇』。女子エリートは渡部春雅(Liv Racing Japan)が2021年以来2度目の全日本タイトルを獲得した。",
+        "layer2": "盤石ではなかったのが物語——前週の宇都宮では織田が副島達海(TRK Works)に敗れており、今大会は重い泥のコンディションで中盤から独走して“雪辱”。2位にはU23から飛び級参戦の野嵜然新(明治大)が＋28秒、3位に柚木伸元(Shimano Racing)＋30秒と若手が肉薄した。女子は渡部が2周目に前回王者・石田唯(TRK Works)を逆転。海外のアントワープ開幕と同じ週末に、国内CXも最高潮——“冬＝CX”を記事/ショートにする好機。",
+        "sources": [
+          {
+            "t": "サイクルスポーツ",
+            "u": "https://www.cyclesports.jp/news/race/174276/",
+            "d": "2026-12-13"
+          },
+          {
+            "t": "シクロワイアード(詳報)",
+            "u": "https://www.cyclowired.jp/news/node/394130",
+            "d": "2026-12-13"
+          },
+          {
+            "t": "Yahoo!ニュース(FUNQ)",
+            "u": "https://news.yahoo.co.jp/articles/275bce62a859e25718055e9ed9335c6a5bd45a1d",
+            "d": "2026-12-13"
+          }
+        ],
+        "status": "確定＝順位・タイムはサイクルスポーツ／シクロワイアードの大会詳報に基づく。"
+      },
+      {
+        "id": "20261219-ineos-rebuild-tejada",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://domestique-cycling.b-cdn.net/production/Screenshot_20261215_112053_Video-Player.jpg",
+        "headline": "【レース・移籍／続報・12/15】ネットカンパニー・イネオスの“歴史的大改造”が大詰め——テハダ加入は『生体パスポート異常＋暫定停止』で白紙、連鎖でシャハマンがXEFI入りを土壇場撤回",
+        "layer1": "イネオスの2027補強が最終盤に。テハダ(XDSアスタナ)の加入は生体パスポートの異常が検出され暫定資格停止となって白紙に(11/28既報の続報)。その連鎖で、XEFI入り目前だったシャハマンがヴァンデの合宿を2日で離脱し、イネオスのアルテア合宿に合流したと報じられた(12/15)。",
+        "layer2": "『新加入11人・陣容30』の刷新——シャハマンとズッターリンが12月合宿で合流し、ズッターリンが“30人目=最終”とされ、2027新加入は計11人に膨らむ。XEFI代表オイロ『彼を正式発表したことはない』。起点はテハダ白紙というドミノだ。エガン・ベルナル(3年契約延長)も合宿入りし、ジロ主将候補を含む“作り直し”が進む。※シャハマン／ズッターリンはチーム未公式。",
+        "sources": [
+          {
+            "t": "Domestique Cycling",
+            "u": "https://www.domestiquecycling.com/en/news/schachmann-and-sutterlin-complete-netcompany-ineos-roster-for-2027/",
+            "d": "2026-12-15"
+          }
+        ],
+        "status": "確定＝テハダの加入白紙・暫定停止は報道。曖昧＝シャハマン／ズッターリンの加入はチーム未公式。"
+      },
+      {
+        "id": "20261219-shimano-13s-yearend",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://thetriathlete.co.uk/wp-content/uploads/2026/08/post-3694-featured.jpg",
+        "headline": "【パーツ・機材最前線／年末の現在地・12/14更新】“シマノ13速デュラエース”は年の瀬も正式発表なし——登場は2027前半か、カンパは既に13速を出荷済みで独走",
+        "layer1": "12/13〜14時点で、シマノは13速デュラエースを公式発表していない。名称・価格・発売日いずれも未確定で、プロトはブエルタ(8月)・世界選(9月, MvdP)で目撃、流出番号はST-R9370／FC-R9300-P。登場は『2027前半』が有力視される。",
+        "layer2": "13速戦争の現在地——カンパニョーロは既にスーパーレコード13(2×13ワイヤレス)＆下位のレコード13を出荷済みで独走、SRAMはロードが12速据え置き(13速はグラベルRed XPLRのみ)。シマノは『半ワイヤレス継続』の観測。注意点は“ホイール側”で、うちが扱う中華カーボン(8LIEN／CRW等)の多くは12速フリーハブ=本当に13速が来ればフリーハブ/スポーク本数の互換が次の論点に。現時点はすべてリーク段階で、確定情報はゼロ。",
+        "sources": [
+          {
+            "t": "The Triathlete(UK)",
+            "u": "https://thetriathlete.co.uk/equipment/shimano-dura-ace-r9300-13-speed-groupset-everything-we-know/",
+            "d": "2026-12-14"
+          },
+          {
+            "t": "Cyclingweekly(カンパ13速)",
+            "u": "https://www.cyclingweekly.com/products/campagnolos-super-record-is-now-13-speed",
+            "d": "2025-06-10"
+          }
+        ],
+        "status": "※全て目撃・リーク段階。シマノ公式発表はなく未確定。"
+      },
+      {
+        "id": "20261219-rapha-no-ceo",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://escapecollective.com/content/images/2026/12/rapha-66.jpeg",
+        "headline": "【経営メモ・市場／ブランド統治の空白・続報12/8】ラファ“実質CEO不在”——再建を主導するのはウォルトン家オーナーの友人『車＆トラクター販売業者』、約75人削減が進行",
+        "layer1": "ラファ続報。9月のフラン・ミラー退任以降CEO不在のまま、再建を実際に動かしているのは社員でも取締役でもない人物——ウォルトン家オーナーの友人で、アーカンソーの『車・トラクター販売業者』デヴィッド・スローンだと関係者が証言。約75人の削減が進む。",
+        "layer2": "数字で見る苦境——英本社(約145人)を半減、クラブハウスは年末のコペンハーゲン(12/30・開店10年)とメルボルンで2026年計7店閉鎖(1月マンチェスター、3月ボルダー/シカゴ/マイアミ/シアトル)。親会社カルペーニャは売上£88.5m(前年£96.2m)、税引後損失£25.3m(前年£15.6m)に悪化、10月に£15mの増資。高級アパレルすら“固定費と在庫”で沈む——中価格帯で戦ううちへの示唆は「身軽さと在庫回転」。※12/12既報『リセット』の続報＝“統治の空白”という新事実。",
+        "sources": [
+          {
+            "t": "Escape Collective",
+            "u": "https://escapecollective.com/rapha-has-no-ceo-meet-the-car-and-tractor-dealer-running-it-anyway/",
+            "d": "2026-12-08"
+          },
+          {
+            "t": "Velora Cycling",
+            "u": "https://veloracycling.com/news/rapha-copenhagen-clubhouse-closure",
+            "d": "2026-12-02"
+          }
+        ],
+        "status": "確定＝財務/閉店は報道。曖昧＝スローンの役割は現・元社員の証言ベース(本人は取締役・社員に非掲載)。"
+      },
+      {
+        "id": "20261219-mechanic-shortage",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/049bfbab-1534-41ac-9377-8960ec146e4a/596426b0-601b-4a3e-8d63-6c97eccd0b76/thumbnails/8f411048-f170-4cb5-b47c-b774a13fcba0.jpg?appId=32337f2f-7841-4ef6-a233-d1f001580530&platform=WEB&w=1200",
+        "headline": "【経営メモ・市場／“整備で稼ぐ”時代・年末総括】欧州は『メカニック不足』が2026の大ニュースに——電動化＆フル内装で整備の手間が跳ね上がる",
+        "layer1": "2026年を振り返った海外メディアが、『欧州は整備士が足りない』を年間“7大テック”の一つに挙げた。電動変速とフル内装ケーブルの普及で、整備の難度・作業時間・専用工具の要求が上がり、腕のあるメカニックが慢性的に不足している。",
+        "layer2": "日本の小規模店にも効く補助線——内装化は“工賃・作業時間・工具投資”を押し上げ、『売って終わり』より『整備で囲い込む/稼ぐ』比重が増す構造変化。中華カーボン完成車を売るうちは、初期不良・保証対応と合わせて『組付け/メンテ品質の可視化』を打ち出せれば、価格勝負に巻き込まれない差別化になる。※年末総括記事ベースの業界トレンドで、国内の個別統計は要裏取り。",
+        "sources": [
+          {
+            "t": "BikeRadar(2026年テック総括)",
+            "u": "https://www.bikeradar.com/features/tech/the-biggest-tech-stories-of-2026",
+            "d": "2026-12"
+          }
+        ],
+        "status": "※年間総括記事に基づく業界トレンド。国内の数値・影響度は要裏取り。"
+      },
+      {
+        "id": "20261219-commonwealth-2030-cycling-out",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/KJLcyPqXek6TQim4M2qWSf-2000-80.jpg",
+        "headline": "【トレンド・競技政治／12/16】コモンウェルスゲームズ2030(インド)の暫定競技から“サイクリングが除外”——トラックすら『ホッケー・ラグビー・クリケットと1枠争い』",
+        "layer1": "2030年コモンウェルスゲームズ(インド・アフマダーバード)の暫定プログラムからサイクリングが外れ、『2030は自転車なし』の公算が強まった(12/16発表)。陸上・水泳・ボクシング・レスリング等は確定した一方、自転車は未確定。",
+        "layer2": "トラックすら安泰でない——トラック自転車はホッケー・ラグビー7人制・T20クリケットと“1枠”を争う立場で、団体競技優先が見込まれる。グラスゴー2026で既にロード/MTBは落ち(トラックのみ実施)、規則変更で主催の裁量が拡大した結果だ。ウェールズ連盟は『落胆』、ローラ・ケニーは控えめな反応。最終競技の確定は2027年=まだ覆る余地はあるが、英連邦の“育成の場”が細れば英国シーンの裾野にも波及する。",
+        "sources": [
+          {
+            "t": "road.cc(ライブブログ)",
+            "u": "https://road.cc/news/cycling-live-blog-17-december-2026",
+            "d": "2026-12-17"
+          },
+          {
+            "t": "BBC Sport経由(ua.news)",
+            "u": "https://ua.news/en/dovkolo-svitu/velosport-ne-vkliuchili-do-pochatkovoyi-programi-igor-spivdruzhnosti-2030-bbc-sport",
+            "d": "2026-12-16"
+          }
+        ],
+        "status": "※暫定決定。最終競技は2027年に確定予定で、覆る可能性あり。"
+      },
+      {
+        "id": "20261219-cycle-lane-priority-limerick",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/2026/12/Car-driver-pulls-out-in-front-of-cyclist-on-Limerick-cycle-lane-3.png",
+        "headline": "【初中級・自己防衛／昨日12/18拡散】『優先権があっても安全じゃない』——保護式レーンの“優先”区間に車が突っ込み、ライダーが急ハンドルで回避",
+        "layer1": "アイルランド・リムリックで、保護された双方向自転車レーンの“優先”横断区間に車が出てきて、ライダーが急ハンドルで衝突を避ける動画が拡散(12/18)。投稿者は『車側に一時停止標識、自転車側は優先だった』とし、見出しは「優先権とやらは何だったんだ」。",
+        "layer2": "ルール上の“優先”と身の安全は別物——交差・合流部では相手が止まる前提で走らない。①交差点・レーンの出入口は“アイコンタクトが取れるまで減速”②右(日本は左)から出てくる車のノーズを最優先で見る③保護レーンほど出入口・横断部が死角になりやすい。日本も青切符で“自転車の立場”が問われる今、ルールの正しさを主張する前に、まず自分が生き残る動きを。",
+        "sources": [
+          {
+            "t": "road.cc(ライブブログ)",
+            "u": "https://road.cc/news/cycling-live-blog-18-december-2026",
+            "d": "2026-12-18"
+          }
+        ],
+        "status": "※ドライブレコーダー系の動画で当事者間の説明が食い違い=過失の確定ではない。教訓として扱う。"
+      },
+      {
+        "id": "20261219-winter-tubeless-pitfalls",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/2021/11/2021-continental-gp5000s-tr-fitted-main0.jpg",
+        "headline": "【初中級・冬の機材運用／この週末の寒波に】冬こそ要注意、チューブレスの“落とし穴”3点——シーラント固着・ビードが上がらない・低圧の入れすぎ",
+        "layer1": "低圧でグリップが出てパンクを自己修復——と良いことづくめに見えるチューブレスだが、冬は“運用”でつまずきやすい。寒さでシーラントが乾いて量が減る、ビードが上がりにくい、といった季節特有の落とし穴がある。CX本番＆寒波の週末、点検の好機。",
+        "layer2": "冬の3点——①シーラントは寒さで乾き・固着しやすい→2〜3か月で残量を点検・補充(ホイールを振って“シャバシャバ音”で確認)。②寒いとビードが上がらない→タイヤと室内を温め、まずCO2か高圧ポンプで一発。③低圧の入れすぎ注意→太タイヤ(いまは28mm前後が標準、フレーム/フォークに最低5mmクリアランス)でも、冷えた濡れ路でグリップ重視に振りすぎるとリム打ち/ビード外れ(バープ)のリスク。中華カーボン×チューブレスの相談が増える季節=“保証はうちが持つ”の見せ場。",
+        "sources": [
+          {
+            "t": "road.cc(GP5000 S TRレビュー)",
+            "u": "https://road.cc/content/review/continental-grand-prix-5000-s-tr-tyre",
+            "d": "2021-11"
+          },
+          {
+            "t": "Trek(タイヤ空気圧ガイド)",
+            "u": "https://www.trekbikes.com/jp/ja_JP/blog/proper-air-pressure/",
+            "d": "2026"
+          }
+        ],
+        "status": "初中級向けの普遍ネタ(冬の運用知識)。きっかけはCX本番＆週末の寒波。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、11本。昨日12/17はチーム合宿＝メディアデー発の“2027の設計図”が一気に出た日でした。🔥はリドル・トレックの逸材アルバレスが『撮影会』で意識を失う落車——走行中ではなく“新ジャージの集合写真”での事故が刺さります。レースはTDFファム2028が北仏グラン・デパール＝『ルーベの石畳』入り、SDワークスがウィーベス失格でついにCAS提訴へ、クス『勝ちを争いたい』と移籍市場。経営はピクニックPostNLの“決算書”を解剖、そして旧トタル＝XEFIが24人に。なおホイールと初中級は今日は新鮮なネタが無く、無理に古ネタで埋めず見送りました。",
     "cards": [
