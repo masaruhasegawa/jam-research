@@ -1,5 +1,240 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-20",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、11本。アントワープのMvdP対WvA『今季初対決』の決着を筆頭に、ジャイアント米輸入差止の解除、青切符“半年”の実像、基板不足でDi2が納期未定——昨日・今日の新鮮どころを厳選しました。",
+    "cards": [
+      {
+        "id": "20261220-cx-antwerp-mvdp-wva-result",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/X2Epe4ML9Udk55W3aC3BvA-2000-80.jpg",
+        "headline": "【🔥今日の一本・レース／今季初対決の決着・昨日12/19】ファンデルプールがアントワープで独り旅——1分37秒差の圧勝、ファンアールトは5列目＋序盤落車から驚異の3位『期待以上だ』",
+        "layer1": "12/19のCX世界杯アントワープ、注目のMvdP対WvA『今季初対決』は、ファンデルプールが単独で1分37秒差の圧勝、2位は僚友デルグロッソ。復帰初戦のファンアールトは5列目スタート＋序盤落車で一時25番手まで沈みながら3位まで追い上げた。",
+        "layer2": "ファンアールトは『ものすごく苦しんだが、自力でレースに戻れた』『表彰台は期待以上』と。最終周ではファントゥーレンハウトに前を塞がれ2位は逃した。ファンデルプールのアントワープ制覇は通算9度目（昨季が8度目）で、CX連勝は25とも伝えられる（連勝数は媒体により差があり、※要継続確認）。次戦はコクサイデ。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/beyond-my-expectations-wout-van-aert-takes-third-on-cyclo-cross-return-at-antwerp-world-cup/",
+            "d": "2026-12-19"
+          },
+          {
+            "t": "Cycling Up To Date",
+            "u": "https://cyclinguptodate.com/cyclocross/maybe-i-made-a-few-too-many-mistakes-mathieu-van-der-poel-self-critical-despite-dominant-cyclocross-return-in-antwerp",
+            "d": "2026-12-19"
+          }
+        ],
+        "status": "確定＝順位とタイム差（Cyclingnews）/曖昧＝連勝数は媒体差（※要継続確認）"
+      },
+      {
+        "id": "20261220-riberolle-arrhythmia",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/kpPAf8VHYsM7yLj2YUkS3o-2000-80.jpg",
+        "headline": "【レース・人間ドラマ／女子CX・昨日12/19】ベルギー女王リベロールが『心室性の不整脈』で再び離脱——10月に手術→復帰も12/6にまた動悸、カテーテルアブレーションも検討",
+        "layer1": "ベルギーCX王者マリオン・ノルベル・リベロール（27・Crelan-Corendon）が、心臓の不整脈で再び戦列を離れる。チームが発表した。",
+        "layer2": "10月に診断→手術でいったん中断し、復帰後ロケレンで8位まで戻していたが、12/6ルダーフォールデ（9位）で再び動悸。精密検査で『心室由来の不整脈』と判明し、電気生理学的検査、必要ならカテーテルアブレーションを予定。チームは『いまは医療的な経過観察が最優先』とする。ベルギー選手権3連覇への影響は不明。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/belgian-cyclo-cross-champion-marion-norbert-riberolle-sidelined-again-with-cardiac-arrhythmia/",
+            "d": "2026-12-19"
+          }
+        ],
+        "status": "確定＝診断と治療方針（チーム発表）/曖昧＝復帰時期は未定"
+      },
+      {
+        "id": "20261220-kung-fire-out",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/yk6MqxGvXsEh4Wfq4mw4rm-2100-80.jpg",
+        "headline": "【レース・人間ドラマ／昨日12/18】キュング『この火は消えてしまった気がする』——2026クラシックの大怪我のあと、一度は『競技をやめること』を考えたと告白",
+        "layer1": "スイスのTT強豪ステファン・キュングが、2026年春のクラシックで負った大怪我のあと『この競技をやめることを考えた』と明かした。",
+        "layer2": "本人の言葉は『火が消えてしまった感覚』。速さや戦績より、まず心の立て直しが語りの中心になっている点が重い。※具体的な2027年のレースプログラムは本記事では未確定。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/training-camps/this-fire-feels-like-its-gone-out-stefan-kung-reveals-he-thought-about-leaving-the-sport-after-his-devastating-injury-during-the-2026-classics/",
+            "d": "2026-12-18"
+          }
+        ],
+        "status": "確定＝本人の告白/曖昧＝2027体制は未定"
+      },
+      {
+        "id": "20261220-powless-comeback",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/qNQeteAuBJ5VMQBW8vACQX-2100-80.jpg",
+        "headline": "【レース・人間ドラマ／昨日12/18】パウレス『怪我はもう過去、脚はある——あとはやるだけ』——2026を棒に振ったEFの顔が2027カムバックへ",
+        "layer1": "EFエデュケーションのニールソン・パウレスが、負傷で沈んだ2026シーズンを越えて2027年の復活を誓った。",
+        "layer2": "『脚はそこにある、あとはやり切るだけ』と前向き。クラシックとグランツールでの再起が焦点になる。※具体的な初戦や目標レースは本記事では明言されていない。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/the-injury-is-behind-me-my-legs-are-there-i-just-need-to-do-the-thing-now-neilson-powless-aiming-for-2027-comeback/",
+            "d": "2026-12-18"
+          }
+        ],
+        "status": "確定＝本人コメント/曖昧＝レースプログラムは未発表"
+      },
+      {
+        "id": "20261220-giant-wro-lifted",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/uENzEDqj5cUoM3ZVUoHY2c-1000-80.jpg",
+        "headline": "【経営メモ・市場／業界の転機・12/16解除】米国がジャイアント台湾製の『輸入差止命令（強制労働疑い）』を15か月ぶりに解除——北米供給が正常化へ",
+        "layer1": "米CBPが、2025年9月にジャイアントの台湾製完成車・部品へ出していた輸入差止命令（WRO）を12/16付で解除。ハイエンドのロード/グラベル/MTBの北米供給が復活する。",
+        "layer2": "差止の根拠は台湾工場の労働慣行に関する『強制労働の指標』（弱い立場の悪用・過剰残業・賃金天引きなど）。この間ジャイアントはベトナム工場で米国向けを継続していた。CBPは台湾の自転車工場全体の是正も促したとされる。日本への直接の供給影響は小さいが、世界最大手の生産・価格が安定することは、国内の値付けや型落ち相場にも効いてくる。",
+        "sources": [
+          {
+            "t": "Escape Collective",
+            "u": "https://escapecollective.com/us-customs-lifts-import-ban-on-giant/",
+            "d": "2026-12-17"
+          },
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/news/usas-giant-import-ban-lifted-as-taiwans-bike-industry-undergoes-reform",
+            "d": "2026-12-17"
+          },
+          {
+            "t": "Bicycle Retailer",
+            "u": "https://bicycleretailer.com/international/2026/12/16/us-lifts-import-restrictions-giant-group",
+            "d": "2026-12-16"
+          }
+        ],
+        "status": "確定＝解除日・経緯/曖昧＝米市場での在庫回復ペースは今後"
+      },
+      {
+        "id": "20261220-aokippu-6months",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://autos-pctr.c.yimg.jp/dzF9o7ZTfctyx6yoKaI790Nk5GmrQv6w1hGpCL3eqdZTthnyeEyWWHbea6wxHkQOgWCGRvuMFduON-ON3PysfQccSao2x5hwE0eyKCaK7SVigsLN05ecyhadSUKfLD7-pcFw5HdhKh0tfInUgJt90Re6QgcvrDKBM1TuEIVRyGA=",
+        "headline": "【経営メモ・市場／国内・Xでも議論・12/18総括】自転車『青切符』導入半年——4〜9月で15,919件、違反トップは『ながら運転』43%、“詐欺”とクルマの追い越し新ルールも話題",
+        "layer1": "2026/4に始まった自転車の交通反則通告制度（青切符・16歳以上・113項目・反則金3,000〜12,000円）。4〜9月の交付は全国15,919件と、年末の総括記事が報じた。",
+        "layer2": "内訳は『ながら運転』43%、一時不停止35%、信号無視9%。同期間の自転車事故は前年比9.1%減。一方で『青切符と称し現場で現金を要求する詐欺』が横行（正規は現場で現金徴収しない）。さらに9/1から生活道路の法定速度が60→30km/hへ、クルマが自転車を追い越す際は約1m空けるか20〜30km/hへ減速（違反は反則金7,000円・2点）——このクルマ側の新ルールがXでも議論に。右側通行は反則金5,000円。下りで速度が出やすいロードは速度超過に注意。",
+        "sources": [
+          {
+            "t": "バイクのニュース／carview!",
+            "u": "https://carview.yahoo.co.jp/news/detail/440779cf8d6a61aec8f642bdd9191448e0621930",
+            "d": "2026-12-18"
+          }
+        ],
+        "status": "確定＝交付件数・内訳・新ルール（記事準拠）/曖昧＝Xの反応は入口、数値は記事準拠"
+      },
+      {
+        "id": "20261220-picnic-cas-deadline",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/bervSxb4pveV3x4ruLEXzK-2500-80.jpg",
+        "headline": "【経営メモ・市場／チーム存続・昨日12/18】ピクニックPostNL、『即提訴』と言ったCASへの不服申立てがまだ——ProTeam登録の5日枠（12/16）も通過し宙づりに",
+        "layer1": "2027WorldTourライセンスを却下されたピクニックPostNLが『直ちにCAS提訴』と表明していたが、12/18時点でCASは『まだ申立てを受理していない』と回答した。",
+        "layer2": "UCIのProTeam登録の5日枠は12/16で閉じ、申請の有無は不明。CAS申立ては却下発表（12/11）から21日以内＝おおむね1/1まで。仮にProTeam登録が無ければ、多くのWTレースへの出場も難しくなる。選手の契約破棄や活動停止は今のところ無く、合宿は通常どおり。過去のカチューシャ（2012）は約2か月で復権した例もある。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/picnic-postnl-yet-to-file-appeal-with-cas-as-proteam-registration-deadline-passes/",
+            "d": "2026-12-18"
+          }
+        ],
+        "status": "確定＝CAS未受理・各期限/曖昧＝ProTeam申請の有無、最終結末"
+      },
+      {
+        "id": "20261220-totalenergies-fdj-kit",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/boEazXedxGF4uf428jgaBi-2560-80.jpg",
+        "headline": "【トレンド・新キット／昨日12/19】女子『トタルエナジー・FDJユナイテッド』2027キット発表——伝統の青を白が置き換え、トタルが男子を離れ女子の冠スポンサーへ",
+        "layer1": "旧FDJユナイテッド・スエズの女子チームが、2027年は『トタルエナジー・FDJユナイテッド』に。新キットを12/19、ポワティエのファンイベントで公開した。",
+        "layer2": "ベースは白で、伝統のFDJブルーを刷新。Gobikのジャージにトタルエナジーのレインボーロゴ、ビブはネイビー。ツアー・ダウンアンダーでお披露目予定。トタルは男子チーム（＝別報でXEFIへ改称）の冠を離れ、女子のスエズに代わる冠スポンサーへ移った形だ。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/totalenergies-fdj-united-reveal-fresh-kit-design-for-2027-as-white-replaces-traditional-blue/",
+            "d": "2026-12-19"
+          }
+        ],
+        "status": "確定＝新名称・キット・発表日/曖昧＝バイクサプライヤーは本記事で未記載"
+      },
+      {
+        "id": "20261220-vingegaard-gym",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/dPzFKcq2bLTDSF3Fcwf2iD-2100-80.jpg",
+        "headline": "【トレンド・トレーニング／昨日12/18】ヴィンゲゴー、プロで初めて『筋トレ』を本格導入——『これが自転車界の未来』、ジムでポガチャルとの差を詰められるか",
+        "layer1": "ヨナス・ヴィンゲゴーが、プロ入り後はじめてウェイトトレーニングを本格的に取り入れたと公言。『これが今後の自転車界の未来になる』と語った。",
+        "layer2": "狙いはポガチャルとの“最後のひと押し”の差を埋めること。登坂屋まで筋力強化へ向かう潮流はホビーにも波及しうる（＝乗れない冬こそジムは理にかなう）。※具体的なメニューや数値は本記事では非公開。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/training-camps/thats-going-to-be-the-future-in-cycling-jonas-vingegaard-is-strength-training-for-the-first-time-as-a-pro-but-can-the-gym-close-the-gap-to-tadej-pogacar/",
+            "d": "2026-12-18"
+          }
+        ],
+        "status": "確定＝本人が筋トレ導入を公言/曖昧＝効果と具体メニューは今後"
+      },
+      {
+        "id": "20261220-pcb-shortage-di2",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://bicycleretailer.com/sites/default/files/images/article/p5pb30489841.jpg",
+        "headline": "【パーツ・機材／供給の警告灯・12/9時点】世界的な『基板（PCB）不足』が自転車に波及——Di2の納期が“未定（TBD）”に、ケーブル式（105/GRX機械式）は無傷",
+        "layer1": "シマノが一部のDi2電動変速・Eバイク製品で、ブランドへの納期提示を停止した（プリント基板＝PCBの不足）。影響は一部製品で、全ラインではないとする。",
+        "layer2": "原因はAIデータセンター需要などで電子部品が逼迫との見方（シマノ自身は原因を明言せず）。Di2は変速機・シフター・バッテリーに複数の基板を使い、1枚欠けると供給全体が止まる。一方、機械式（シマノ105/GRX機械・スラム機械式）は基板ゼロ＝影響なし。初めての1台や予備機なら『いまは機械式＋中華カーボン』が、納期と故障の両面で堅実な選択になりうる。解消時期は2027年以降との声もあり（※要継続確認）。",
+        "sources": [
+          {
+            "t": "Bicycle Retailer",
+            "u": "https://bicycleretailer.com/industry-news/2026/12/09/most-industry-brands-not-overly-concerned-about-printed-circuit-board",
+            "d": "2026-12-09"
+          },
+          {
+            "t": "Escape Collective",
+            "u": "https://escapecollective.com/the-global-circuit-board-shortage-has-reached-the-bike-industry/",
+            "d": "2026-11-19"
+          }
+        ],
+        "status": "確定＝納期停止・機械式は対象外/曖昧＝解消時期（※要継続確認）"
+      },
+      {
+        "id": "20261220-uci-speakup-criticism",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/eiWqMUYaVqYzFKH5fszoXT-2500-80.jpg",
+        "headline": "【トレンド・競技統治／昨日12/18】UCIの内部通報制度『SpeakUp』に当事者が異議——元英MTB王者ショート『被害者保護が不十分』、処分の実効性を問う",
+        "layer1": "UCIの通報制度『SpeakUp』について、元英国MTB王者イスラ・ショートが自身のSubstackで『不十分で、選手の保護を十分に優先していない』と公に批判した。",
+        "layer2": "指摘は、支援先の案内が無く独力で始めざるを得なかった／記録の改変や連絡の長い空白／相手側の証言を見られない非対称／処分（安全講習の義務付け）を受けた相手が findings の12日後に大会で選手に帯同したのに主催者は把握していなかった、など“処分の実効性”の穴。手続きは2025/7開始で解決まで1年超。UCIは取材に無回答で、Cyclists’ Allianceも公開書簡で改善を要求。※性的加害の主張は委員会で認定されず、無資格マッサージ等の違反のみ認定（相手側は『悪意ではなく認識不足』と反論）。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/safety/uci-ethics-commission-speakup-process-fails-to-prioritise-the-protection-of-its-riders-fully-says-mountain-biker/",
+            "d": "2026-12-18"
+          }
+        ],
+        "status": "確定＝本人の批判点・委員会の認定範囲（記事準拠）/曖昧＝UCIの対応は未回答"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、9本。昨日のメディアデー発のUAE2027構想から、宮城・亘理の全日本CX、ラファ続報まで、ここ数日の“未出し”を厳選しました。",
     "cards": [
