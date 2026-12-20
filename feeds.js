@@ -1,5 +1,240 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-21",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、11本。昨日12/20はCX世界杯コクサイデ＆ポガチャルの“警察事件”、そして欧米ブランドの大リストラまで——年末も現場は動いています。",
+    "cards": [
+      {
+        "id": "20261221-koksijde-mvdp-vva",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/XoS6EE5du6aWAfiL3uYVa8.jpg",
+        "headline": "【🔥今日の一本・レース／CX世界杯第5戦・昨日12/20】ファンデルプールが砂のコクサイデも独走——ファンアールトは『5列目スタート』から追い上げ2位、2日連続の表彰台",
+        "layer1": "UCIシクロクロス世界杯第5戦コクサイデ(ベルギー・名物の砂丘コース)。ファンデルプールが『1時間1分12秒』で優勝、ファンアールトが『49秒差』で2位、地元ワイセウレが3位(＋1分03秒)。前日アントワープに続き、今季初対決は連続でMvdPに軍配。",
+        "layer2": "注目はVvA。昨季モルでの落車→足首手術でランキングポイントを失い、両日とも『5列目』からのスタートだった。コクサイデでも初周に19秒の遅れを喫したが、最終周でデルグロッソとワイセウレを抜いて2位をもぎ取った。本人は『去年と比べればマシなスタート。でも悪いスタートを言い訳にせず、レースそのもので速くなるのが次のステップ』。この2位で世界杯総合13位に浮上＝12/26ガヴェレは2列目スタートを得た。",
+        "sources": [
+          {
+            "t": "Cyclingnews（VvA『次のステップ』）",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/thats-the-next-step-wout-van-aert-targets-better-start-position-after-battling-from-fifth-row-to-two-world-cup-podiums/",
+            "d": "2026-12-20"
+          },
+          {
+            "t": "Escape Collective（Daily News）",
+            "u": "https://escapecollective.com/dailynews/",
+            "d": "2026-12-20"
+          }
+        ],
+        "status": "確定＝順位・タイム・コメントはCyclingnews/Escape Collective。"
+      },
+      {
+        "id": "20261221-casasola-wc",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/boC2eaPr5eLHoc7M2VCS88.jpg",
+        "headline": "【レース・人間ドラマ／女子CX・昨日12/20】伊カサソラがコクサイデも制して『4連勝』＆世界杯首位——イタリア女子のW杯勝利は11年ぶり、昨冬は呼吸器疾患でクリスマスを棒に",
+        "layer1": "クレラン・コレンドンのサラ・カサソラ(27)がコクサイデで41秒差の独走勝利。タボール→グラスゴー→アントワープ→コクサイデと『4連勝』で世界杯総合首位に立った。元世界王者ブラントは今季未勝利のまま3位。",
+        "layer2": "カサソラはイタリア王者2回だが、これまでの27勝のうち25勝はベルギー外＝『大舞台』ではまだ勝てていなかった。昨冬は呼吸器疾患でクリスマス期を全休、世界選手権もDNF。本人は『一度ならまぐれでも、何度もはまぐれじゃない』。イタリア女子の世界杯優勝は2015年エバ・レヒナー以来11年ぶりで、この週末の2勝だけでレヒナーの通算勝利数(2勝)を超えた。",
+        "sources": [
+          {
+            "t": "Cyclingnews（Casasola特集）",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/once-might-be-a-fluke-but-more-than-once-cannot-be-sara-casasola-emerges-as-world-cup-force/",
+            "d": "2026-12-20"
+          }
+        ],
+        "status": "確定＝順位・記録・コメントはCyclingnews。"
+      },
+      {
+        "id": "20261221-dewulf-crash",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/aZG34sFChpA9cHuP3zbnUE.jpg",
+        "headline": "【レース・人間ドラマ／昨日12/20】デカトロンのデウルフが『スクーターと正面衝突』で多発骨折——左手首・手根骨・右親指靭帯・顎・眼の裂傷、『約1週間で2度目』の事故",
+        "layer1": "デカトロンCMA CGMのスタン・デウルフが、スペイン・デニア近郊の練習中にスクーターと正面衝突。左手首の複雑骨折＋手根骨骨折＋右親指の靭帯断裂、顎の骨折、眼付近の大きな裂傷で、アリカンテで緊急手術を受けた。",
+        "layer2": "ベルギーへ搬送後、左手首(プレート固定)と右親指を再手術。Het Nieuwsblad報道で『10週間は乗れない』とされるが、チームは正式な復帰時期を出していない。実はこれが『約1週間で2度目』——以前にも仏レザルク近郊で車にはねられ肘を骨折していた。2027年春のロット・インターマルシェでのクラシック起用計画は不透明に。",
+        "sources": [
+          {
+            "t": "Cyclingnews（Het Nieuwsblad経由）",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/stan-dewulf-sustained-multiple-fractures-and-ligament-tear-in-training-crash/",
+            "d": "2026-12-20"
+          }
+        ],
+        "status": "確定＝負傷内容・手術はCyclingnews。復帰時期＝曖昧(チーム未発表)。"
+      },
+      {
+        "id": "20261221-lidltrek-gt2027",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/46rNxhgDabfDfKxisFWt28.png",
+        "headline": "【レース・2027の設計図／12/15発表】リドル・トレックが『GTリーダー分散』——ジロはスキェルモーセ＆ガル、ツールはアユソ＆ギー=ウェスト、ペデルセンはミラン援護とクラシック本命",
+        "layer1": "リドル・トレックがスペインでのメディアデーで2027年グランツール構想を発表。ジロ＝スキェルモーセ＆ガル、ツールGC＝アユソとデレク・ギー=ウェスト、ブエルタ＝ガル＆アユソ(予定)。看板が多すぎる陣容を『直接対決を避けるため』レースごとに分散する。",
+        "layer2": "ペデルセンはツールではスプリンターのミラン援護に回りつつ難関ステージで好機をうかがい、クラシックでは初モニュメントを狙う本命、ネットカンパニー・イネオスから移籍のガナが援護役に。監督ニアマンは『スキェリーとガルがジロへ、そこは2枚看板だ』。シュレク(GM)は『全員が決定に満足はしない。でも、それは受け入れる』。ツールは既にアユソ、ギー=ウェスト、ペデルセン、ミラン、ガナ、シモンズの6名が有力。",
+        "sources": [
+          {
+            "t": "Cyclingnews（Lidl-Trek 2027構想）",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/lidl-trek-reveal-grand-tour-leadership-plans-for-2027-in-attempt-to-balance-ambitions-of-pedersen-ayuso-gall-and-more/",
+            "d": "2026-12-15"
+          }
+        ],
+        "status": "確定＝ジロ/クラシックの配置はチーム発表。ツール/ブエルタの一部＝曖昧(未確定・予定)。"
+      },
+      {
+        "id": "20261221-pogacar-police-strava",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/j2ky76fHfgBMxUG3snT8jF.jpg",
+        "headline": "【トレンド・Xで拡散／昨日12/20】ポガチャル、コル・デ・ラテスで『新ストラバ記録11分53秒』→直後に警察に止められる——『最後のコーナーで、止められたよ』",
+        "layer1": "ポガチャルが冬の練習(260km・獲得4,000m級)でコル・デ・ラテス(5.5km/6.4%)を『11分53秒・平均32.5km/h』で駆け上がり、自身の2025年記録を4秒更新。だが登頂直後、グアルディア・シビルの交通警察に止められた。同行のデル・トロは7秒遅れ。",
+        "layer2": "Xや各メディアで拡散中の“入口”情報。裏取りすると——Ciclismo a Fondo報道では『終盤のコーナーで30km/h制限超過』が理由とされるが、公式な理由・反則の有無は不明。複数メディアは『随伴のUAEチームカーが追い越し時に近づきすぎた』可能性を指摘している(スペインは市街地外で追い越し時1.5m以上が義務)。本人は動画で『最後のコーナーで止められた』と苦笑い。確定は記録更新、停止の正式理由は曖昧。",
+        "sources": [
+          {
+            "t": "Cyclingnews（警察に止められる）",
+            "u": "https://www.cyclingnews.com/pro-cycling/tadej-pogacar-stopped-by-police-on-coll-de-rates-after-setting-new-strava-record/",
+            "d": "2026-12-20"
+          },
+          {
+            "t": "Escape Collective（Daily News）",
+            "u": "https://escapecollective.com/dailynews/",
+            "d": "2026-12-20"
+          }
+        ],
+        "status": "確定＝記録更新・警察停止はCyclingnews/Escape Collective。停止の正式理由＝曖昧(※一部報道、要続報)。"
+      },
+      {
+        "id": "20261221-ruegg-msr",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/hiWXknUAUSLDhxKU3nb9tK.jpg",
+        "headline": "【トレンド・女子／昨日12/20】EFの新エース、ノエミ・リュエグが『ミラン・サンレモ優勝が最大の夢』——肩骨折で3か月離脱の“ジェットコースター”2026を越えて",
+        "layer1": "EFエデュケーションのリュエグ(スイス・25)が2027年の目標を語った。ツール・ダウンアンダー連覇、ブエルタ女子の開幕ステージ勝利、ミラン・サンレモ女子は2年連続2位——という2026だったが、ブエルタで肩を骨折し約3か月を棒に振った。ケルボールのSDワークス移籍で、リュエグがEFの筆頭エースに。",
+        "layer2": "本命は『最大の夢』というミラン・サンレモ。ほかにストラーデ・ビアンケ、トロフェオ・ビンダ、アルデンヌ制覇も狙い、クラシック後はジロとツールへ(ブエルタは未定)。英国開催のツール女子の起伏ある序盤にも意欲を見せる。本人は『本当に消耗した一年。でも、失った年では全くない』。",
+        "sources": [
+          {
+            "t": "Cyclingnews（Rüegg 2027展望）",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/after-rollercoaster-of-a-season-in-2026-noemi-ruegg-aiming-at-biggest-dream-of-milan-san-remo-victory-next-year/",
+            "d": "2026-12-20"
+          }
+        ],
+        "status": "確定＝2026実績・2027計画・コメントはCyclingnews。"
+      },
+      {
+        "id": "20261221-pinarello-campagnolo",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/2026/12/2027-Pinarello-Q36.5-Dogma-F-Campagnolo-Super-Record-full-bike-angled-1024x683.jpeg",
+        "headline": "【パーツ・機材勢力図／12/9】ピナレロとカンパが“再結集”——2027年はドグマF＋『スーパーレコード13』、SRAM/Zippを捨てる。カンパが13速でプロ復帰へ",
+        "layer1": "ピナレロQ36.5プロサイクリングが、2027年からバイクはピナレロ、コンポは『カンパニョーロ』に。公開写真のドグマFには『スーパーレコード13(2×13速ワイヤレス)』が組まれ、ホイールはカーボンスポークのPartington。チームは2023年の創設以来使ってきたSRAM/Zippと決別する。",
+        "layer2": "何が刺さるか——カンパは2024年ツールで『70年以上で初めて』供給チームがゼロになっていた。ここにピドコック＆チッコーネ擁するProTeamが加わり、13速でプロ復帰を果たす。カンパは既に13速を“出荷済み”で先行、シマノの13速デュラエースは年の瀬も未発表。次世代は『13速ワイヤレス』が軸になりつつある＝国内の顧客も次の買い替えで必ず気にしてくる論点で、うちの商談の下地にもなる。",
+        "sources": [
+          {
+            "t": "road.cc（Pinarello×Campagnolo 2027）",
+            "u": "https://road.cc/tech-news/italian-brands-reunite-pinarello-and-campagnolo-join-forces-in-the-pro-ranks-for-2027",
+            "d": "2026-12-09"
+          }
+        ],
+        "status": "確定＝提携・機材構成はroad.cc。各社のシーズン中の仕様更新余地＝曖昧。"
+      },
+      {
+        "id": "20261221-exposure-sixpack15",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/NgQL6oEYmHJXrCfnvuUPzd.jpg",
+        "headline": "【パーツ・冬の夜間ライド／12/17評】Exposure『Six Pack 15』——最大6,000ルーメン＆20,000mAh、だが£530と重量411gが悩みどころ",
+        "layer1": "Cyclingnewsが英Exposureのオールインワン前照灯『Six Pack 15』をレビュー。最大6,000ルーメン(Reflex2.0が加速度センサーで障害物接近時に最大出力へ)、通常は約4,240ルーメン。20,000mAh電池で、常用プログラム2なら4,315ルーメンで5〜6時間。IP67・IK09・USB-C・カラー液晶表示。RRPは£530/$575/€599。",
+        "layer2": "先回り——“最大◯◯ルーメン”は常時値ではない点に注意。フル出力(Reflex)の実測は2時間10分、0℃近い冬は公称3時間より2時間寄りに落ちた。常用は低めプログラムで持たせる前提だ。本来はトレイル/オフロードの夜間向け評価で、重さ411gと新バーマウントが落車で曲がった弱点も指摘。公道では“対向車を眩惑しない”減光モードが要るとされ、冬の自衛(被視認・配光)とセットで考えたい一灯。",
+        "sources": [
+          {
+            "t": "Cyclingnews（Exposure Six Pack 15レビュー）",
+            "u": "https://www.cyclingnews.com/cycling-tech-components/exposure-six-pack-15-review/",
+            "d": "2026-12-17"
+          }
+        ],
+        "status": "確定＝出力・価格・実測ランタイムはCyclingnews実測。用途は主にオフロード夜間。"
+      },
+      {
+        "id": "20261221-zara-winter-apparel",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/cvH5rn5udMCt4VJjyjeV3F.jpg",
+        "headline": "【経営メモ・市場／大手の安価ウェア参入・昨日12/19】ZARAが“冬のサイクルウェア(メンズ)”を本格投入——防水ジャケット約2万円・ビブタイツ約2.4万円、PAS NORMAL風ミニマル",
+        "layer1": "ZARAのスポーツ系『Athleticz』がロード/グラベル向けの冬メンズ・テクニカルウェアを投入。防水ウインドブレーカー£99.99、カルビコ生地ジャージ£69.99、ロングビブ£119、ベース£59.99など。伊カルビコ＆Corduraを使い、ジャケットは3層メンブレンで止水3,000mm。",
+        "layer2": "経営目線——ファストファッションの巨人が“安価×ミニマル”で切り込む流れ。記事は『PAS NORMALのMechanism Shell(止水20,000mm・£330)に似た見た目を桁違いに安く』と評しつつ、ZARAは未テスト＝小雨向けと冷静に見る。ZARAは通販で日本のローディーも手が届く＝国内でも“1万円前後の見える安いウェア”が選択肢に入り、ショップの入門ウェア商戦に効いてくる。弱点はメンズ限定である点。",
+        "sources": [
+          {
+            "t": "Cyclingnews（ZARA冬ウェア）",
+            "u": "https://www.cyclingnews.com/cycling-kit-accessories/clothing-shoes/zara-launches-new-mens-only-winter-cycling-apparel-collection-for-road-and-gravel/",
+            "d": "2026-12-19"
+          }
+        ],
+        "status": "確定＝ラインナップ・英国価格はCyclingnews。日本価格・入荷＝要確認(円換算は概算)。"
+      },
+      {
+        "id": "20261221-cannondale-pon-layoffs",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://escapecollective.com/content/images/2026/10/New-Cannondale-SuperSix-Evo5-LAB71--Hi-Mod--Evo--SL-review-Ronan-Mc-Laughlin-Escape-collective-bike-review-16.jpg",
+        "headline": "【経営メモ・市場／大手リストラの連鎖・本日12/21着手】キャノンデール(Pon)が米本社を閉鎖、『143人削減が今日12/21から』開始——欧州工場120人・UK直販化に続く縮小",
+        "layer1": "親会社Ponがキャノンデールの米コネチカット本社(ウィルトン)を閉鎖し、2027年半ばまでに畳む。州への事前通知(WARN)では財務・マーケ・製品・R&D・幹部を含む『143人』が削減対象で、開始は『2026年12月21日(＝今日)』から。機能はオランダの欧州拠点へ移し、同地を新グローバル本社に。北米は半年かけて新販売モデルへ。",
+        "layer2": "経営メモ(市場情報)——これは単発ではない。欧州工場閉鎖で120人、UKは直販化、ファクトリーMTBチーム解散と“半年で連鎖”。他社もキャニオンが最大320人削減、北米最大流通QBPが6年で5度目の削減、ニナーは操業停止、フロッグは管財申請。コロナ特需の反動で大手が一斉縮小＝流通在庫・型落ちが世界であふれ、年末年始の国内でも『新品定価が売りにくい/値崩れ圧力』として効いてくる。仕入れと値付けは“在庫の重さ”を前提に。",
+        "sources": [
+          {
+            "t": "Escape Collective（Cannondale米本社閉鎖）",
+            "u": "https://escapecollective.com/cannondale-will-close-its-us-headquarters/",
+            "d": "2026-10-21"
+          },
+          {
+            "t": "BikeRadar（Canyon 最大320人削減）",
+            "u": "https://www.bikeradar.com/news/canyon-job-losses",
+            "d": "2026-01-20"
+          }
+        ],
+        "status": "※経営メモ(②市場情報)。削減開始日12/21・143人はWARNで確定。報道自体は10月〜継続で、値崩れへの波及は見立て(要観測)。"
+      },
+      {
+        "id": "20261221-winter-driver-crashes",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/2026/12/20190818ARN2023-1024x683.jpg",
+        "headline": "【初中級・冬の自衛／昨日12/20まで続発】プロが次々“ドライバーに追突”される——デウルフ正面衝突、引退間際のエイキンは『全身の動きが落雷のよう』、ポガチャルの僚友はヘル割れ",
+        "layer1": "この冬、練習中にクルマ/スクーターにはねられるプロが続発。デウルフ(12/20・スクーター正面衝突で多発骨折)、ベン・オコーナー(アンドラでひき逃げ・左足骨折)、エイキン(ノルウェーで80歳運転手に追突され鎖骨・両手首・指骨折で複数回手術)、ポガチャルの僚友コスヌフロワ(前を横切られ頭部負傷・ヘルメット粉砕)。",
+        "layer2": "初中級への学び——プロでも『見られていない/幅寄せ』で一瞬で終わる。アマが今日からできる自衛は、(1)冬は日中でも“見られる”前提でリア点滅＋明るいウェア、(2)ドアゾーン/路肩の段差を避け車道側に適切なポジション、(3)追い越しは1.5m(スペイン等は法令)を基準に、詰めてくる車には先に手信号・アイコンタクト。『優先権があっても安全ではない』——年末の交通量増と路面凍結が重なる時期こそ、速度を一段落とす。",
+        "sources": [
+          {
+            "t": "road.cc（練習中の追突が続発）",
+            "u": "https://road.cc/news/three-training-crashes-by-drivers-in-quick-succession",
+            "d": "2026-12-08"
+          },
+          {
+            "t": "Cyclingnews（Dewulf続報）",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/stan-dewulf-sustained-multiple-fractures-and-ligament-tear-in-training-crash/",
+            "d": "2026-12-20"
+          }
+        ],
+        "status": "確定＝各選手の負傷はroad.cc/Cyclingnews。自衛策は一般的な安全運転の指針(※法令の数値は国により異なる)。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、11本。アントワープのMvdP対WvA『今季初対決』の決着を筆頭に、ジャイアント米輸入差止の解除、青切符“半年”の実像、基板不足でDi2が納期未定——昨日・今日の新鮮どころを厳選しました。",
     "cards": [
