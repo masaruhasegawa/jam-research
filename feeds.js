@@ -1,5 +1,239 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-22",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。クリスマス直前、ファンアールトが『MvdP不在のナミュール』に照準。国内はワフー値上げ・キャニオン八王子の完全予約制化・PNS下取りと、年明けに効く市場の動きが揃いました。",
+    "cards": [
+      {
+        "id": "20261222-wva-namur-mvdp-skip",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/JPVXsAA2k3FEKVxMvxZFLf-2000-80.jpg",
+        "headline": "【🔥今日の一本・レース／昨日12/21】ファンアールトが『ナミュール』を追加参戦——12/27、ファンデルプールが“唯一飛ばす”世界杯で「ライバル不在の勝機」",
+        "layer1": "ファンアールトが12/27のCX世界杯ナミュールをシーズン計画に追加。ファンデルプールはこの一戦だけスキップするため、VvAにとって今冬初の『MvdP不在レース』になる。",
+        "layer2": "MvdPの冬の計画はアントワープ・コクサイデ・ガヴェレら世界杯6戦＋世界選で、ナミュールは飛ばして1月のゾンホーフェンで復帰。MvdPは昨季以降CX無敗で、今冬もアントワープ・コクサイデを連勝中。ナミュールは城塞(citadel)の急坂と“垂直”の泥で知られ、力押しが効くVvA向きのコース。確定なのは『VvAが走る／MvdPは走らない』という事実までで、勝敗は当日の脚次第。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/wout-van-aert-adds-an-extra-cyclo-cross-world-cup-to-his-calendar-and-its-one-that-mathieu-van-der-poel-isnt-racing/",
+            "d": "2026-12-21"
+          }
+        ],
+        "status": "確定＝VvAナミュール参戦・MvdPは不参加/曖昧＝勝敗は当日次第"
+      },
+      {
+        "id": "20261222-kopecky-tdu",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/HuQPkc4CQvFxoeCczzvp6Q-2000-80.jpg",
+        "headline": "【レース・人間ドラマ／12/18】コペツキ『とにかく走りたい！』——合宿漬けに飽き、2027はツアー・ダウンアンダー初出場でGC狙い",
+        "layer1": "女子の絶対的スター、ロッテ・コペツキが2027年開幕をツアー・ダウンアンダー(豪・1月)初出場に。『スペインの合宿を繰り返すのはもう十分、レースがしたい』とGC狙いを明言した。",
+        "layer2": "本命は4月のロンド(ツール・ド・フランドル)とパリ〜ルーベで、いずれも優勝経験あり。カデル・エヴァンス戦はスキップし、オムロープ、ビンダ、ノケレ、ミラノ〜サンレモ、ダンケル…と早春クラシックを連戦。トラック欧州選は2028ロス五輪の資格もにらむ。本人いわく『ベンチ要員で行く気はない。1月末に自分の最高でいたい——ただしピークを作りすぎずに』。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/because-i-want-to-race-lotte-kopeckys-tour-down-under-debut-set-to-break-training-camp-monotony-as-belgian-superstar-gets-ready-for-a-busy-spring/",
+            "d": "2026-12-18"
+          }
+        ],
+        "status": "確定＝TDU初参戦・本命はフランドル&ルーベ"
+      },
+      {
+        "id": "20261222-pogacar-seixas-goodboy",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/Utsi5jAuhFciy9gifndnpi-2500-80.jpg",
+        "headline": "【レース・移籍うわさ／Xでも拡散・12/18】ポガチャル、セイシャス加入うわさに『いい子にしているなら歓迎』——“新人には通過儀礼がある”",
+        "layer1": "UAEのメディアデーで、ポガチャルが仏の逸材ポール・セイシャス(デカトロン)加入うわさに言及。『いい子にしているなら歓迎。そうでなければ厳しい目に遭う』『新人はみな通過儀礼を通る』と半分冗談めかして語った。",
+        "layer2": "伊紙イル・ジョルナーレは『セイシャスは契約切れの2028年にUAE入りで合意済み』と報道。ポガチャルはセイシャスをヴィンゲゴー・エヴェネプールと並ぶ“ツール最大の対抗馬(最大の未知数)”と評し『ポールはもっと強くなれる』。一方で本人は『どんなチームメートになるか分からない』『噂はメディア発』と距離も置く。あくまで“うわさへの反応”段階で、移籍は未確定。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/paul-seixas-welcome-at-uae-if-hes-going-to-be-a-good-boy-says-tadej-pogacar/",
+            "d": "2026-12-18"
+          }
+        ],
+        "status": "曖昧＝加入は未確定(2028説)/確定＝ポガチャルの発言内容"
+      },
+      {
+        "id": "20261222-cycling-brain-dementia",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/pqcmodn9ymNDBzrXaFSZB-2560-80.jpg",
+        "headline": "【初中級・自転車の効能／12/21】『週3回・30分』の自転車で認知機能アップ＆認知症リスク減——48万人・13年追跡で裏付け",
+        "layer1": "ウィーン大のブレンドン・スタッブズ教授が『週3回30分の自転車で思考力が上がり、認知症予防にもなる』と解説。英バイオバンクの約48万人・13年追跡で、主に自転車移動の人は認知症リスク19%・アルツハイマー22%低かった。",
+        "layer2": "脳スキャンでは自転車組の“記憶の中枢”海馬が大きかった。レディング大の試験では50〜83歳が週3×30分を8週間続けて思考力が向上(eバイク組も含む)。14試験・737人のメタ分析では運動が加齢による海馬萎縮を防ぎ、高齢者120人の1年試験では有酸素運動で海馬体積が2%増えた。教授の目安は『会話はできるが息は弾む』強度で45〜60分。※観察研究は因果を断定しない点は留意。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/fitness/three-30-minute-bike-rides-a-week-boost-thinking-skills-and-can-ward-off-dementia-a-leading-expert-says",
+            "d": "2026-12-21"
+          }
+        ],
+        "status": "確定＝観察研究＋介入試験で一貫/曖昧＝観察研究は因果を断定しない"
+      },
+      {
+        "id": "20261222-cars-on-course-fines",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/qyG3eeUC45ZqTbdME2oCYT-2560-80.jpg",
+        "headline": "【トレンド・安全論争／Xでも拡散・12/18】コース侵入に“最大€53,500の罰金規定”があるのに主催者はほぼ無罰——ピドコックは『ストライキ』示唆",
+        "layer1": "サイクリングウィークリーの調査で、レースコースに一般車が侵入しても主催者がほとんど罰金を科されていない実態が判明。UCI規則4.2は『交通を完全遮断しない』等の安全不備にCHF1〜5万(€10,700〜53,500)の罰金を定めている。",
+        "layer2": "8月の選手フィンレイ・ターリング(19)の死亡事故(ポルトガル一周でレース外車両と衝突)以降、ザウアーラント周回やツアー・オブ・ブリテン女子など5件以上の侵入事例をCWが特定。だが罰金を認めたのはザウアーラントのみで、3件は『科されていない』。UCIは『選手の安全が最優先』としつつ個別案件はノーコメント、ラパルティアン会長はポルトガルの警察捜査待ち。ピドコック、ヒーリー、セイシャスらが安全基準を要求し、ピドコックはストライキにも言及した。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/racing/race-organisers-spared-fines-of-up-to-eur53-000-for-cars-on-courses-incidents",
+            "d": "2026-12-18"
+          }
+        ],
+        "status": "確定＝罰金規定あり・運用はほぼ無罰/曖昧＝カタルーニャの€15,000は係争中"
+      },
+      {
+        "id": "20261222-britishcycling-2027",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/hqom3MpnSgNcK2cxghu4s-2400-80.jpg",
+        "headline": "【トレンド・競技の門戸／12/18】英国の2027レース大改革——下位カテゴリーは『ライセンス不要』で出走可、当日現金エントリーは廃止",
+        "layer1": "ブリティッシュ・サイクリングが2027年に競技制度を刷新。Discover/Engage/Challenge/Advance/Eliteの5階層にし、下位2層(Discover・Engage＝旧Regional C等)は“レースライセンス不要”で出走可能に(ただしポイントは付かない)。",
+        "layer2": "狙いは『入口を広げ、自分の居場所を見つけやすく』。新イベント管理システム(EMS)に移行し、当日現金エントリーは全廃→支払いはEMS経由のみに。ポイントは1位100点〜24位2点で、Eliteは×10、全国選手権は最大×15。National B勝利の価値はNational A比60%→30%に下げる。日本の制度とは別物だが、“レース参加のハードルを下げて競技人口の裾野を広げる”発想はショップのイベント企画の参考に。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/racing/british-racing/new-british-cycling-rules-mean-you-take-part-in-some-races-without-a-licence-full-2027-overhaul-explained",
+            "d": "2026-12-18"
+          }
+        ],
+        "status": "確定＝2027年導入・下位2層はライセンス不要・当日現金エントリー廃止"
+      },
+      {
+        "id": "20261222-wahoo-price-jp",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn-img.cyclesports.jp/wp-content/uploads/2026/12/Wahoo_price.jpg",
+        "headline": "【経営メモ・市場／国内価格動向・12/21】ワフー“キッカーバイク プロ”など2製品が1/18値上げ——スマートバイクは59.4万→62.15万円",
+        "layer1": "ワフーの国内代理店インターテックが、スマートバイク『KICKR BIKE PRO』を594,000→621,500円、スマートファン『KICKR HEADWIND』を52,800→57,200円に、2027年1月18日(月)から価格改定(値上げ)すると発表した。",
+        "layer2": "対象は公式オンラインストアと全国の正規販売店。理由は明示されていないが、円安・原材料高を背景にした“じわじわ値上げ”の一例。ハイエンド室内機材は、在庫を持つショップほど改定前後の販売戦略(駆け込み需要・在庫評価)に直結する。経営メモとして、他社トレーナー/スマートバイクの年明け改定もあわせて要ウォッチ。",
+        "sources": [
+          {
+            "t": "CYCLE SPORTS",
+            "u": "https://www.cyclesports.jp/news/others/174743/",
+            "d": "2026-12-21"
+          }
+        ],
+        "status": "確定＝1/18値上げ・新旧価格/曖昧＝値上げ理由は非公表"
+      },
+      {
+        "id": "20261222-canyon-japan-support",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn-img.cyclesports.jp/wp-content/uploads/2026/12/canyonjapansupportcenter.jpg",
+        "headline": "【経営メモ・市場／D2Cの実店舗戦略・12/21】キャニオン八王子が『完全予約制サポートセンター』に——試乗拠点から購入前相談〜修理まで一本化",
+        "layer1": "キャニオン・ジャパンが東京・八王子の拠点を『キャニオン東京テストセンター』から『キャニオンジャパン サポートセンター』に改称。試乗中心から、購入前相談・納車・修理整備まで扱う総合窓口へ。1/7から完全予約制になる。",
+        "layer2": "相談/試乗は土日月9〜13時(1台2,500円・60分、スピードマックスは5,000円)、フィッティングは木曜(10,000円・100分)、修理整備は金〜月など。狙いは『待たせず相談でき、オンライン問い合わせも確実に』。通販主体のD2Cが“リアル接点”をどう作るかの最新形で、実店舗ショップには『試乗・フィッティング・アフターを有料サービス化する』価格設定が参考になる。年末休は12/27〜1/6。",
+        "sources": [
+          {
+            "t": "CYCLE SPORTS",
+            "u": "https://www.cyclesports.jp/news/shop/174685/",
+            "d": "2026-12-21"
+          }
+        ],
+        "status": "確定＝改称・完全予約制・料金体系"
+      },
+      {
+        "id": "20261222-pns-tradein-jp",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn-img.cyclesports.jp/wp-content/uploads/2026/12/DSCF9635_1791520393_2.jpg",
+        "headline": "【経営メモ・市場／買い替え需要・12/18】パス ノーマル スタジオが『1点8,000円下取り』——ラファ・MAAPも対象、冬物買い替えを後押し",
+        "layer1": "国内のMAGNET(川崎)とRAPPORT OSAKA(大阪)が、パス ノーマル スタジオ(PNS)の秋冬ウェア購入時に旧ウェアを1点8,000円で下取りするキャンペーンを開催(12/18〜1/17)。下取り対象はPNS・ラファ・MAAPのジャージ、ビブ、保温ジャケット等。",
+        "layer2": "オンラインはMAGNETのみ・1人1点、店頭は点数無制限(1点購入につき1点下取り)。洗濯済みの正規品が条件で、セール品購入は対象外。ZARAなど安価ウェアの参入が続く中、ハイエンド勢は“下取り＝買い替えの口実づくり”で客単価を守る動き。中古回収の受け皿づくりとしても示唆的で、うちの店頭施策のヒントになる。",
+        "sources": [
+          {
+            "t": "CYCLE SPORTS",
+            "u": "https://www.cyclesports.jp/news/shop/174668/",
+            "d": "2026-12-18"
+          }
+        ],
+        "status": "確定＝期間・下取り額・対象ブランド"
+      },
+      {
+        "id": "20261222-crust-dirtthrasher-jp",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn-img.cyclesports.jp/wp-content/uploads/2026/12/dirtthrasher_2.jpg",
+        "headline": "【パーツ・国内の遊び心／12/19発売】クラスト『ダートスラッシャー』——ブルーラグのメカニックが設計、BMXの遊びをグラベルに、フレーム29.7万円",
+        "layer1": "クラストバイクス(Crust Bikes)の新スチールフレーム『DIRT THRASHER』が登場。BMXストリート歴20年超のブルーラグ・メカニック“Cent”が設計し、BMX的な“地形と体で遊ぶ”感覚を長距離グラベルに持ち込んだ一台。フレーム＋フォークで297,000円。",
+        "layer2": "Reynolds 853メインチューブの既存Bonbora派生。トップチューブを一般的なグラベルより20〜30mm長く＋短ステム、シート長は約70mm短くしてドロッパー対応。フラットバー設計(ドロップも可)、タイヤは29×2.1/27.5×2.3でマレット可、UDH・BSA68。日本の激坂林道向けジオメトリ。12/19にブルーラグ各店とクラスト取扱店で発売、オンラインは1/11開始。“遊べる1台”は初中級の2台目・沼の入口として刺さる題材。",
+        "sources": [
+          {
+            "t": "CYCLE SPORTS",
+            "u": "https://www.cyclesports.jp/news/new-product/174735/",
+            "d": "2026-12-21"
+          }
+        ],
+        "status": "確定＝発売日・価格・スペック"
+      },
+      {
+        "id": "20261222-topeak-ridecase2-jp",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn-img.cyclesports.jp/wp-content/uploads/2026/12/TT9889_L_03051_1_2026-03.jpg",
+        "headline": "【パーツ・日常の便利／12/21】トピーク『オムニ ライドケースⅡ』にハンドルバー装着型が追加——25.4〜38mm対応・4,620円",
+        "layer1": "トピークのスマホケース『Omni RideCase II』に、従来のステム装着型に加えてハンドルバー装着型(ラウンドチューブ用)が追加された。価格4,620円で、ライドケース マルチマウントが付属する。",
+        "layer2": "対応ハンドル径は25.4〜38mm、対応スマホは160×78×8mmまでで、90度ごとに縦横回転できる。トピークのハンドルバーバッグ『エレメンタ ドライバー』にも装着可。“ながらスマホ”が青切符化され手持ち操作がNGになった今、固定マウント＋信号待ちでの確認という安全な使い方を促す小物として、初中級に説明しやすい。",
+        "sources": [
+          {
+            "t": "CYCLE SPORTS",
+            "u": "https://www.cyclesports.jp/news/new-product/174748/",
+            "d": "2026-12-21"
+          }
+        ],
+        "status": "確定＝価格・対応径・仕様"
+      },
+      {
+        "id": "20261222-canyon-inflite-cfr",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.road.cc/wp-content/uploads/2026/12/2026-UCI-Cyclo-cross-World-Cup-Glasgow-Zoe-Backstedt-%C2%A9-Matthew-Page.jpeg",
+        "headline": "【パーツ・機材トレンド／12/15】キャニオン“インフライト CFR”刷新——フレーム755gに軽量化、だが各社は『CX専用バイク』を続々撤退",
+        "layer1": "キャニオンが2027年型シクロクロス専用機『Inflite CFR』を刷新。フレーム755g(Mサイズ無塗装)で先代比160g軽量化、タイヤクリアランス42mm、UDH化、D型シートポストで独立調整を追加。完成車はTeam(デュラエースDi2)が7.0kg・£6,700〜、入門のCF5は£1,999。",
+        "layer2": "一方で業界は“CX専用機”から撤退傾向。スペシャのCruxはグラベル化し(最新作は『史上最速グラベル』でCXの語なし)、キャノンデールはSuperXの名をグラベルに回しSuperSix Evo CXを廃止した。キャニオンは『CXは技術的コースの機敏さ、グラベルは長距離の安定が要る』として専用機を維持する立場。CX熱がピークの今、“CX専用機は生き残るか”という論点は店頭の話題づくりに使える。",
+        "sources": [
+          {
+            "t": "road.cc",
+            "u": "https://road.cc/tech-news/canyon-launches-lighter-faster-inflite-cfr-as-rivals-abandon-dedicated-cyclocross-bikes",
+            "d": "2026-12-15"
+          }
+        ],
+        "status": "確定＝Infliteのスペック・各社のCX撤退傾向"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、11本。昨日12/20はCX世界杯コクサイデ＆ポガチャルの“警察事件”、そして欧米ブランドの大リストラまで——年末も現場は動いています。",
     "cards": [
