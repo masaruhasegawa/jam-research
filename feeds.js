@@ -1,5 +1,216 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-24",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、10本。クリスマス・イヴで海外のロードは年末シクロクロスとメルカートの残り火が主役、派手な新ネタは少なめなので無理に薄い記事で埋めず質優先で10本に絞りました。目玉はベルギーの『レムコ対ワウト』年間賞の決着、そして中国カーボンホイール横断テストでうちの取扱3ブランド（パーティクル・ファーズポーツ・ヨーレオ）がどう並んだか。経営メモは『2026年に自転車業界がやらかした8つ』——中華の過小評価と値付けの話は、そのままうちの売り場の追い風です。",
+    "cards": [
+      {
+        "id": "20261224-kristallen-fiets-remco-wout",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fit/watermark:Picture%3A%20Sirotti/width:1920/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/cyclinguptodatecom/images/2026-08/remco-evenepoel-at-clasica-san-sebastian-2026-6a6f31a0bccd4.jpg@webp",
+        "headline": "【🔥今日の一本・レース／人間ドラマ・12/16決着】ベルギー年間賞『クリスタル・フィーツ』はエヴェネプールが史上最多6回目——ミューゼウ超え、だがワウトは読者投票で雪辱。石畳王者でも賞は届かず",
+        "layer1": "ベルギー最高の年間賞『クリスタル・フィーツ』の2026年版は、レムコ・エヴェネプールが6回目の受賞で単独最多記録に。長年並んでいた『フランドルの獅子』ヨハン・ミューゼウを抜き去りました。",
+        "layer2": "数字で見ると接戦でした——記者票はレムコ922点、ワウト・ファンアールト804点、ティム・メルリール600点。レムコ自身『ワウトのパリ〜ルーベ制覇で、賞を守れるか自信がなかった』と認めるほど。ワウトは2026年にそのルーベ初制覇、ツアー・オブ・デンマーク、ブエルタでステージ2勝＋ポイント賞と計8勝を挙げ、別枠の『読者投票（HLN）』ではトップ。つまり“玄人筋の記者はレムコ、ファンの心はワウト”という、この二強の立ち位置がそのまま出た結果。マサルがショートにするなら『勝ち星では測れない“愛され度”』の切り口が刺さります。",
+        "sources": [
+          {
+            "t": "CyclingUpToDate",
+            "u": "https://cyclinguptodate.com/cycling/i-knew-it-would-be-close-remco-evenepoel-makes-belgian-cycling-history-as-wout-van-aerts-emotional-paris-roubaix-triumph-proves-insufficient",
+            "d": "2026-12-16"
+          }
+        ],
+        "status": "確定＝レムコが記者票で6回目受賞・単独最多（922対804）。確定＝ワウトは読者投票で1位。曖昧＝『スポーツマン・オブ・ザ・イヤー』の通算回数は媒体で5回/6回と食い違いあり（クリスタル・フィーツの回数で統一）。"
+      },
+      {
+        "id": "20261224-netcompany-ineos-roster-complete",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://domestique-cycling.b-cdn.net/production/Screenshot_20261215_112053_Video-Player.jpg?width=1800&height=945&quality=75&crop=1072%2C563%2C0%2C20",
+        "headline": "【レース・移籍／大改造の決着・12/23報】ネットカンパニー・イネオスが2027ロスター完成——ドイツ人2人（シャハマン＆ズッターリン）で30人目が埋まる。合計11人補強の“リビルド”が着地",
+        "layer1": "大改造中だったネットカンパニー・イネオス（旧イネオス・グレナディアーズ）が、マックス・シャハマンとヤシャ・ズッターリンの加入で2027年ロスター全30名を確定。12月のアルテア（スペイン）合宿に2人とも合流済みです。",
+        "layer2": "先週（12/19ブロック）に触れた“連鎖”の結末がこれ。ハロルド・テハダの加入が『生体パスポート異常＋暫定停止』で白紙になり、その穴埋めの玉突きでシャハマンがXEFI（旧トタルエナジー）合宿を2日で離脱→イネオス復帰、という流れ。ズッターリンが30人目＝最後のピースで、新加入は計11人の大所帯リビルドに。TT／クラシック寄りの地味だが堅い補強で、オンリー（12/18にイネオス加入済み）やテハダ級の“看板”とは別路線。マサル目線では『看板より実務型を積む』今季のイネオスの編成哲学が読みどころ。",
+        "sources": [
+          {
+            "t": "Domestique",
+            "u": "https://www.domestiquecycling.com/en/news/schachmann-and-sutterlin-complete-netcompany-ineos-roster-for-2027/",
+            "d": "2026-12-15"
+          }
+        ],
+        "status": "確定＝合宿合流・30人ロスター完成・新加入11人。確定＝シャハマンはXEFI合宿離脱→イネオスへ。補足＝12/15時点では『正式発表前』、cyclingnewsが12/23に“ロスター完成”と報じ着地。"
+      },
+      {
+        "id": "20261224-mvdp-26-streak-kerstperiode",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fcyclinguptodatecom%2Fimages%2F2026-01%2Fcyclocross-mathieuvanderpoel-69775a4ecf4ec.jpg",
+        "headline": "【レース・CX／年末3連戦の主役・12/19復帰】ファンデルプールがCX“26連勝”で復帰——1月2024年から無敗のまま、26日ガヴェレでワウトと今冬3度目の対決へ",
+        "layer1": "シクロクロスに今季“参戦しない”とも言われていたファンデルプールが、アントワープ（12/19）とコクサイデ（12/20）を独走2連勝。連勝記録を26に伸ばしました（2024年1月以来、無敗継続）。",
+        "layer2": "恐ろしいのは“完璧”ではないと本人が言う点——アントワープ後に『ミスが少し多すぎたかも』と自己批判しながら、それでも独走。連勝の起点は2024年1月で、以後CXでは一度も負けていない計算。この年末は26日ガヴェレ（W杯第6戦）→ナミュール→年末へと続く“クリスマス3連戦”で、ワウトとは今冬すでに2戦（アントワープ3位・コクサイデ2位）、ガヴェレが3度目。ワウトは差を詰めつつあるが地力差は明白。世界選（1/31）前に残り数戦、記録がどこまで伸びるか。マサルのショート素材としては『無敗26』の数字そのものがフックになります。",
+        "sources": [
+          {
+            "t": "CyclingUpToDate（アントワープ・本人談）",
+            "u": "https://cyclinguptodate.com/cyclocross/maybe-i-made-a-few-too-many-mistakes-mathieu-van-der-poel-self-critical-despite-dominant-cyclocross-return-in-antwerp",
+            "d": "2026-12-19"
+          },
+          {
+            "t": "Domestique（コクサイデ戦評）",
+            "u": "https://www.domestiquecycling.com/en/news/van-der-poel-doubles-up-in-cyclo-cross-world-cup-as-van-aert-claims-second-in-koksijde/",
+            "d": "2026-12-20"
+          }
+        ],
+        "status": "確定＝アントワープ＆コクサイデ独走2連勝・連勝26。確定＝次戦は12/26ガヴェレ。曖昧＝連勝カウントは媒体で25/26と1差のブレあり（週末後は26で一致）。"
+      },
+      {
+        "id": "20261224-campagnolo-board-outside-talent",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/KgsdQACMt2wZQeGFfAL6hC-1024-80.jpg",
+        "headline": "【経営メモ・市場／老舗ブランドの生存戦略・12/23】カンパニョーロが取締役会に“外部の実力者”を増強——創業家の内輪を越えて財務・業界の知恵を注入、ピナレロ資本の再建路線が加速",
+        "layer1": "イタリアの老舗カンパニョーロが取締役会を刷新し、創業家中心の体制に“外部の才能”を追加。苦境からの再建に向けて、ガバナンス面で金融・業界経験者の知見を取り込む動きです。",
+        "layer2": "背景を潜ると、これは単なる人事ではなく“生き残り”の話。カンパは高級ロード・コンポでシマノ／スラムにシェアを奪われ、プロ供給はコフィディス1チーム（降格済み）まで縮小、2023年のスーパーレコード無線化も不評。売上は2023→24で約39%減、2024年は約1,500万ユーロの営業赤字。そこへピナレロ陣営（スイスのSPAC sa）が少数株を取得して財務を支え、今回の取締役強化で“プロ復帰＆13速”の反攻（12/21に触れたピナレロ再結集・スーパーレコード13）を本気で狙う布陣に。マサルがショップオーナーとして見るべきは『大手でも老舗でも、資本と経営を入れ替えないと生き残れない』という市場の冷徹さ——中華新興が安く攻める時代の裏返しです。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/cycling-tech-components/campagnolo-tweak-board-of-directors-bringing-in-more-talent-from-outside-the-family-companys-core/",
+            "d": "2026-12-23"
+          }
+        ],
+        "status": "確定＝取締役会に外部人材を追加（12/23報）。確定＝ピナレロ陣営の少数株取得は既報。曖昧＝新任者が主導する具体戦略は未開示。"
+      },
+      {
+        "id": "20261224-bikeradar-8-things-industry-2026",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/049bfbab-1534-41ac-9377-8960ec146e4a/696d4a5f-a517-4d92-a64e-ed5491e4b5a7/thumbnails/f9d02416-d6a4-4baa-ab93-1cea85a0e8c3.jpg?appId=32337f2f-7841-4ef6-a233-d1f001580530&platform=WEB&w=1200",
+        "headline": "【経営メモ・市場／年末総括・12/20】『2026年に自転車業界がやらかした8つ』——価格の上げすぎと“中華ブランドの過小評価”が双璧。うちの売り場には追い風の分析",
+        "layer1": "バイクレーダーの年末オピニオンが、2026年に業界が間違えた8点を列挙。筆頭は『価格の上げすぎ』と『中国ブランドの過小評価』で、どちらもマサルのビジネスに直結する話です。",
+        "layer2": "商売目線で“効く”のはこの2点。①価格：インフレ・関税・部材高で完成車が£10,000/$12,000超も珍しくなくなり、入門アルミですら£1,000/$1,200前後——“新規参入の壁”が上がった、と。②中華：ウィンスペース、クイックプロ、エルヴス、アムフロー、X-Lab（WTチームをスポンサー）らが本物のR&Dと製造力を持ち、“問屋・店を飛ばして”西側を値段で下回る。筆者いわく、西側に残された武器は『値頃感・保証・サービス』だけ——つまり日本の実店舗なら“保証と整備で信頼を売る”うちの戦い方が正解。他にもコロナ特需の過剰在庫→値引き地獄、統合配線でヘッドセット整備が面倒化、32インチ規格の押し売り、など。マサルがうちの中華カーボン（CRW/8LIEN/YOELEO等）を勧める時、『西側ブランドが自分で認めた弱点』として引用できる一本。",
+        "sources": [
+          {
+            "t": "BikeRadar（Oscar Huckle）",
+            "u": "https://www.bikeradar.com/features/opinion/8-things-the-bike-industry-got-wrong-in-2026",
+            "d": "2026-12-20"
+          }
+        ],
+        "status": "確定＝オピニオン記事の論点（価格上昇・中華台頭・過剰在庫・統合配線など）。注＝筆者見解であり断定の市場統計ではない。"
+      },
+      {
+        "id": "20261224-chinese-carbon-wheels-tested",
+        "genre": "wheel",
+        "genreLabel": "WHEEL",
+        "genreJa": "ホイール",
+        "hot": false,
+        "image": "https://www.cyclistshub.com/wp-content/uploads/2021/03/best-chinese-carbon-wheels-tested.avif",
+        "headline": "【ホイール・横断テスト／12/14更新】中国カーボンホイール“実測比較”最新版——うちの取扱3ブランド（パーティクル・ファーズポーツ・ヨーレオ）が軒並み上位、ヨーレオは『ベストバリュー』評価",
+        "layer1": "海外レビューサイトCyclistsHubの中国カーボンホイール横断テスト（12/14更新）で、うちの取扱ブランドが好位置に。パーティクルGCX45・ファーズポーツCシリーズ・ヨーレオNxT SL2がいずれも総合4.2点と上位グループに並びました。",
+        "layer2": "数字で裏取り。首位はスーパーチーム オールカーボン・ウルトラ（4.6）、次いでルン ハイパーSE／エリートホイールズ ドライブSL／トッカイ エアロ60（各4.3）。うちの取扱は——パーティクルGCX45が“最軽量”の実測956g（45mm・$2,049）、ヨーレオNxT SL2はC60で実測1,359gかつ『ベストバリュー』評価、ファーズポーツC5は実測1,328g。注意点として、これは同一条件の公的試験ではなく個人レビューの総合採点で、ヨーレオは『チューブレスがコンプレッサー無しだと嵌めにくい』『ハブ音は従来より静か』といった定性評価も。マサルがお客さんに勧める時は『海外の横断比較でも上位＝変な博打ではない』という安心材料に使えます。価格・在庫は変動するので提示前に最新値を確認。",
+        "sources": [
+          {
+            "t": "CyclistsHub（Best Chinese Carbon Wheels Tested 2026）",
+            "u": "https://www.cyclistshub.com/best-chinese-carbon-wheels/",
+            "d": "2026-12-14"
+          }
+        ],
+        "status": "確定＝各モデルの総合スコア・実測重量/価格（レビュー掲載値）。注＝公的な同一条件試験ではなく個人レビューの採点。価格は変動。"
+      },
+      {
+        "id": "20261224-uci-gravel-world-series-2027",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.brujulabike.com/media/215366/conversions/uci-gravel-world-series-2027-1240.jpg",
+        "headline": "【トレンド・グラベル拡大／12/19報】UCIグラベル・ワールドシリーズ2027が発表——アイルランドやモンゴル（チンギスハーン・グラベル）が“初開催国”に、世界地図がさらに広がる",
+        "layer1": "UCIグラベル・ワールドシリーズの2027年版カレンダーが出て、アイルランド（4/25・Gravel Ride Series Ireland）やモンゴル（6/26・チンギスハーン・グラベル）といった“初開催”の国が登場。グラベルの世界戦が一段と拡大します。",
+        "layer2": "何が“今”なのか——ロードが縮小基調の一方、グラベルは市場の数少ない成長ドライバー。2026年は45戦規模まで膨らみ、2027はさらに開催国を増やして“アマチュアが世界選出場権を狙える”間口を広げる戦略。世界選2027はフランス・オート＝サヴォワ（8/26〜27）が有力。ただしカレンダーは媒体間で日程の食い違いがあり暫定扱い（ドイツ系リストにはアイルランド/モンゴルが未掲載）。マサル目線では『完成車が売れにくくても、グラベルは“体験×機材”で動く』——太タイヤ・1x・バッグ類の提案余地が広い分野として追う価値あり。うちの中華カーボンもグラベル用途（太クリアランス）で刺せます。",
+        "sources": [
+          {
+            "t": "Brújula Bike（2027カレンダー）",
+            "u": "https://en.brujulabike.com/the-best-gravel-racing-in-the-world-complete-2027-uci-gravel-world-series-calendar/",
+            "d": "2026-12-19"
+          }
+        ],
+        "status": "確定＝2027シリーズ発表・開催国拡大の方向（cyclingnewsも12/22に初開催国を報道）。曖昧＝個別日程は媒体で食い違い＝暫定（アイルランド/モンゴルの日付は要公式確認）。"
+      },
+      {
+        "id": "20261224-vingegaard-2027-bingo-card",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fit/watermark:Yellow%20B./width:1920/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/www.indeleiderstrui.nl/images/2026-12/jonas-vingegaard-6b23d25a4f390.jpg@webp",
+        "headline": "【トレンド・人間ドラマ／12/18】ヴィンゲゴー、2027は“やり方を変える”——ツール一点狙いで新しいレースを埋める『ビンゴカード』、落車した因縁のバスク一周に戻る",
+        "layer1": "ヴィンゲゴーが2027年の準備アプローチを刷新。ツール・ド・フランス（リースアバイク主将）に照準を絞りつつ、これまで出なかったレースを“あえて”組み込む計画を明かしました。",
+        "layer2": "ここは結果速報より“物語”が刺さる一本。彼は2027年、ツール・ド・ロマンディ（2019年以来の復帰）とツアー・オブ・スイス（初出場）を新規に追加。シーズンインも例年より遅くティレーノ〜アドリアティコ（3月）から入り、続くバスク一周は“2024年に大落車した因縁の地”——『そこに戻って向き合う』と明言。他のグランツールは2027には出ず、ツール前の“埋めたいマス＝ビンゴカード”として未踏の大レースを回収しにいく、という発想。先日（12/20）の『プロ初の本格筋トレ』に続き、ポガチャル追撃へ“やり方そのもの”を変える冬。マサルのショートなら『王者が“勝ち方”を作り替える冬』の切り口。",
+        "sources": [
+          {
+            "t": "IDL ProCycling",
+            "u": "https://www.idlprocycling.com/idl-interviews/jonas-vingegaard-takes-a-different-approach-to-his-2027-tour-de-france-preparation",
+            "d": "2026-12-18"
+          }
+        ],
+        "status": "確定＝ロマンディ復帰・スイス初出場・ティレーノ始動・バスク復帰、2027はツール以外のGT不参加。曖昧＝ジロ=ツール二冠の可否は『今後数週で決める』と保留。"
+      },
+      {
+        "id": "20261224-picnic-postnl-lauf-bikes",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/vmYr43nKpbMz9J4CWLRkq-2000-80.jpg",
+        "headline": "【パーツ・機材勢力図／12/12〜14報】ピクニックPostNLが2027はアイスランドの“ラウフ”へ——親会社の破綻でラピエールを前倒し離脱、奇抜なエアロ機がプロ入りか",
+        "layer1": "ピクニックPostNLが2027年のバイクサプライヤーを、ラピエール（アクセル・グループ傘下）からアイスランドの新興ラウフ（Lauf）へ切り替えると複数媒体が報道。カルペ合宿で選手に伝えられたとされます。",
+        "layer2": "機材地図が動く理由が“経営破綻”という点がリアル。ラピエールの親会社アクセル・グループが破綻し、2025年開始で2028年まであった契約を前倒しで離脱→アイスランドのラウフに乗り換え、という流れ。ラウフの“ファンキーな”エアロ機（BC-R）はまだ量産前で、どのモデルを使うかは未確定。しかもチームはUCIから2027年のWTライセンスを認められず、CAS提訴＋ProTeam申請の二正面（12/20に触れた話の続報）。マサル目線では『無名新興（しかも非中華）でもプロ供給に食い込める＝老舗の牙城は崩れている』という機材勢力図の変化が読みどころ。中華カーボンがプロに入る流れ（12月のベロ記事群）とも地続きです。",
+        "sources": [
+          {
+            "t": "Cycling Weekly（ラウフのエアロ機）",
+            "u": "https://www.cyclingweekly.com/racing/a-funky-looking-aero-bike-from-iceland-could-be-entering-the-pro-peloton-in-2027",
+            "d": "2026-12-14"
+          },
+          {
+            "t": "Escape Collective",
+            "u": "https://escapecollective.com/picnic-postnl-to-ride-lauf-bikes-in-2027/",
+            "d": "2026-12-12"
+          }
+        ],
+        "status": "確定＝ラピエール→ラウフ切替を複数媒体が報道・アクセル破綻が背景。曖昧＝公式発表前（“報道ベース”）、使用モデル未定、2027WTライセンスはCAS係争中。"
+      },
+      {
+        "id": "20261224-winter-indoor-trainer-beginner",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/VEkKUkq63bTdAiGGE6dchJ-1600-80.png",
+        "headline": "【初中級・冬の室内トレ／12/14最新レビュー】外が寒くて乗れない日の“正解”——2026年末のスマートトレーナーは、上はタックス新型、入門は実売3〜4万円台まで降りてきた",
+        "layer1": "この寒波で『外はムリ、でも脚は落としたくない』という初中級の定番の悩み。いまスマートトレーナーの実力と価格がどこまで来ているか、年末の最新レビューで整理します。",
+        "layer2": "“買うならどの層か”を潜って先回り。ハイエンドはタックスの新型「ネラ」がダイレクトドライブ精度と静粛性で高評価（12/14レビュー）、一方で入門ダイレクト層はヴァンリール（デカトロン）D500のように最大1,500W・勾配15%・精度±2.5%クラスが実売£349.99/€399.99（Zwift Cog同梱）まで降りてきた——“Wi-Fi非搭載”等を割り切れば、初めての一台として十分戦える価格。初中級へのアドバイスは、(1)まずは精度より『続けられる静かさと設置性』、(2)ケイデンス計測の有無を確認、(3)Zwift前提ならCog/Click対応を選ぶ、の3点。年末年始の“乗れない期間”を埋める投資としては費用対効果が高い時期です。",
+        "sources": [
+          {
+            "t": "Cyclingnews（タックス ネラ レビュー）",
+            "u": "https://www.cyclingnews.com/cycling-tech-components/smart-trainers/tacx-nera-smart-trainer-review/",
+            "d": "2026-12-14"
+          },
+          {
+            "t": "BikeRadar（ヴァンリールD500の仕様・価格）",
+            "u": "https://www.bikeradar.com/news/van-rysel-rcr-d500-smart-trainers",
+            "d": "2026-10-09"
+          }
+        ],
+        "status": "確定＝タックス ネラは12/14レビュー掲載。確定＝D500の公称仕様/価格。注＝D500の仕様ソースは2026-10発（価格は変動しうる）、主役レビューは12/14の新鮮ネタ。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、8本。クリスマス週で海外のロードは年末シクロクロスへ小休止、代わりに国内は年末商戦が本番です。ポガチャルの『コル・デ・ラテス事件』はついに警察調書までリーク、パリ〜ルーベ2027は仏大統領選と日程が衝突しかねず、逆風の業界でローズは増収——薄いネタで埋めず質を優先して8本に絞りました。",
     "cards": [
