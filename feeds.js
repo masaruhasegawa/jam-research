@@ -1,5 +1,179 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-25",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、7本。クリスマス明けで世界のロードは年末シクロクロスの山場、業界は『2026年の総括』ムード。ビッグ3対決の前哨から、消えたブランドの地図、カンパの代替わりまで、少数精鋭で。",
+    "cards": [
+      {
+        "id": "20261225-tarling-scholarship",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://domestique-cycling.b-cdn.net/production/2026/Live/CORVOS_00038865-055.jpg?width=1800&height=945&quality=75&crop=2000%2C1050%2C0%2C141",
+        "headline": "【🔥今日の一本・レース／人間ドラマ・12/22】亡き盟友フィンレー・ターリングの奨学金『第1号』にローリー・グラヴェル（19）——西ウェールズでライバルだった2人、夏の悲劇を越えて",
+        "layer1": "NSNが、8月のツアー・オブ・ポルトガルで車に跳ねられ亡くなった19歳フィンレー・ターリングを悼んで創設した『フィンレー・ターリング育成奨学金』の第1号に、同じ西ウェールズ出身のローリー・グラヴェル（19）を選んだ。2027年の所属先が無かった彼に、NSN育成チームでの練習・コーチング枠が与えられる。",
+        "layer2": "先回り——2人はジュニア時代、別々のクラブでしのぎを削り、やがてウェールズ代表として共にトラックを走った間柄。奨学金は毎年、15〜20歳のウェールズ人1名に非レース枠（シーズン後半のステアジール昇格の可能性つき）を与える仕組みで、選考はターリング家・ウェールズ連盟・チーム代表エルヴァーソンが担当。父マイケルは『フィンもきっと大喜びしたはず』と語った。クリスマスに届いた、喪失を“次の才能”へつなぐ話。",
+        "sources": [
+          {
+            "t": "Escape Collective",
+            "u": "https://escapecollective.com/nsn-announces-rory-gravelle-as-first-fin-tarling-scholarship-recipient/",
+            "d": "2026-12-22"
+          },
+          {
+            "t": "Domestique（奨学金創設）",
+            "u": "https://www.domestiquecycling.com/en/news/nsn-launch-scholarship-in-memory-of-finlay-tarling/",
+            "d": "2026-09"
+          }
+        ],
+        "status": "確定＝奨学金第1号＝グラヴェル（NSN発表）。背景のターリング事故は8/14ツアー・オブ・ポルトガル第8ステージ。"
+      },
+      {
+        "id": "20261225-hofstade-kuypers",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fcyclinguptodatecom%2Fimages%2F2026-12%2Fgerben-kuypers-wins-x2o-trofee-hofstade-2026-6b2a90a4c4aaf.jpg",
+        "headline": "【レース・CX／年末ブロック前哨・12/22】砂のホフスタデでクウパースが自己最高の独走勝利——ニースの“今冬無敗”が10位で途切れる",
+        "layer1": "12/22、砂浜コースのX2Oトロフィー・ホフスタデ（プラージュ・クロス）で、ヘルベン・クウパースが終盤の強烈なアタックから独走し、キャリア最高の勝利。2位ニーウェンハウス、3位にシリーズ首位ファントゥーレンハウト。今冬負け知らずだったティボー・ニースは脚が回らず10位に沈んだ。",
+        "layer2": "先回り——MvdP・WvAが不在の“谷間”レースで、若手クウパース（勝ちタイム57:25）が主役に躍り出た。読みどころはニースの失速で、これが明日からの年末ビッグ3対決（下の一本）の前にどう響くか。マサル目線：ビッグ3が出ないレースは勝者が入れ替わる＝CXの層の厚さが見える一戦、ショートの“前振り”に最適。",
+        "sources": [
+          {
+            "t": "Cyclingnews（結果）",
+            "u": "https://www.cyclingnews.com/races/x2o-trofee-hofstade-plage-cross-2026/elite-men/results/",
+            "d": "2026-12-22"
+          },
+          {
+            "t": "Cycling Up To Date",
+            "u": "https://cyclinguptodate.com/cyclocross/results-x2o-trofee-hofstade-2026-gerben-kuypers-solos-to-victory-as-thibau-nys-unbeaten-winter-ends-in-tenth-place",
+            "d": "2026-12-22"
+          },
+          {
+            "t": "DH Net",
+            "u": "https://www.dhnet.be/dernieres-depeches/2026/12/22/trophee-x2o-gerben-kuypers-triomphe-sur-la-plage-dhofstade-thibau-nys-battu-termine-10e-SXLVERFNAJEGFFWFSTAWNHATCA/",
+            "d": "2026-12-22"
+          }
+        ],
+        "status": "確定＝クウパース優勝・ニース10位（複数メディア一致）。"
+      },
+      {
+        "id": "20261225-yearend-cx-nys",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fcyclinguptodatecom%2Fimages%2F2025-02%2Fmathieuvanderpoel-woutvanaert-thibaunys-cyclocross-67a266de3b9a8.jpg",
+        "headline": "【レース・CX／年末3連戦本番・明日12/26〜】ガヴェレW杯＆ナミュール——ニース「彼らの“100%”にはほぼ勝てない。それでも、それが僕の目標だ」",
+        "layer1": "クリスマス明けから欧州CXは最大の山場へ。明日12/26はガヴェレのワールドカップでMvdPとWvAが今冬2度目の直接対決、翌27日ナミュール（WvAは追加参戦、MvdPは回避）、30日ディーヘムと続く。唯一“割って入れる”存在と目されるニースは「彼らが100%の力を出したら勝つのはほぼ不可能。でも、それでも勝つのが目標」と語る。",
+        "layer2": "先回り——ニースはホフスタデで10位と苦戦した直後だけに、ガヴェレの泥と上りで“ビッグ2”にどこまで食い下がれるかが焦点。父スヴェンはかねて『もしマシューに近づけるならガヴェレかバールだ』と語ってきた。女子はブラント／アルバラード／カサソラの三つ巴。マサル用：年末は“どこで観る”ガイドと、“なぜビッグ3は別格なのか”を潜って語るショートが伸びる時期。",
+        "sources": [
+          {
+            "t": "Cycling Up To Date（ニース談）",
+            "u": "https://cyclinguptodate.com/cycling/its-almost-impossible-to-beat-them-but-its-still-my-goal-thibau-nys-ready-for-van-der-poel-and-van-aert-with-growing-ambitions-on-the-road",
+            "d": "2026-12-22"
+          },
+          {
+            "t": "DH Net（ホフスタデ／ニース10位）",
+            "u": "https://www.dhnet.be/dernieres-depeches/2026/12/22/trophee-x2o-gerben-kuypers-triomphe-sur-la-plage-dhofstade-thibau-nys-battu-termine-10e-SXLVERFNAJEGFFWFSTAWNHATCA/",
+            "d": "2026-12-22"
+          }
+        ],
+        "status": "確定＝ガヴェレ12/26・ナミュール12/27・ディーヘム12/30、WvAはナミュール追加参戦。ニース発言は複数メディア。"
+      },
+      {
+        "id": "20261225-brands-bankrupt-2026",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://www.bicycleretailer.com/sites/default/files/images/article/haro_reissue_press_photo_b86.jpg",
+        "headline": "【経営メモ・市場／年末総括・12/23】『2026年に消えたブランド』総覧——関税＋過剰在庫で淘汰、ハロ11月Ch11・ラッドパワー身売り・ポルシェeBike撤退",
+        "layer1": "米Bicycle Retailerが年末恒例の『今年倒産・撤退したブランド』をまとめた。主因は関税と膨らんだ在庫。BMX名門ハロが11月に連邦破産法11条申請（負債3,140万ドル）、ラッドパワーは約1,490万ドルで身売り、ポルシェのeBike部門は約360人規模で撤退、Niner（リーナス）は休止、リンスキーやKHSの米流通も退場した。",
+        "layer2": "先回り——日本の棚に効く話も多い：伊ビアンキは9〜10月に債権者保護手続き入り（負債“最大1億ユーロ”規模の報道）、アチェル解体でラレー／ラピエールはクアンタ、ハイバイク／ゴースト／ヴィノラはBike Treeへ移る見込み。マサル経営メモ：淘汰の軸は①過剰在庫の値引き合戦②関税③eBike需要の変調。“生き残るブランドを選んで仕入れる”目がいっそう重要に。逆風下で価格競争力が際立つ中華カーボン勢には、むしろ追い風の構図。",
+        "sources": [
+          {
+            "t": "Bicycle Retailer（年末総括）",
+            "u": "https://www.bicycleretailer.com/industry-news/2026/12/23/facing-headwinds-many-brands-went-bankrupt-or-closed-during-tumultuous-2026",
+            "d": "2026-12-23"
+          },
+          {
+            "t": "Cycling Weekly（ビアンキ）",
+            "u": "https://www.cyclingweekly.com/news/is-bianchi-in-crisis-italian-bike-brand-restructures-amid-reports-of-eur100m-debt",
+            "d": "2026-11"
+          }
+        ],
+        "status": "確定＝各社の破産/撤退（Bicycle Retailer総括）。ビアンキの負債は“最大1億ユーロ”＝上限値の報道であり確定総額ではない点に注意。"
+      },
+      {
+        "id": "20261225-campagnolo-ceo",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://bikebiz.com/wp-content/uploads/e9e8fae9-1aaf-42b5-a1f4-9215634928af.jpg",
+        "headline": "【経営メモ・市場／老舗の世代交代・12月】カンパニョーロが創業家の代替わり——ダヴィデ・カンパニョーロが新CEO、ヴァレンティーノは名誉会長へ",
+        "layer1": "Escape Collective などの報道によれば、カンパニョーロの経営トップが交代。ヴァレンティーノ・カンパニョーロがCEOを退いて名誉会長となり、息子ダヴィデ・カンパニョーロが新CEOに就く“第3世代”への継承だという。先日の取締役会への外部人材（マッテオ・カッシーナら）登用に続く、体制固めの一手。",
+        "layer2": "先回り——背景にはピナレロ資本の下での再建と、13速で先行した機材戦略（2027はピナレロ＋スーパーレコード13でプロ復帰）がある。“家業”を越える経営へ舵を切る局面。マサル経営メモ：ハイエンド・コンポ／ホイールの名門がトップを刷新する＝在庫・保証・流通の継続性を見ておきたい取引先。固有名詞の最終確認は公式発表待ち。",
+        "sources": [
+          {
+            "t": "Escape Collective（Daily News）",
+            "u": "https://escapecollective.com/dailynews/",
+            "d": "2026-12-23"
+          }
+        ],
+        "status": "確定度・中＝CEO交代はEscape Collective報道ベース。※社名・役職・時期は公式一次ソースでの最終確認を推奨。"
+      },
+      {
+        "id": "20261225-china-rise-winspace",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/049bfbab-1534-41ac-9377-8960ec146e4a/596426b0-601b-4a3e-8d63-6c97eccd0b76/thumbnails/8f411048-f170-4cb5-b47c-b774a13fcba0.jpg?appId=32337f2f-7841-4ef6-a233-d1f001580530&platform=WEB&w=1200",
+        "headline": "【トレンド・機材勢力図／年末総括・12/16】2026“最大のテック”は中華ブランドの台頭——ワインスペースG5は本格グラベルで$4,799〜、価格差は2027も続く",
+        "layer1": "BikeRadarの年末テック総括で、今年いちばんの話題に挙がったのが“中華ブランドの台頭”。象徴がワインスペースの新グラベルG5——公称950gのカーボンフレーム、前58mmのタイヤクリアランス、完成車はシマノGRXで$4,799〜、SRAMフォースで$5,999と、大手の半額級。『この価格差は2027も続く』との見立てだ。",
+        "layer2": "先回り——Xでも日本のローディーが“中華の是非”でたびたび論争になるが、入口の噂の裏にあるのは業界の価格動向データ：大手が高価格化する一方、中華勢が性能×価格で会話を主導している。買う側の要注意は保証と購入経路（直販・並行）。マサル用：『安い＝怪しい』はもう古い、を“実測と保証”で語れると刺さる。うちの中華カーボン（8LIEN／CRW／YOELEO等）と自然に地続きの話題。",
+        "sources": [
+          {
+            "t": "BikeRadar（2026テック総括）",
+            "u": "https://www.bikeradar.com/features/tech/the-biggest-tech-stories-of-2026",
+            "d": "2026-12-16"
+          }
+        ],
+        "status": "確定＝G5の公称値・価格はBikeRadar総括。Xの論争は“入口”＝裏取りは業界の価格動向データ側で。"
+      },
+      {
+        "id": "20261225-first-chinese-carbon",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://delivery.velora.build/media/d6192cba-d54b-427b-9de2-026281e2d680/images/854e56b7-281f-4854-913f-cf5e133f70ac.jpg",
+        "headline": "【初中級・選び方／倒産ラッシュ時代の一手・12月】はじめての中華カーボン、どのブランドを選ぶ? “生き残る見極め”と保証の守り方",
+        "layer1": "老舗まで倒産・撤退が続く2026年末（上の一本）。初めての一台やホイールを中華カーボンで狙うなら、価格だけでなく『続くブランドか』『保証と購入経路』を見るのが今季の要点。ワインスペースのように性能×価格で評価を固めた新興もあれば、サポートの見えない直販もある。",
+        "layer2": "先回り——チェックは3つ：①国内に代理店／サポート窓口があるか（直販のみは保証・初期不良対応が自分任せになりやすい）②リム内幅・ハブ・スポーク構成（硬さ＝荒れ路面の乗り心地に直結、ステンレススポーク系は当たりが柔らかい傾向）③チューブレス運用の相性と実績。マサル用：うちは実店舗で組み付け・保証・アフターまで一本化できる＝“直販の不安”を消せるのが差別化。『安さ』でなく『安心して速くなれる』を軸に語りたい。",
+        "sources": [
+          {
+            "t": "Bicycle Retailer（倒産ラッシュの文脈）",
+            "u": "https://www.bicycleretailer.com/industry-news/2026/12/23/facing-headwinds-many-brands-went-bankrupt-or-closed-during-tumultuous-2026",
+            "d": "2026-12-23"
+          },
+          {
+            "t": "BikeRadar（中華台頭・価格）",
+            "u": "https://www.bikeradar.com/features/tech/the-biggest-tech-stories-of-2026",
+            "d": "2026-12-16"
+          },
+          {
+            "t": "Velo（中華ブランド地図・参考）",
+            "u": "https://veloracycling.com/features/chinese-road-bike-brands-2027",
+            "d": "2026-12-01"
+          }
+        ],
+        "status": "確定＝ブランド淘汰の文脈（Bicycle Retailer・12/23）。選び方は普遍ネタ＋直近の倒産ラッシュを起点にした指針。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、10本。クリスマス・イヴで海外のロードは年末シクロクロスとメルカートの残り火が主役、派手な新ネタは少なめなので無理に薄い記事で埋めず質優先で10本に絞りました。目玉はベルギーの『レムコ対ワウト』年間賞の決着、そして中国カーボンホイール横断テストでうちの取扱3ブランド（パーティクル・ファーズポーツ・ヨーレオ）がどう並んだか。経営メモは『2026年に自転車業界がやらかした8つ』——中華の過小評価と値付けの話は、そのままうちの売り場の追い風です。",
     "cards": [
