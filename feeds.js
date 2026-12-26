@@ -1,5 +1,173 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-27",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、8本。年末CX3連戦のヤマ場——昨日のガヴェレはファンデルプールが今冬5勝目、ワウトは5位に沈み、本日はMvdP欠場のナミュールでワウトが『空いた王座』を狙います。機材は『2027＝ビッグホイール＆中華の年』予測、市場は米ショップの年末商戦の本音まで潜りました。",
+    "cards": [
+      {
+        "id": "20261227-gavere-men",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/cMaYpGGTD2yBkA3FvUAgw7.jpg",
+        "headline": "【🔥今日の一本・レース／CX年末3連戦・昨日12/26】ガヴェレW杯、ファンデルプールが今冬5勝目——ニースを最後に11秒突き放す、ワウトは5位に沈む",
+        "layer1": "昨日12/26のCXワールドカップ・ガヴェレ（第6戦）で、ファンデルプールがティボー・ニースとの一騎打ちを制し今冬ワールドカップ5勝目。ニースが激坂で何度も仕掛けたが、7周目に木の根でバランスを崩しペダルのクリートを外し、そこで勝負あり。",
+        "layer2": "確定タイム＝MvdP 1:04:06／ニース+11秒（2位）／デル・グロッソ+18秒（3位）／フェルストリンゲ+22秒（4位）／ワウト・ファンアールトは+34秒の5位。見どころは『ニースの復調』——4日前12/22のホフスタデでは砂に沈んで10位だったのに、ガヴェレではMvdPに唯一食らいつく最速の対抗馬に戻った。MvdP『彼を引き離せるとは思わなかった』、ニース『マチューには付いていけなかったと思う』。",
+        "sources": [
+          {
+            "t": "Cyclingnews（男子リザルト）",
+            "u": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-gavere-2026/elite-men/results/",
+            "d": "2026-12-26"
+          },
+          {
+            "t": "DH Net（ホフスタデ10位・前哨）",
+            "u": "https://www.dhnet.be/sports/cyclisme/cyclo-cross/2026/12/22/cyclo-cross-seulement-10e-a-hofstade-thibau-nys-est-il-pret-pour-affronter-wout-van-aert-et-mathieu-van-der-poel-VBBTCQ7IHJHM7B4TCE52HBTNWQ/",
+            "d": "2026-12-22"
+          }
+        ],
+        "status": "確定＝順位・タイムはCyclingnews公式リザルト（12/26）。"
+      },
+      {
+        "id": "20261227-gavere-women",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/WYwJFVC6HknMXJwgCWBLan.jpg",
+        "headline": "【レース・CX／女子・昨日12/26】ガヴェレ女子はカサソラが『5連勝』で総合首位を独走——バクステッドが2位、世界王者ブランドは3位",
+        "layer1": "女子ガヴェレは“イタリアの新怪物”サラ・カサソラがワールドカップ5連勝。登りで抜け出して独走し、シリーズ総合リードをさらに広げた。",
+        "layer2": "確定タイム＝カサソラ 0:55:28／ゾーイ・バクステッド+1分30秒（2位）／ルシンダ・ブランド+1分31秒（3位）／フラドノヴァ+2分53秒／ファンアンローイ+3分00秒。世界王者ブランドは今季ワールドカップ未勝利が続き、ここまで全戦でカサソラに先着を許す苦しい展開。カサソラはコクサイデ・アントワープ等に続く連勝で、11年ぶりのイタリア女子W杯制覇から一気にシリーズの主役へ。",
+        "sources": [
+          {
+            "t": "Cyclingnews（女子リザルト）",
+            "u": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-gavere-2026/elite-women/results/",
+            "d": "2026-12-26"
+          }
+        ],
+        "status": "確定＝順位・タイムはCyclingnews公式リザルト（12/26）。"
+      },
+      {
+        "id": "20261227-namur-today",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fit/watermark:Picture%3A%20Sirotti/width:1920/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/cyclinguptodatecom/images/2026-09/wout-van-aert-in-action-at-the-2026-montreal-world-championships-6aba52bb97ba7.jpg@webp",
+        "headline": "【レース・CX／本日12/27】ナミュールW杯はファンデルプール欠場——『空いた王座』にワウト・ファンアールト、女子はカサソラ×ブランド×ピーテルセ",
+        "layer1": "本日12/27のCXワールドカップ・ナミュール（名物の激坂＋崖っぷちコース）はファンデルプールが欠場。急きょ出走を決めたワウト・ファンアールトが最大の注目で、他の名前が勝つなら大番狂わせという前評判。",
+        "layer2": "スタート時刻（CET）＝女子エリート13:40、男子エリート15:10。男子はニース（昨年2位）、ファントーレンハウト、デル・グロッソ、ニーウェンハウス、ワイセーレ、キュイペルス、オルツ、メイソンらが対抗。女子はカサソラ・ブランド・ピーテルセの“登り屋”対決と見られ、ファンエンペル、アルバラード、ファンアンローイ、シュライバーらも出走。配信は米FloBikes／英TNT、両レースともUCI公式YouTube。",
+        "sources": [
+          {
+            "t": "CyclingUpToDate（スタートリスト/観戦）",
+            "u": "https://cyclinguptodate.com/cycling/startlist-and-where-to-watch-in-usa-and-uk-namur-cyclocross-world-cup-2026-favourites",
+            "d": "2026-12-24"
+          }
+        ],
+        "status": "確定＝出走・スタート時刻（12/24時点のスタートリスト）。結果は本日判明。"
+      },
+      {
+        "id": "20261227-pieterse-skip-worlds",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fcyclinguptodatecom%2Fimages%2F2026-01%2Fcyclocross-puckpieterse-69775a4e7028e.jpg",
+        "headline": "【レース・人間ドラマ／12月】女王ピーテルセが『2026-27のCX世界選をスキップ』——今冬はわずか5戦、軸足はロードへ",
+        "layer1": "フェニックス・プレミアテックが発表した今冬のピーテルセのCX日程はわずか5戦で、1月のCX世界選には出ない。レインボージャージへの挑戦は今季も見送りとなる。",
+        "layer2": "日程は12/25ゾルダー・12/27ナミュール等で始まる短期集中型。チームは理由を明言しておらず、メディアは『ロード優先への移行』と推測している（※あくまで一社の推測）。裏付けとして、昨季はCX世界選で銅のあと、ロードでロンド・ファンフラーンデレン／フレーシュ・ワロンヌ／リエージュの表彰台に立っている。年末のナミュールは、その数少ない1戦として本日走る。",
+        "sources": [
+          {
+            "t": "CyclingUpToDate",
+            "u": "https://cyclinguptodate.com/cyclocross/five-races-and-thats-it-puck-pieterse-makes-a-tough-decision-to-skip-the-202627-cyclocross-world-championships",
+            "d": "2026-12-24"
+          }
+        ],
+        "status": "確定＝5戦日程・世界選不参加（チーム発表）。曖昧＝『ロード優先』の理由はメディア推測。"
+      },
+      {
+        "id": "20261227-nys-benchmark",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fcyclinguptodatecom%2Fimages%2F2026-11%2Fmvdp-wva-nys-6ae88d19efa12.png",
+        "headline": "【トレンド・CX勢力図／Xでも拡散・昨日12/26】“ポスト・マチュー”の筆頭はティボー・ニース——ガヴェレで唯一MvdPに食らいつき、「引退後の主役」論が過熱",
+        "layer1": "ファンデルプール・ファンアールトに唯一対抗できる若手として、ティボー・ニース（24）への期待がXや海外メディアで過熱。昨日12/26ガヴェレでもMvdPに最接近（+11秒）し、“世代交代”の議論に火がついた。",
+        "layer2": "ただし今季のニースは乱高下——11月はCX6戦6勝、12月はロード練習明けで12/22ホフスタデ10位、そしてガヴェレで復調。本人は『ロードで速くなるためにCXを減らす理由はない』と語る。裏取り＝『MvdP引退後の主役はニース＆デル・グロッソ』という論調は定着しつつあるが、現時点では期待先行で、“世代交代”の断定は禁物（※Xで話題、確定情報ではない）。ガヴェレでニースが最接近したのは公式リザルトで確定。",
+        "sources": [
+          {
+            "t": "CyclingUpToDate（世代交代論）",
+            "u": "https://cyclinguptodate.com/cyclocross/give-him-the-benefit-of-the-doubt-could-mathieu-van-der-poel-and-wout-van-aert-be-about-to-meet-their-match-in-cyclocross",
+            "d": "2026-12"
+          },
+          {
+            "t": "DH Net（ホフスタデ10位）",
+            "u": "https://www.dhnet.be/sports/cyclisme/cyclo-cross/2026/12/22/cyclo-cross-seulement-10e-a-hofstade-thibau-nys-est-il-pret-pour-affronter-wout-van-aert-et-mathieu-van-der-poel-VBBTCQ7IHJHM7B4TCE52HBTNWQ/",
+            "d": "2026-12-22"
+          }
+        ],
+        "status": "曖昧＝『世代交代』は論調・期待先行（※Xで話題、断定しない）。確定＝ガヴェレでニースがMvdPに最接近は公式リザルト。"
+      },
+      {
+        "id": "20261227-big-wheels-2027",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/049bfbab-1534-41ac-9377-8960ec146e4a/5552f329-d8f9-40dd-9879-8a6c4058bac5/thumbnails/b796033d-2727-47cc-a371-e94f308a1775.jpg?appId=32337f2f-7841-4ef6-a233-d1f001580530&platform=WEB&w=1200",
+        "headline": "【トレンド・機材予測／12/19】2027は『ビッグホイール元年』?——32インチ&ワイドリムがグラベル/MTBで拡大、タイヤ各社も続々投入",
+        "layer1": "英BikeRadarが『2027は大径ホイールと中華バイクの年』と予測（12/19）。2026年に話題化した32インチ（および年末に出た30.5インチ）が、オフロード中心にさらに広がると見る。",
+        "layer2": "具体的な動き＝タイヤは大陸系（コンチネンタル／シュワルベ／ヴィットリア／ピレリ／マキシス）が32インチを投入、ホイールはDTスイス／ニューメン／テラヴェイルが対応予定。ただし筆者は『700cや29erを置き換える話ではない』と釘を刺す——用途はMTB・グラベルの中〜大フレーム向けで、トゥオーバーラップの制約もある。ロード主体の国内勢には当面『対岸の新トレンド』として追えば十分。",
+        "sources": [
+          {
+            "t": "BikeRadar（オピニオン）",
+            "u": "https://www.bikeradar.com/features/opinion/2027-the-year-of-big-wheels-and-chinese-bikes",
+            "d": "2026-12-19"
+          }
+        ],
+        "status": "曖昧＝“予測”記事（各社の投入は予定ベース）。"
+      },
+      {
+        "id": "20261227-china-price-disruption",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://delivery.velora.build/media/d6192cba-d54b-427b-9de2-026281e2d680/images/854e56b7-281f-4854-913f-cf5e133f70ac.jpg",
+        "headline": "【経営メモ・市場／中華の価格破壊・12/19】X-Lab(XDS)・パルドゥス・クイックプロがプロ入り——GT8グラベル$3,199、フレームセット£1,795、大手比で明確に安い",
+        "layer1": "BikeRadarは『2027も中華コンプリートバイクの攻勢が続く』と指摘。XDS(X-Lab)・パルドゥス・クイックプロがそれぞれアスタナ・トタルエナジー・エウスカルテルを機材サポートし、ついにプロの土俵に乗った。",
+        "layer2": "具体価格＝X-Lab GT8グラベル$3,199、クイックプロ ER-Oneフレームセット£1,795／$2,099——いずれもジャイアント／トレックの同等品より明確に安い。パンダ・ポディウム等の越境直販も拡大中。ただし筆者は『各ブランドが正規代理店経由で各国展開を進めると、流通コストで“中華＝最安”の図式は崩れ始める』とも。うち（8LIEN／CRW等）にとっては、ただ安いだけでなく『安い×目利き×保証』で差別化できる好機と読める。",
+        "sources": [
+          {
+            "t": "BikeRadar（オピニオン）",
+            "u": "https://www.bikeradar.com/features/opinion/2027-the-year-of-big-wheels-and-chinese-bikes",
+            "d": "2026-12-19"
+          }
+        ],
+        "status": "確定＝価格・プロサポート体制はBikeRadar記事（12/19）。"
+      },
+      {
+        "id": "20261227-holiday-retail-usa",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://www.bicycleretailer.com/sites/default/files/images/article/sor26_laurie_0.jpg",
+        "headline": "【経営メモ・市場／年末商戦の現場・12/16】米ショップは「値引きで在庫を絞る」派と「横ばい覚悟」派に二分——一部サプライヤーは“卸値引き下げ”",
+        "layer1": "米BRAINの年末商戦アンケート（12/16）では、値引き・ギフトカード・レイアウェイで攻める店と、利益を守るため『あえて値引きしない』店に二分。多くが『前年並み（横ばい）』を見込むと答えた。",
+        "layer2": "注目は“卸の動き”——一部サプライヤーが年末商戦向けに卸値を下げたとの証言がある一方、『値下げは提案されただけ』『D2C直送にも送料を乗せてほしい』という小売の本音も。明るい材料は“高価格帯e-bike”で増収・増益になった店があったこと。全体ではPeopleForBikesが2026年の販売台数を『横ばい〜やや減』とし、シマノも北米の完成車販売は“弱いまま”と表現。日本のうちにも通じる構図＝値引き競争より『高付加価値×在庫を絞る』。",
+        "sources": [
+          {
+            "t": "Bicycle Retailer（BRAIN）",
+            "u": "https://www.bicycleretailer.com/industry-news/2026/12/16/state-retail",
+            "d": "2026-12-16"
+          }
+        ],
+        "status": "確定＝各店主の見通し・証言はBRAINアンケート（12/16）。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、7本。年末CXは本日ガヴェレで今冬3度目の『MvdP対WvA』、昨日のゾルダーはワイセーレがサプライズ優勝。機材は英バードが“オープンモールド公言”、国内は物価高倒産が過去最多——静かな年末ですが、刺さる一本を厳選しました。",
     "cards": [
