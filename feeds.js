@@ -1,5 +1,201 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-28",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、10本。年の瀬は光と影——昨日ナミュールでワウトが『772日ぶり』のCX勝利、その同じ日に訃報、コルナゴ創業者が94歳で逝去。レース4本に市場・ホイール・自衛ネタを添えて。",
+    "cards": [
+      {
+        "id": "20261228-colnago-dies",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/JWmcLmEoizTLkheW9wDVzF.jpg",
+        "headline": "【🔥今日の一本・経営メモ／業界の巨星墜つ・昨日12/27】コルナゴ創業者エルネスト・コルナゴが94歳で死去——メルクスのアワーレコード機を手で組み、ポガチャル5度のツールを支えた『イタリア自転車の象徴』",
+        "layer1": "昨日12/27、コルナゴの創業者エルネスト・コルナゴ氏が94歳で死去。1954年にカンビアーゴの小さな工房から創業し、カーボン・フレームジオメトリー・ディスク化と、時代ごとに機材を押し上げてきた『イタリア自転車の象徴』。Xでも世界中のメーカーや選手から追悼が一気に拡散した。",
+        "layer2": "先回り——「ひとつの時代が終わった」が実感。メルクスの1972年アワーレコード機（5.750kg）を手組みした職人であり、いまもポガチャル（UAE）がコルナゴで5度のツール・2度の世界選・13モニュメントを獲得。会社は2020年にアブダビの投資ファンドが取得しており、イタリアの名門も資本は中東、という業界の資本地図を象徴する存在でもあった。イタリア自転車競技連盟は『自転車の王』と悼んだ。※死因と正確な月日は現時点で未公表。",
+        "sources": [
+          {
+            "t": "Cyclingnews（Ernesto Colnago dies at 94）",
+            "u": "https://www.cyclingnews.com/pro-cycling/ernesto-colnago-dies-at-94/",
+            "d": "2026-12-27"
+          }
+        ],
+        "status": "確定＝12/27にコルナゴ公式と伊競技連盟が死去を発表、94歳／曖昧＝死因・正確な日付は未公表（※続報待ち）"
+      },
+      {
+        "id": "20261228-vda-namur",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/p2fnRdGZysa5pAJECNSMjg.jpg",
+        "headline": "【レース・CX／年末3連戦・昨日12/27】ワウト・ファンアールトがナミュールW杯で『772日ぶり』のCX勝利——MvdP不在の『空いた王座』を独走、壊れたシューズをこらえて",
+        "layer1": "昨日12/27のナミュールW杯エリート男子は、ファンデルプール欠場のなか、ワウト・ファンアールト（ヴィスマ）が終盤に抜け出して独走優勝。2025年1月デンデルモンデ以来『772日ぶり』のCX勝利で、今冬初めてMvdP不在のレースを制した。",
+        "layer2": "先回り——「棚ぼた」ではない。6秒あった先頭（デル・グロッソ、スパルフェル）を自分で追い、残り2周で仕掛けて独り旅に。しかも終盤に片方のシューズが完全に壊れるトラブルを抱えながら押し切った。本人は『頭を使うレースが好きだ。勝ちを争えるとやっぱり楽しい』。MvdP不在とはいえ、長い不振を自力で断ち切った一戦だ。",
+        "sources": [
+          {
+            "t": "Cyclingnews（Van Aert on ending nearly two-year CX win drought）",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/its-even-more-fun-if-you-can-compete-to-win-wout-van-aert-on-ending-nearly-two-year-cyclo-cross-win-drought-at-namur-world-cup/",
+            "d": "2026-12-27"
+          }
+        ],
+        "status": "確定＝VvA優勝・772日ぶりのCX勝利・MvdP欠場（Cyclingnews 12/27）"
+      },
+      {
+        "id": "20261228-brand-namur-women",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/WftuyQKLjipTwPuvUqpkcX.jpg",
+        "headline": "【レース・CX／女子・昨日12/27】ルシンダ・ブランドがナミュールで今季初勝利——カサソラの『W杯5連勝』はミスで止まる、26秒差",
+        "layer1": "女子ナミュールは2度の世界王者ルシンダ・ブランドが今季初勝利。総合首位サラ・カサソラは中盤のオフキャンバーで足を滑らせコースのネットに絡まり、ここで生まれた差を広げられて2位（26秒差）。カサソラの『W杯5連勝』が止まった。",
+        "layer2": "先回り——「カサソラ失速」ではなく、テクニカルで上回られた形。本人は『今日はルシンダが強かった。テクニカルな区間でも彼女が上だった』と脱帽しつつ『長い連勝だったから、むしろ満足』。総合首位は維持している。ブランドはテクニカルな下りを恐れず攻めて時間を稼いだ。",
+        "sources": [
+          {
+            "t": "Cyclingnews（Sara Carasola as five-race winning run ends at Namur）",
+            "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/it-was-already-a-really-long-streak-so-i-can-just-be-happy-sara-carasola-as-five-race-world-cup-winning-run-ends-at-namur/",
+            "d": "2026-12-27"
+          }
+        ],
+        "status": "確定＝ブランド優勝・カサソラ2位(26秒差)・5連勝ストップ、総合首位は維持"
+      },
+      {
+        "id": "20261228-sparfel-namur",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/wHpTkBCcf9DayuWKGv4WXP.jpg",
+        "headline": "【レース・CX／ポストMvdP世代・昨日12/27】20歳オーバン・スパルフェルがナミュールでキャリア最高4位——VvAに唯一食らいつき、U23W杯は総合首位",
+        "layer1": "ナミュールで最も目を引いた若手は、デカトロンの20歳フランス人オーバン・スパルフェル。優勝したファンアールトに唯一ついていき、エリートでキャリア最高の4位。U23ヨーロッパ王者で、U23W杯総合も首位（コクサイデ・ターボで優勝）だ。",
+        "layer2": "先回り——「まぐれ」ではなく地力。8周のなかで何度も先頭に出て主導権を握った。本人は『チャンピオンたちの邪魔をしないつもりだったけど、前で走れると分かって今日はいけると思った』『少し勝ちも信じていた。でもまだやることはある』。ニースに続く『ポストMvdP世代』の台頭を示す一戦になった。",
+        "sources": [
+          {
+            "t": "Cyclingnews（Aubin Sparfel career-best fourth at Namur）",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-still-have-a-little-work-to-do-aubin-sparfel-makes-his-mark-with-career-best-fourth-at-namur-world-cup/",
+            "d": "2026-12-27"
+          }
+        ],
+        "status": "確定＝スパルフェル4位(キャリア最高)・U23W杯総合首位"
+      },
+      {
+        "id": "20261228-geniets-driver",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/rRk6rF2X5EABBk8pYfowEY.jpg",
+        "headline": "【初中級・自己防衛／昨日12/27】プロのジェニエがトレーニング中に『ドライバーに暴行』され流血——欧州で反サイクリングが過熱、オコナーのひき逃げやスペインの鋲まきと同根",
+        "layer1": "グルパマ・FDJのケビン・ジェニエ（元ルクセンブルク王者）が昨日12/27、トレーニング中にドライバーと口論になり暴行を受け、流血した顔の画像を公開。『危険なほど幅寄せして止まり、殴ってきた』『自分はただ競技をしている人間だ。自転車に乗るというだけで身の安全を恐れるべきではない』と訴えた。",
+        "layer2": "先回り——これは単発ではない。記事はベン・オコナーのアンドラでのひき逃げ、スペイン・コル・デ・ラテス周辺の鋲まきや反サイクリング落書きなど、欧州で組織化しつつある『反自転車』の空気と結びつける。日本でも他人事ではない——ドラレコ／リアレーダーで記録、車間をもらえない時は無理に抜かせない位置取り、口論は避ける、が現実的な自衛。『我慢・敬意・車間で救える命がある』とジェニエ。",
+        "sources": [
+          {
+            "t": "Cyclingnews（Kevin Geniets injured following altercation with driver）",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/no-one-should-have-to-fear-for-their-safety-just-because-they-choose-to-ride-a-bike-groupama-fdj-uniteds-kevin-geniets-injured-following-altercation-with-driver/",
+            "d": "2026-12-27"
+          }
+        ],
+        "status": "確定＝12/27にジェニエがSNSで暴行被害を公表／曖昧＝場所・時刻・加害者の詳細は未公表"
+      },
+      {
+        "id": "20261228-tdu-velon-tracking",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/3gbdnSvkim9SpqTo9pm4tj.jpg",
+        "headline": "【トレンド・機材/安全テック／12/26】2027ツアー・ダウンアンダーで『リアルタイム選手データ＆安全トラッキング』が豪州初導入——Velonのオンバイク映像も",
+        "layer1": "12/26発表。2027シーズン開幕戦サントス・ツアー・ダウンアンダー（男子1/19-24、女子1/22〜）で、Velonによるリアルタイムの選手データ（速度・パワー・ケイデンス）、位置トラッキング『SaVe』、オンバイクやチームカーの映像が、豪州のWTレースで初めて導入される。",
+        "layer2": "先回り——「見せ物」だけではなく安全が主題。2024年の世界選で18歳フーラーが落車死して以降も、選手の標準化GPS追跡は未整備のまま。いまツール放送用・UCI×スイスタイミング・Velon（男子8チームが保有）の3系統が別々に走る『乱立』状態で、今回はレースコントロール支援＝安全にも使う一歩。ファンには中の視点、主催者には安全管理の実証台になる。",
+        "sources": [
+          {
+            "t": "Cyclingnews（Live rider data, safety tracking at 2027 Santos Tour Down Under）",
+            "u": "https://www.cyclingnews.com/pro-cycling/live-rider-data-safety-tracking-and-on-bike-footage-available-for-the-first-time-at-2027-santos-tour-down-under/",
+            "d": "2026-12-26"
+          }
+        ],
+        "status": "確定＝Velonが2027TDUで導入と発表／曖昧＝選手GPSの標準化は業界全体では未解決"
+      },
+      {
+        "id": "20261228-old-bike-build",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/Xe9jV9RfDpDWwqLiBPP7eJ.jpg",
+        "headline": "【パーツ・賢い楽しみ方／12/27】『旧車を組む方が新車よりずっと安くて簡単』——値上げ時代の逆張り、往年のデュラで7.2kgシングルスピード",
+        "layer1": "12/27のコラム。筆者は10代の頃のオルベア・ヴィテッセ（2005-06年・54cm）を約2年かけてeBayなどで往年のパーツを少しずつ集め、フラットバーのシングルスピードに再生（完成7.2kg）。177.5mmのデュラエース7800クランク＋7700エアロチェーンリング（54×21）など、当時物でシンプルに組んだ。",
+        "layer2": "先回り——新車がどんどん高くなる今の裏技。中古フレーム＋当時物のパーツを気長に探せば、個性のある一台が新車を買わずに成立する。『モダンなロードに比べてとても新鮮だった』。急がず楽しむのがコツで、整備の手間は要るがシンプルゆえのいじりやすさが魅力。値上げと在庫二極化の時代に、安く・自分で・長く遊ぶ選択肢として刺さる。",
+        "sources": [
+          {
+            "t": "Cyclingnews（Building old bikes is so much cheaper and easier）",
+            "u": "https://www.cyclingnews.com/cycling-tech-components/177-5mm-cranks-dura-ace-singlespeed-23mm-tyres-and-bmx-brake-levers-building-old-bikes-is-so-much-cheaper-and-easier/",
+            "d": "2026-12-27"
+          }
+        ],
+        "status": "確定＝筆者の実例コラム（主観の読み物）"
+      },
+      {
+        "id": "20261228-industry-bottom",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://www.firstcomponents.com/wp-content/uploads/2018/10/summary-2026-1024x319.png",
+        "headline": "【経営メモ・市場／業界は底打ちか・12月】欧州は『下げ止まり』、米国は未転換——『乗る人は増え、新車は売れない』2026年の自転車業界",
+        "layer1": "12月の業界総括（First Components）。市場は『フラット』＝悪化は止まったが回復もまだ、という見立て。欧州（独ZIV）は上期の新車販売が約+10%・eバイク約+2%で『最悪期は過ぎた』とCEO。一方で米国はPeopleForBikesが販売台数『横ばい〜微減』、北米の完成車は依然弱い。",
+        "layer2": "先回り——うちの売り場への読み。①シマノの在庫調整は徐々に進行中（部品売上は円ベースで+4.6%でも、数量では-0.5%＝円安頼み）。②独は販売台数3.8M（2025）で、2020年の5.1Mから大きく縮んだまま。③EYの専門家調査では50%が『1年内に成長』、38%が横ばい。つまり二極化と在庫消化はまだ続くが、投げ売り局面の出口は見え始めた。値付けは安売り合戦より、保証・整備で差を出すうちの型が効く局面。※台北ショー速報は前年比-10%近くの声もあり、楽観は禁物。",
+        "sources": [
+          {
+            "t": "First Components（Flat at the Bottom? The Bike Industry, December 2026）",
+            "u": "https://www.firstcomponents.com/flat-at-the-bottom-the-bike-industry-december-2026/",
+            "d": "2026-12"
+          }
+        ],
+        "status": "確定＝欧州は下げ止まり傾向・米は未転換（業界まとめ）／曖昧＝国内(日本)の年末確定統計は未発表、各社見通しは推計"
+      },
+      {
+        "id": "20261228-tudor-camp",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/GzamS3m6gRYJbDtNLZKujn.jpg",
+        "headline": "【レース・経営×人間ドラマ／12/23】カンチェラーラのチューダーが豪華合宿で描く長期ビジョン——デ・リエを4年契約、2029年WT昇格へ『焦らない育成』",
+        "layer1": "12/23、スペイン・テウラダの高級ウェルネスホテルで行われたチューダー・プロサイクリング（創設はカンチェラーラ、タイトルはスイスの高級時計）の合宿リポート。2022年創設→2023年2部→2026年は世界17位。狙いは『2029年のWT昇格』。",
+        "layer2": "先回り——豪華さと内紛と現実主義。昇降格制度ゆえ当面はUCIポイントが生命線で、スプリンター重視（デ・クレインら）はその現実の反映。目玉はアルノー・デ・リエの4年契約で『結果より育成を優先する長期戦』。グローブスはツールでステージ、23歳ロンデルはジロでGC、クングはクラシック復帰、アラフィリップは退団。『ライバルも強くなっている』とカンチェラーラは警戒する。野心と現実のバランスは上々、という評だ。",
+        "sources": [
+          {
+            "t": "Cyclingnews（Reflections from Tudor Pro Cycling training camp）",
+            "u": "https://www.cyclingnews.com/pro-cycling/training-camps/luxury-melodrama-and-a-worldtour-vision-reflections-from-tudor-pro-cyclings-training-camp-as-cancellaras-team-try-to-balance-long-term-ambition-with-short-term-pragmatism/",
+            "d": "2026-12-23"
+          }
+        ],
+        "status": "確定＝合宿リポート・契約と布陣（Cyclingnews 12/23）"
+      },
+      {
+        "id": "20261228-parcours-vibracore",
+        "genre": "wheel",
+        "genreLabel": "WHEEL",
+        "genreJa": "ホイール",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/wpCkVrVZN4NQbZWn4dBxFA.jpg",
+        "headline": "【ホイール・機材レビュー／12/21】パーカーズ最新『ストラーデGT』——再生カーボンで振動を減らすVibraCORE＆カーボンスポークで実測1,157g、だが「体感は微差」",
+        "layer1": "12/21のCyclingnewsレビュー。パーカーズの新ホイール『ストラーデGT』（前49.2/後54mm）は、リムのスポークベッドに再生カーボン（AFFT・体積比12〜15%）を混ぜる独自の振動減衰『VibraCORE』と、アルピナのカーボンスポークを採用。公称1,130g、実測1,157g（テープ込み）。価格は£2,499〜。",
+        "layer2": "先回り——「10〜15psi低圧相当は本当に効くのか?」。メーカー試験ではRMS振動エネルギーが4-12Hzで23%・20-50Hzで19%減。ただし評者の実走比較は主観で『違いは微差』、デュラエースC50より滑らかでMavic Comete並み、という評価。カーボンスポークも『鋼に対し剛性はさほど増えない（プロファイルと弾性が近いから）』とパーカーズ自身が説明——カーボンスポーク＝即・硬い/軽い、ではない点は、中華勢（うちのラインを含めカーボンスポーク化が進む）を見るときの冷静な物差しになる。価格競争は激烈だ。",
+        "sources": [
+          {
+            "t": "Cyclingnews（Parcours Strade GT wheelset review）",
+            "u": "https://www.cyclingnews.com/cycling-tech-components/wheels-tyres/parcours-strade-gt-wheelset-review/",
+            "d": "2026-12-21"
+          }
+        ],
+        "status": "確定＝公称1,130g/実測1,157g・VibraCORE仕様・価格（Cyclingnews 12/21）／曖昧＝振動減の体感は主観で「微差」"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、8本。年末CX3連戦のヤマ場——昨日のガヴェレはファンデルプールが今冬5勝目、ワウトは5位に沈み、本日はMvdP欠場のナミュールでワウトが『空いた王座』を狙います。機材は『2027＝ビッグホイール＆中華の年』予測、市場は米ショップの年末商戦の本音まで潜りました。",
     "cards": [
