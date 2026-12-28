@@ -1,5 +1,230 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-29",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、11本。年の瀬は動きが薄い日ですが、エヴェネプールが『石畳を下見』した一件を筆頭に、鮮度の立つネタだけを厳選しました。古ネタ埋めはしていません。",
+    "cards": [
+      {
+        "id": "20261229-evenepoel-roubaix-recon",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://cdn.mos.cms.futurecdn.net/wtcsn7PJtxVdu4xQvMjsbb.png",
+        "headline": "【🔥今日の一本・レース／Stravaから発覚・昨日12/28】エヴェネプールが『パリ〜ルーベの石畳を下見』——アランベール含む125kmを走破、だが「2027年は100%走らない」",
+        "layer1": "レムコ・エヴェネプールが北仏の石畳セクター（五つ星のアランベールの森、モン＝サン＝ペヴェルほか）を125km下見したことが、本人のStravaログから発覚しSNSで拡散。僚友ジャンニ・フェルメールシュと走った。ただし本人は『今年のルーベ出場は100%ない』と明言。",
+        "layer2": "では何のための下見か——これは『将来への布石』。2027年はミラノ〜サンレモに初出場し、軸足はツール・ド・フランス（コースはTT71km）。石畳は“いつか出る日”に備えた予習で、今季はクラシックで無理をしない構え。北の地獄に最強TT屋が本気で足を踏み入れる日が近いという“予告編”として読むのが正しい。先走って「今年ルーベ参戦」と報じるのは誤り。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/remco-evenepoel-scouts-paris-roubaix-cobbles-is-another-surprise-debut-coming/",
+            "d": "2026-12-28"
+          }
+        ],
+        "status": "確定＝石畳125km下見・2027ルーベ不出場を本人明言・MSR初出場予定／曖昧＝将来のルーベ出場時期は未定"
+      },
+      {
+        "id": "20261229-india-pune-worldtour",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/iYVxnqNZfnyWtKzcQpF6PG.jpg",
+        "headline": "【経営メモ・市場／自転車マネーの東進・昨日12/28】UAEがインド『バジャジ・プネ・グランツアー』に6名派遣——狙いは2032世界選の“偵察”、欧州がレースを失う一方でインドは巨費を投じる",
+        "layer1": "ポガチャルのUAEチーム・エミレーツXRGが、1/26〜31開催のバジャジ・プネ・グランツアー（今季UCI2.1に昇格・6ステージ）に6名を派遣。GMマチンが帯同し『2032年世界選手権への最初の顔合わせ』と発言。ポガチャル本人は不参加、WT勢はソレル／I.オリベイラ／フェルマークら3名＋Z世代3名。",
+        "layer2": "ショップ目線の読み：自転車の“成長マネー”がどこへ向かうかが見える。インドは2032年ロード世界選をプネに誘致し、レース用に413kmの新設道路へ約627億ルピー（£49M超）を投じる計画。欧州で老舗レースが資金難で続々中止になる（別カード参照）のと好対照で、競技・市場の重心がアジア／新興国へ動いている構図。日本のユーザーには直結しないが、業界の中長期の地図として押さえたい。",
+        "sources": [
+          {
+            "t": "Cyclingnews（UAE派遣）",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/tadej-pogacars-team-to-scout-2032-worlds-venue-in-indias-bajaj-pune-grand-tour-in-january/",
+            "d": "2026-12-28"
+          },
+          {
+            "t": "Cyclingnews（2032プネ世界選の背景）",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/why-are-the-road-world-championships-heading-to-india-in-2032-cycling-history-olympic-ambitions-and-uci-globalisation/",
+            "d": "2026-09-24"
+          }
+        ],
+        "status": "確定＝UAE6名派遣・2.1昇格・1/26-31開催・2032プネ世界選／曖昧＝新設道路の投資額は報道ベース"
+      },
+      {
+        "id": "20261229-nys-vs-bigtwo-road",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/hxdpiTZq9T4gREPfyzFb2g.jpg",
+        "headline": "【レース・CX／“ポストMvdP”の現実・12/24】ティボー・ニース『彼らが100%なら、勝つのはほぼ不可能——特にマチュー』——それでも毎日削り、2027は『ロードのクラシックに本格参戦』へ",
+        "layer1": "年末3連戦を前にニースが本音を吐露。『2人がフルコンディションなら勝つのはほぼ無理、とりわけマチュー』。それでも『少しでも勝ちにくくさせる』ため毎日取り組み、登りの多いコースに勝機を探すとした（この後ガヴェレ5勝目はMvdP、ナミュールはWvAで、ニースは届かず）。",
+        "layer2": "見落とされがちな本筋は“ロード転身”。ニースは2027年、リドル・トレックでロードのクラシックに本格参戦し、デビュー戦をE3サクソ・クラシック＆ドワーズ・ドール・フラーンデレンに据える。CXで『MvdPに唯一食らいつく男』が、春の石畳・丘陵へ軸足を移す——“ポストMvdP世代”の主戦場がCXからロードへ広がる節目。CXとロードの二足は『ミスの許容ゼロ、1度の落車や病気で季節が壊れる』とも。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/on-their-100-percent-top-level-its-almost-impossible-to-beat-them-thibau-nys-realistic-ahead-of-cyclo-cross-world-cup-battles-against-mathieu-van-der-poel-and-wout-van-aert/",
+            "d": "2026-12-24"
+          }
+        ],
+        "status": "確定＝本人コメント・2027ロードクラシック参戦（E3／ドワーズでデビュー）／曖昧＝CX世界選の去就"
+      },
+      {
+        "id": "20261229-cameron-mason-777tv",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/cF3Ywhhm9GKRFkKHSjGuP5.jpg",
+        "headline": "【レース・CX／英国の新星・12/24】キャメロン・メイソン（26）が777tvと『2029年2月まで』契約延長——ブレイク中のCX一本に絞り、アルペシン育成を離れる",
+        "layer1": "スコットランドのキャメロン・メイソンが、ブレイクスルーの今季の途中で777tv（CXチーム）と契約を延長。期限は2029年2月28日で、今季以降さらに2シーズンのCXをカバー。契約は“オフロード専念”で、所属していたアルペシン・プレミアテック育成チームを離れる。",
+        "layer2": "何が“ブレイク”か——11月のスーパープレスティージュ・ニールで初の大物勝利、グラスゴーの世界杯で表彰台。本人は『チームはずっと信じてくれた』『自分の限界を押し上げ、レガシーを築き続ける』と。MvdP／WvA／ニースのビッグネームの陰で、英国系CXの“次の顔”が腰を据えた形。ロードには当面広げず、CXのトップ定着に賭ける選択。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-want-to-consolidate-my-position-at-the-top-of-the-sport-cameron-mason-extends-contract-with-777tv/",
+            "d": "2026-12-24"
+          }
+        ],
+        "status": "確定＝2029/2/28までの延長・CX専念・アルペシン育成離脱／曖昧＝将来のロード参戦"
+      },
+      {
+        "id": "20261229-vdbreggen-sdworx",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/Q4udWK3graxzLfiKJ8UWk.jpg",
+        "headline": "【レース・女子／人間ドラマ・12/15】アンナ・ファンデルブレゲン（36）が『2028年まで』SD Worx延長——病に泣いた2026を越え「まだこのスポーツを終わりにする気はない」",
+        "layer1": "引退から復帰したファンデルブレゲンが、SD Worx・プロタイムと2028年末までの2年延長で合意。『ここ1年、競技を本当に楽しめた。まだ終わりにする気はない』。他チームからの誘いも断っての残留で、長引いた去就の憶測に決着。",
+        "layer2": "『病に泣いた2026』の中身：8月のツール・ド・フランス・ファムを体調不良で途中リタイアし、以後はシーズンを棒に。オランダ代表（世界選）からも外れた。一方で序盤はトロフェオ・ビンダ2位、ブエルタ・フェメニーナ総合2位＋ステージ1勝、ジロでステージTT勝利＋表彰台と好調だった。36歳が“もう一山”に賭ける決断。復帰組の息の長さは、女子界の層の厚さの証でもある。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://cyclingnews.com/pro-cycling/womens-cycling/im-certainly-not-done-with-it-yet-anna-van-der-breggen-moves-past-tough-end-to-2026-season-to-lock-in-for-another-two-years-with-sd-worx-protime/",
+            "d": "2026-12-15"
+          }
+        ],
+        "status": "確定＝2028年末まで延長・本人コメント・2026は病で途中離脱／曖昧＝2027の具体的レースプラン"
+      },
+      {
+        "id": "20261229-race-cancellations-2027",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/jyeSUV3vAGvERTMs8JTTTS.jpg",
+        "headline": "【経営メモ・市場／興行の資金難・12/9〜11】2027シーズンが始まる前から『開幕戦が中止』——仏GPラ・マルセイエーズが資金難で中止、メックス・ツアーやカタールも延期ラッシュ",
+        "layer1": "シーズン開幕を告げる仏GPラ・マルセイエーズ（第48回・1/31予定）が、開催2か月を切って中止に。『自治体支援の削減と複数スポンサーの撤退で、開催すれば財政の安定が脅かされる』と主催者。2028年の復帰を目指すとした。",
+        "layer2": "これは単発ではなく“波”：直近のまとめでは、メックス・ツアー／クラシカ・デ・ラ・レプブリカが予算再編で延期、ブエルタ・カナリアスは2028へ、ツール・ド・カタールは2028へ延期、アルーラ・ツアーは2027カレンダーから消失。興行そのものの資金が細っている。ショップ目線では、レース縮小＝競技の露出減＝“憧れ”起点の需要にじわり逆風、という連想が効く。欧州が興行を失う裏で、インドが巨費を投じる（別カード）対比も頭に。",
+        "sources": [
+          {
+            "t": "Cyclingnews（マルセイエーズ中止）",
+            "u": "https://www.cyclingnews.com/pro-cycling/racing/we-will-return-in-2028-long-standing-early-season-one-day-race-cancelled-amid-financial-difficulties/",
+            "d": "2026-12-09"
+          },
+          {
+            "t": "Cyclinguptodate（2027開幕前の中止・延期まとめ）",
+            "u": "https://cyclinguptodate.com/cycling/financial-struggles-geopolitical-tensions-and-cancelled-races-cycling-faces-a-worrying-start-to-2027",
+            "d": "2026-12-11"
+          }
+        ],
+        "status": "確定＝マルセイエーズ中止（2028復帰目標）・複数レース延期／曖昧＝各レースの復帰可否は未確定"
+      },
+      {
+        "id": "20261229-wild-weather-2027",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/QziqmkKdURcVjuQsgUpkPh.jpg",
+        "headline": "【トレンド・気候×レース／年末総括・12/26】2026は『異常気象でレースが短縮・中止』が常態化——猛暑・豪雨・雹、2027はさらに暑くなる予測",
+        "layer1": "サイクリング・ウィークリーの年末総括：2026はツアー・ダウンアンダーやツールの猛暑、バレンシアの嵐、ブエルタの雹など、天候がレースを繰り返し短縮・中立化・中止に追い込んだ年だった。予報は2027の一層の高温を示す。",
+        "layer2": "問題の核は“日程”。主催者は夏の酷暑シーズンからレースを動かすことを今のところ拒んでおり、『例外的（exceptional）がすぐに当たり前（norm）になりつつある』と記事は結ぶ。選手の安全・給水・タイムテーブルの再設計は2027以降の継続テーマ。遠い話に見えて、国内のサマーライドやイベント運営（熱中症対策・開催時間帯）にも通じる視点で、ショートや記事の切り口にしやすい。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/racing/we-were-running-to-local-bars-for-ice-from-heat-to-hail-this-was-a-season-of-wild-weather-and-next-year-we-can-expect-more",
+            "d": "2026-12-26"
+          }
+        ],
+        "status": "確定＝2026に天候起因の短縮・中止が頻発・2027高温予測／曖昧＝日程見直しの具体策は未定（主催者は現状維持姿勢）"
+      },
+      {
+        "id": "20261229-sam-brand-diabetes",
+        "genre": "beginner",
+        "genreLabel": "BEGINNER",
+        "genreJa": "初中級",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/bnX6cghUdpUvDSBbpq2U9N.jpg",
+        "headline": "【初中級・自転車の効能／人間ドラマ・12/23】『1型糖尿病はわが人生で最良の出来事』——マン島のサム・ブランドが語る、持病があっても走り・闘える理由",
+        "layer1": "マン島出身のプロ、サム・ブランド（直近10年でMSRに英国人最多出走）を紹介。10歳で1型糖尿病と診断。両親は『できないことは何もない』と活動を後押しし、トライアスロンで英国代表を経てロードへ。『糖尿病はわが人生で最良の出来事』と語る当事者の旗手。",
+        "layer2": "所属は“全員が1型糖尿病”のチーム・ノヴォ（2008年にチーム・タイプ1として発足）。ブランドは10シーズン目で、2027の目標は『1勝すること』（チームのロードUCI勝利は2022年が最後）。血糖管理と高強度運動を両立するプロがいる事実は、『持病や不安があっても自転車は始められる・続けられる』という初中級者への強いメッセージになる。健康効果（有酸素・体重・メンタル）と絡めて記事化しやすい普遍ネタ。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/racing/meet-the-manx-rider-who-races-with-diabetes",
+            "d": "2026-12-23"
+          }
+        ],
+        "status": "確定＝1型糖尿病・チーム・ノヴォ所属・2027は1勝が目標／曖昧＝来季の具体的レース日程"
+      },
+      {
+        "id": "20261229-figueira-gps-safety",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/P8koYzYiY29sinZkwcRX7m.jpg",
+        "headline": "【トレンド・安全テック／12/22】ポルトガルのプロレースが『全選手・全車両をGPS追跡』——タリング選手の死を受けた“安全第一”システムを導入",
+        "layer1": "ポルトガルのフィゲイラ・チャンピオンズ・クラシック（男子UCI1.Pro・2027年2/13開催）が、選手・バイク・乗用車など隊列の全車両をGPS追跡する『Safety First』システムの導入を発表。主催・治安当局・市民保護からなる管制センターで監視し、沿道の交差点にはボランティアも配置する。",
+        "layer2": "背景にあるのは安全意識の高まり。記事は、8月のツール・ド・ポルトガルで集団後方から千切れた19歳フィンレー・タリングが“レース外の車両”に衝突して亡くなった事故（捜査継続中）に触れる。『車両の位置を常時把握する』発想は、豪ツアー・ダウンアンダーのリアルタイム選手データ導入とも同じ流れ。安全テックは2027の明確なトレンドで、機材・運営の両面で商機にもなる。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/racing/the-safety-of-riders-must-be-a-priority-portuguese-pro-race-to-introduce-gps-tracking-for-all-riders-and-vehicles-in-convoy",
+            "d": "2026-12-22"
+          }
+        ],
+        "status": "確定＝GPS追跡システム導入発表・2027/2/13開催／曖昧＝タリング事故との因果（記事は関連づけるが“それが直接の理由”とは明言せず）"
+      },
+      {
+        "id": "20261229-roubaix-date-clash",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/jkR9QhYRRKJRoQSYELDTgn.jpg",
+        "headline": "【レース・カレンダー／続報12/24】パリ〜ルーベ2027が『仏大統領選と同日』に——ASO『落ち着いて最善策を探す』、前日の土曜開催案も浮上",
+        "layer1": "2027年のパリ〜ルーベ（男女）は当初4/11（日）予定だが、仏がメーデー回避のため大統領選第1回投票を同日に前倒し、日程が衝突。ASOのトゥオー副ディレクターは『落ち着いて最善の解を探す』とし、まだ日程変更は未確定。Sporzaは“前日4/10（土）開催”の可能性を報じた。",
+        "layer2": "簡単には動かせない事情：アムステル・ゴールドのデュムランは『1週間ずらすのは完全に不可能』と、2022年のような玉突き移動を否定。石畳の大一番が“土曜開催”になれば観戦・放送・選手のピーキングにも影響する。12/20に伝えた“衝突の恐れ”からの続報で、解は年明けに持ち越し。エヴェネプールの石畳下見（本日の一本）と合わせ、2027のルーベは話題先行で動き出している。",
+        "sources": [
+          {
+            "t": "Cycling Weekly",
+            "u": "https://www.cyclingweekly.com/racing/paris-roubaix-set-for-date-change-in-2027-due-to-french-election-clash",
+            "d": "2026-12-24"
+          }
+        ],
+        "status": "確定＝4/11が選挙と同日・ASOが検討中・土曜案報道／曖昧＝最終日程は未決定"
+      },
+      {
+        "id": "20261229-cx-newyear-guide",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/WAyy32wz5oNkmoeGX6DFC6.jpg",
+        "headline": "【レース・CX／年末年始観戦ガイド・12/28更新】年越しCXは『ディーヘム12/30→バール（GPスヴェン・ニス）1/1』——ディーヘムはワウト復帰・マチュー不在、年始は連戦ラッシュ",
+        "layer1": "年末年始のCX日程が確定。12/30ディーヘム（スーパープレスティージュ第7戦）はワウト・ファンアールトが出走する一方、マチュー・ファンデルプールは不在。1/1はCX伝統の“元日レース”バール＝GPスヴェン・ニス（X2Oトロフェー第6戦）。",
+        "layer2": "見どころの整理：マチュー不在のディーヘムは“誰が勝つか”が焦点で、ワウトやニース、デル・グロッソらの一戦。年始は1/2グッレヘム（SP第8戦）、1/3ゾンホーヴェン（世界杯第9戦）と連戦が続き、年越し〜三が日はCXが毎日のように動く。ショート・速報の“ネタの宝庫”期間。放送はSporza（無料）ほかで追える。マチューの年末年始の去就は今季CXの最大の関心事のまま。",
+        "sources": [
+          {
+            "t": "Cyclingnews（CX視聴ガイド・日程）",
+            "u": "https://www.cyclingnews.com/cycling-culture/streaming/how-to-watch-cyclo-cross-live-streams-tv-channels-and-schedule-for-all-races-and-major-championships-during-the-2026-27-season/",
+            "d": "2026-12-28"
+          }
+        ],
+        "status": "確定＝12/30ディーヘム（WvA出走・MvdP不在）・1/1バール・1/2グッレヘム・1/3ゾンホーヴェン／曖昧＝各戦の出走メンバー最終確定"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、10本。年の瀬は光と影——昨日ナミュールでワウトが『772日ぶり』のCX勝利、その同じ日に訃報、コルナゴ創業者が94歳で逝去。レース4本に市場・ホイール・自衛ネタを添えて。",
     "cards": [
