@@ -1,173 +1,152 @@
 {
-  "date": "2026-12-29",
-  "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、11本。年の瀬は動きが薄い日ですが、エヴェネプールが『石畳を下見』した一件を筆頭に、鮮度の立つネタだけを厳選しました。古ネタ埋めはしていません。",
+  "date": "2026-12-30",
+  "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。年末CXは『ポストMvdP世代』が主役を奪い合う48時間でした——ベルギーで大ブーイングを浴びた選手が、翌々日フランスの泥で笑う。レース・移籍・業界構造・国内マネーまで、新鮮なネタで固めました。",
   "cards": [
     {
-      "id": "20261229-evenepoel-roubaix-recon",
-      "genre": "race",
-      "genreLabel": "RACE",
-      "genreJa": "レース",
-      "hot": true,
-      "image": "https://cdn.mos.cms.futurecdn.net/wtcsn7PJtxVdu4xQvMjsbb.png",
-      "headline": "【🔥今日の一本・レース／Stravaから発覚・昨日12/28】エヴェネプールが『パリ〜ルーベの石畳を下見』——アランベール含む125kmを走破、だが「2027年は100%走らない」",
-      "layer1": "レムコ・エヴェネプールが北仏の石畳セクター（五つ星のアランベールの森、モン＝サン＝ペヴェルほか）を125km下見したことが、本人のStravaログから発覚しSNSで拡散。僚友ジャンニ・フェルメールシュと走った。ただし本人は『今年のルーベ出場は100%ない』と明言。",
-      "layer2": "では何のための下見か——これは『将来への布石』。2027年はミラノ〜サンレモに初出場し、軸足はツール・ド・フランス（コースはTT71km）。石畳は“いつか出る日”に備えた予習で、今季はクラシックで無理をしない構え。北の地獄に最強TT屋が本気で足を踏み入れる日が近いという“予告編”として読むのが正しい。先走って「今年ルーベ参戦」と報じるのは誤り。",
+      "id": "20261230-besancon-men",
+      "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": true,
+      "image": "https://cdn.mos.cms.futurecdn.net/q8aArt7GZdKhJoH9tDj6pj-2000-80.jpg",
+      "headline": "【🔥今日の一本・レース／CX世界杯ブザンソン・昨日12/29】デル・グロッソが『初のエリート世界杯優勝』で総合首位へ——ナミュールで大ブーイングを浴びた翌々日、泥のフランスで笑う。ニースは背中痛で2周リタイア",
+      "layer1": "12/29、UCIシクロクロス世界杯第8戦ブザンソン（仏）で、ティボー・デル・グロッソ（アルペシン）が今季初勝利かつ自身『初のエリート男子世界杯優勝』。ファントーレンハウトを6秒抑え、総合でも203点対199点で首位に立った。",
+      "layer2": "この勝利が効くのは、2日前のナミュール（12/27、ワウト・ファンアールトが772日ぶりCX勝利）で、2位のデル・グロッソが『約1万8千人の大観衆から猛ブーイング』を浴びていたから。本人は「どうやら着ているジャージが間違っていたらしい」と皮肉った（ワウト推し＋地元スパルフェル推しの観客）。その屈辱の翌々日に主役の座を奪い返した格好。一方、ナミュールで落車していたティボー・ニースは背中痛が悪化し6周中2周でリタイア、総合6位→8位に後退。ポストMvdP世代の明暗がくっきり出た年末だ。",
       "sources": [
-        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/pro-cycling/racing/remco-evenepoel-scouts-paris-roubaix-cobbles-is-another-surprise-debut-coming/", "d": "2026-12-28" }
+        { "t": "Cyclingnews（男子結果）", "u": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-besancon-2026/elite-men/results/", "d": "2026-12-29" },
+        { "t": "Domestique（ニース棄権）", "u": "https://www.domestiquecycling.com/en/news/it-was-quite-a-hit-thibau-nys-abandons-besancon-world-cup-as-namur-crash-takes-its-toll/", "d": "2026-12-29" },
+        { "t": "Domestique（ナミュールのブーイング）", "u": "https://www.domestiquecycling.com/en/news/ive-never-been-booed-that-loudly-tibor-del-grosso-reveals-the-other-side-of-van-aerts-namur-victory/", "d": "2026-12-28" }
       ],
-      "status": "確定＝石畳125km下見・2027ルーベ不出場を本人明言・MSR初出場予定／曖昧＝将来のルーベ出場時期は未定"
+      "status": "確定＝デル・グロッソ優勝・総合首位（203対199）・ニースDNF・ブーイングの件は本人コメント。"
     },
     {
-      "id": "20261229-india-pune-worldtour",
-      "genre": "market",
-      "genreLabel": "MARKET",
-      "genreJa": "市場",
-      "hot": false,
-      "image": "https://cdn.mos.cms.futurecdn.net/iYVxnqNZfnyWtKzcQpF6PG.jpg",
-      "headline": "【経営メモ・市場／自転車マネーの東進・昨日12/28】UAEがインド『バジャジ・プネ・グランツアー』に6名派遣——狙いは2032世界選の“偵察”、欧州がレースを失う一方でインドは巨費を投じる",
-      "layer1": "ポガチャルのUAEチーム・エミレーツXRGが、1/26〜31開催のバジャジ・プネ・グランツアー（今季UCI2.1に昇格・6ステージ）に6名を派遣。GMマチンが帯同し『2032年世界選手権への最初の顔合わせ』と発言。ポガチャル本人は不参加、WT勢はソレル／I.オリベイラ／フェルマークら3名＋Z世代3名。",
-      "layer2": "ショップ目線の読み：自転車の“成長マネー”がどこへ向かうかが見える。インドは2032年ロード世界選をプネに誘致し、レース用に413kmの新設道路へ約627億ルピー（£49M超）を投じる計画。欧州で老舗レースが資金難で続々中止になる（別カード参照）のと好対照で、競技・市場の重心がアジア／新興国へ動いている構図。日本のユーザーには直結しないが、業界の中長期の地図として押さえたい。",
+      "id": "20261230-besancon-women",
+      "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
+      "image": "https://cdn.mos.cms.futurecdn.net/eYBLC42RnGVxemc8re52k3.jpg",
+      "headline": "【レース・CX女子／ブザンソン・昨日12/29】ゾーイ・バクステッドが『初のエリート世界杯優勝』——泥まみれの難コースを独走、英国女子3人目のW杯勝者。カサソラは6位でも総合首位は死守",
+      "layer1": "同じブザンソンの女子エリートで、ゾーイ・バクステッド（キャニオン・スラム）が初周から抜け出して独走、47分47秒で自身『初のエリートCX世界杯優勝』。2位ルシンダ・ブランドに34秒差、3位は19歳の仏リゾン・デプレ。",
+      "layer2": "前日までの豪雨でコースは泥沼、本人いわく『泥祭り（mud fest）は本物だった』。周回は4周に短縮された。英国女子のW杯勝利は史上3人目。総合はサラ・カサソラ（伊）が6位でしのぎ首位をキープ、バクステッドが総合3位に浮上。3度のCX世界女王フェム・ファンエンペルは10位（次のカード参照）。",
       "sources": [
-        { "t": "Cyclingnews（UAE派遣）", "u": "https://www.cyclingnews.com/pro-cycling/racing/tadej-pogacars-team-to-scout-2032-worlds-venue-in-indias-bajaj-pune-grand-tour-in-january/", "d": "2026-12-28" },
-        { "t": "Cyclingnews（2032プネ世界選の背景）", "u": "https://www.cyclingnews.com/pro-cycling/racing/why-are-the-road-world-championships-heading-to-india-in-2032-cycling-history-olympic-ambitions-and-uci-globalisation/", "d": "2026-09-24" }
+        { "t": "Cyclingnews（女子結果）", "u": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-besancon-2026/elite-women/results/", "d": "2026-12-29" }
       ],
-      "status": "確定＝UAE6名派遣・2.1昇格・1/26-31開催・2032プネ世界選／曖昧＝新設道路の投資額は報道ベース"
+      "status": "確定＝バクステッド優勝・総合はカサソラ首位。"
     },
     {
-      "id": "20261229-nys-vs-bigtwo-road",
-      "genre": "race",
-      "genreLabel": "RACE",
-      "genreJa": "レース",
-      "hot": false,
-      "image": "https://cdn.mos.cms.futurecdn.net/hxdpiTZq9T4gREPfyzFb2g.jpg",
-      "headline": "【レース・CX／“ポストMvdP”の現実・12/24】ティボー・ニース『彼らが100%なら、勝つのはほぼ不可能——特にマチュー』——それでも毎日削り、2027は『ロードのクラシックに本格参戦』へ",
-      "layer1": "年末3連戦を前にニースが本音を吐露。『2人がフルコンディションなら勝つのはほぼ無理、とりわけマチュー』。それでも『少しでも勝ちにくくさせる』ため毎日取り組み、登りの多いコースに勝機を探すとした（この後ガヴェレ5勝目はMvdP、ナミュールはWvAで、ニースは届かず）。",
-      "layer2": "見落とされがちな本筋は“ロード転身”。ニースは2027年、リドル・トレックでロードのクラシックに本格参戦し、デビュー戦をE3サクソ・クラシック＆ドワーズ・ドール・フラーンデレンに据える。CXで『MvdPに唯一食らいつく男』が、春の石畳・丘陵へ軸足を移す——“ポストMvdP世代”の主戦場がCXからロードへ広がる節目。CXとロードの二足は『ミスの許容ゼロ、1度の落車や病気で季節が壊れる』とも。",
+      "id": "20261230-vanempel-reds",
+      "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
+      "image": "https://cdn.mos.cms.futurecdn.net/6TgKUSGh4MGDVtkgkqum3J-2100-80.jpg",
+      "headline": "【レース・人間ドラマ／女子CX・昨日12/29】フェム・ファンエンペルが告白『7年間、生理が来なかった』——RED-S（相対的エネルギー不足）が“1年の離脱”の正体だった",
+      "layer1": "3度のCX世界女王フェム・ファンエンペルが、YouTubeインタビューで、競技離脱の背景に『RED-S（スポーツにおける相対的エネルギー不足）』の診断があったと明かした。7年間生理が来ず、常に寒く、エネルギーもなかったという。",
+      "layer2": "本人は『自覚のないまま摂取エネルギーが足りていなかった』と説明。当初は「無月経はアスリートではよくあること」と言われたが、RED-S専門の婦人科医が診断。最大の懸念は『長期的な骨の健康』で、今はトレーニングを見直して対応している。2025年にヴィスマを離れメンタル面を理由に休養、現在はスペシャライズドTMRWで復帰（ブザンソン10位）。「この話がRED-Sをもっと広く話すきっかけになれば」。※減量を頑張る初中級〜女性ライダーにそのまま刺さる警鐘。食べて乗る、は基本。",
       "sources": [
-        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/on-their-100-percent-top-level-its-almost-impossible-to-beat-them-thibau-nys-realistic-ahead-of-cyclo-cross-world-cup-battles-against-mathieu-van-der-poel-and-wout-van-aert/", "d": "2026-12-24" }
+        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/i-didnt-have-a-period-for-seven-years-fem-van-empel-reveals-battle-with-red-s-was-behind-her-decision-to-step-away-from-cycling/", "d": "2026-12-29" }
       ],
-      "status": "確定＝本人コメント・2027ロードクラシック参戦（E3／ドワーズでデビュー）／曖昧＝CX世界選の去就"
+      "status": "確定＝本人が公にインタビューで告白。"
     },
     {
-      "id": "20261229-cameron-mason-777tv",
-      "genre": "race",
-      "genreLabel": "RACE",
-      "genreJa": "レース",
-      "hot": false,
-      "image": "https://cdn.mos.cms.futurecdn.net/cF3Ywhhm9GKRFkKHSjGuP5.jpg",
-      "headline": "【レース・CX／英国の新星・12/24】キャメロン・メイソン（26）が777tvと『2029年2月まで』契約延長——ブレイク中のCX一本に絞り、アルペシン育成を離れる",
-      "layer1": "スコットランドのキャメロン・メイソンが、ブレイクスルーの今季の途中で777tv（CXチーム）と契約を延長。期限は2029年2月28日で、今季以降さらに2シーズンのCXをカバー。契約は“オフロード専念”で、所属していたアルペシン・プレミアテック育成チームを離れる。",
-      "layer2": "何が“ブレイク”か——11月のスーパープレスティージュ・ニールで初の大物勝利、グラスゴーの世界杯で表彰台。本人は『チームはずっと信じてくれた』『自分の限界を押し上げ、レガシーを築き続ける』と。MvdP／WvA／ニースのビッグネームの陰で、英国系CXの“次の顔”が腰を据えた形。ロードには当面広げず、CXのトップ定着に賭ける選択。",
+      "id": "20261230-martinez-decathlon",
+      "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
+      "image": "https://domestique-cycling.b-cdn.net/production/CORVOS_00039469-685.jpg?width=1800&height=945&quality=75&crop=2000,1050,0,141",
+      "headline": "【レース・移籍／仏の大型構想・12/28報】レニー・マルティネス、2028年に『バーレーン→デカトロン』か——狙いは20歳セイシャスとの“仏ツール優勝ドリームチーム”",
+      "layer1": "レキップ報道として、レニー・マルティネス（2026ツール総合5位）が2028年からデカトロンCMA CGMへ移籍見込み（3年契約の報）。現契約はバーレーンと2027年末まで、つまり来季1年を残しての“予約”だ。",
+      "layer2": "デカトロン副GMシャルパンティエは『マルティネス＋ポール・セイシャス（20・ツール初出場で4位）』というフランス人GC二枚看板を公言。セイシャスはリース・ア・バイク／UAE／リドル・トレックも争奪中で、デカトロンは大型オファーを提示、決着は『2027年3月末まで』を目標とする。※フランス人によるツール総合制覇を狙う長期プロジェクトで、WTの勢力図を左右する動き。",
       "sources": [
-        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/i-want-to-consolidate-my-position-at-the-top-of-the-sport-cameron-mason-extends-contract-with-777tv/", "d": "2026-12-24" }
+        { "t": "Domestique（レキップ報を引用）", "u": "https://www.domestiquecycling.com/en/news/lenny-martinez-set-for-bahrain-exit-as-decathlon-plot-french-tour-de-france-dream-team/", "d": "2026-12-28" }
       ],
-      "status": "確定＝2029/2/28までの延長・CX専念・アルペシン育成離脱／曖昧＝将来のロード参戦"
+      "status": "曖昧＝報道段階、両者とも未発表・デカトロンは明言を避けた。金額・年数は報道ベース。※要裏取り。"
     },
     {
-      "id": "20261229-vdbreggen-sdworx",
-      "genre": "race",
-      "genreLabel": "RACE",
-      "genreJa": "レース",
-      "hot": false,
-      "image": "https://cdn.mos.cms.futurecdn.net/Q4udWK3graxzLfiKJ8UWk.jpg",
-      "headline": "【レース・女子／人間ドラマ・12/15】アンナ・ファンデルブレゲン（36）が『2028年まで』SD Worx延長——病に泣いた2026を越え「まだこのスポーツを終わりにする気はない」",
-      "layer1": "引退から復帰したファンデルブレゲンが、SD Worx・プロタイムと2028年末までの2年延長で合意。『ここ1年、競技を本当に楽しめた。まだ終わりにする気はない』。他チームからの誘いも断っての残留で、長引いた去就の憶測に決着。",
-      "layer2": "『病に泣いた2026』の中身：8月のツール・ド・フランス・ファムを体調不良で途中リタイアし、以後はシーズンを棒に。オランダ代表（世界選）からも外れた。一方で序盤はトロフェオ・ビンダ2位、ブエルタ・フェメニーナ総合2位＋ステージ1勝、ジロでステージTT勝利＋表彰台と好調だった。36歳が“もう一山”に賭ける決断。復帰組の息の長さは、女子界の層の厚さの証でもある。",
+      "id": "20261230-vuelta2027",
+      "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
+      "image": "https://domestique-cycling.b-cdn.net/production/2026/Men/UAE-Team-Emirates-XRG/CORVOS_00039267-078.jpg?width=1800&height=945&quality=75&crop=6000,3150,0,425",
+      "headline": "【レース・2027設計図／12/29報】ブエルタ2027ルートがほぼ固まる——『山頂フィニッシュ最大10回』、ポガチャルが唯一未制覇のGTを狙う",
+      "layer1": "スペイン紙AS報道として、1/14ルーゴでの発表を前にブエルタ2027のルートが大枠固まった。9/4サンティアゴ・デ・コンポステーラ発〜9/26マドリード着、山頂フィニッシュは『8〜10回（うち2〜3は新規）』、個人＋チームの2つのTT。",
+      "layer2": "舞台はスペイン北部を中心に3か国（西・ポルトガル・仏）18州。ピコン・ブランコが濃厚、トゥールマレー復帰も取り沙汰されるが確定ではない。ポガチャルは『唯一パルマレスに欠けるGT』として意欲を見せるが、間に母国オート＝サヴォワの世界選が挟まり、ツールからの回復はわずか6日。本人は『ツール後に決める。でも目標リストには確実に入っている』。",
       "sources": [
-        { "t": "Cyclingnews", "u": "https://cyclingnews.com/pro-cycling/womens-cycling/im-certainly-not-done-with-it-yet-anna-van-der-breggen-moves-past-tough-end-to-2026-season-to-lock-in-for-another-two-years-with-sd-worx-protime/", "d": "2026-12-15" }
+        { "t": "Domestique（AS報を引用）", "u": "https://www.domestiquecycling.com/en/news/pogacar-faces-up-to-ten-summit-finishes-as-details-of-2027-vuelta-route-emerge/", "d": "2026-12-29" }
       ],
-      "status": "確定＝2028年末まで延長・本人コメント・2026は病で途中離脱／曖昧＝2027の具体的レースプラン"
+      "status": "曖昧＝正式発表は1/14ルーゴ。ルート詳細・ポガチャル出場は報道/本人の意向ベース。"
     },
     {
-      "id": "20261229-race-cancellations-2027",
-      "genre": "market",
-      "genreLabel": "MARKET",
-      "genreJa": "市場",
-      "hot": false,
-      "image": "https://cdn.mos.cms.futurecdn.net/jyeSUV3vAGvERTMs8JTTTS.jpg",
-      "headline": "【経営メモ・市場／興行の資金難・12/9〜11】2027シーズンが始まる前から『開幕戦が中止』——仏GPラ・マルセイエーズが資金難で中止、メックス・ツアーやカタールも延期ラッシュ",
-      "layer1": "シーズン開幕を告げる仏GPラ・マルセイエーズ（第48回・1/31予定）が、開催2か月を切って中止に。『自治体支援の削減と複数スポンサーの撤退で、開催すれば財政の安定が脅かされる』と主催者。2028年の復帰を目指すとした。",
-      "layer2": "これは単発ではなく“波”：直近のまとめでは、メックス・ツアー／クラシカ・デ・ラ・レプブリカが予算再編で延期、ブエルタ・カナリアスは2028へ、ツール・ド・カタールは2028へ延期、アルーラ・ツアーは2027カレンダーから消失。興行そのものの資金が細っている。ショップ目線では、レース縮小＝競技の露出減＝“憧れ”起点の需要にじわり逆風、という連想が効く。欧州が興行を失う裏で、インドが巨費を投じる（別カード）対比も頭に。",
+      "id": "20261230-verona-f1",
+      "genre": "trend", "genreLabel": "TREND", "genreJa": "トレンド", "hot": false,
+      "image": "https://domestique-cycling.b-cdn.net/production/2026/Men/Lidl-Trek/CORVOS_00038688-210.jpg?width=1800&height=945&quality=75&crop=2000,1050,0,141",
+      "headline": "【トレンド・業界構造／年末インタビュー・12/29】カルロス・ベロナ『自転車界はF1化する』——“2部制の小さなリーグ”へ、巨大ブランドが流入する未来",
+      "layer1": "リドル・トレックのカルロス・ベロナが年末インタビュー（マルカ）で、WTはより少数精鋭・エリート化し『F1のような小さなリーグ』へ向かうと予測した。",
+      "layer2": "具体的には①小規模チームは消えるか別リーグへ、という2部構造②リドル・レッドブル・デカトロン・UAEのような世界的巨大ブランドが資金とインフラを持ち込み、さらに大企業を呼ぶ好循環③UCI任せでなく競技が自ら規律を作るべき（ただし上限＝リミットは必要）、という自己統治論。※“中華ブランドの価格破壊”と“巨大資本の集中”が同時進行する今の業界を読む補助線になる。",
       "sources": [
-        { "t": "Cyclingnews（マルセイエーズ中止）", "u": "https://www.cyclingnews.com/pro-cycling/racing/we-will-return-in-2028-long-standing-early-season-one-day-race-cancelled-amid-financial-difficulties/", "d": "2026-12-09" },
-        { "t": "Cyclinguptodate（2027開幕前の中止・延期まとめ）", "u": "https://cyclinguptodate.com/cycling/financial-struggles-geopolitical-tensions-and-cancelled-races-cycling-faces-a-worrying-start-to-2027", "d": "2026-12-11" }
+        { "t": "Domestique（マルカを引用）", "u": "https://www.domestiquecycling.com/en/news/everything-evolves-carlos-verona-predicts-that-pro-cycling-will-become-more-like-formula-1/", "d": "2026-12-29" }
       ],
-      "status": "確定＝マルセイエーズ中止（2028復帰目標）・複数レース延期／曖昧＝各レースの復帰可否は未確定"
+      "status": "確定＝本人の見解。ただし“予測”であり既定事実ではない。"
     },
     {
-      "id": "20261229-wild-weather-2027",
-      "genre": "trend",
-      "genreLabel": "TREND",
-      "genreJa": "トレンド",
-      "hot": false,
-      "image": "https://cdn.mos.cms.futurecdn.net/QziqmkKdURcVjuQsgUpkPh.jpg",
-      "headline": "【トレンド・気候×レース／年末総括・12/26】2026は『異常気象でレースが短縮・中止』が常態化——猛暑・豪雨・雹、2027はさらに暑くなる予測",
-      "layer1": "サイクリング・ウィークリーの年末総括：2026はツアー・ダウンアンダーやツールの猛暑、バレンシアの嵐、ブエルタの雹など、天候がレースを繰り返し短縮・中立化・中止に追い込んだ年だった。予報は2027の一層の高温を示す。",
-      "layer2": "問題の核は“日程”。主催者は夏の酷暑シーズンからレースを動かすことを今のところ拒んでおり、『例外的（exceptional）がすぐに当たり前（norm）になりつつある』と記事は結ぶ。選手の安全・給水・タイムテーブルの再設計は2027以降の継続テーマ。遠い話に見えて、国内のサマーライドやイベント運営（熱中症対策・開催時間帯）にも通じる視点で、ショートや記事の切り口にしやすい。",
+      "id": "20261230-power-passport",
+      "genre": "trend", "genreLabel": "TREND", "genreJa": "トレンド", "hot": false,
+      "image": "https://domestique-cycling.b-cdn.net/production/CORVOS_00039196-110.jpg?width=1800&height=945&quality=75&crop=2000,1050,0,141",
+      "headline": "【トレンド・アンチドーピング／年1総括・12/29】ITAの『パワーデータ・パスポート』試験、1年目の内側——11チーム・約60選手が参加、だが選手会は反対",
+      "layer1": "国際検査機関ITAが進める『縦断的パフォーマンス監視ツール（＝パワーデータ版パスポート）』の2年試験、その1年目の実態が報じられた。2026年に約60名・5チームで開始、その後6チーム加わり計11チームに拡大。",
+      "layer2": "匿名化した過去のパワーデータをケント大／UCLが分析してモデルを構築、将来は機器から自動収集するAPI構想も。1年目はモデル作りが中心で結論は未公表。ITAは『パワーデータはリスク評価と狙い撃ち検査の材料に使うだけで、それ単独で選手を処分しない』と強調。一方で選手会CPA会長アダム・ハンセンは『義務化されれば未提出に制裁が及ぶ』『レースのデータは文脈不足で誤判定を招く』と反対する。2027年に実データ提供へ進み、2027末〜2028完了見込み。",
       "sources": [
-        { "t": "Cycling Weekly", "u": "https://www.cyclingweekly.com/racing/we-were-running-to-local-bars-for-ice-from-heat-to-hail-this-was-a-season-of-wild-weather-and-next-year-we-can-expect-more", "d": "2026-12-26" }
+        { "t": "Domestique", "u": "https://www.domestiquecycling.com/en/news/power-struggle-inside-year-one-of-the-itas-power-data-passport-study/", "d": "2026-12-29" }
       ],
-      "status": "確定＝2026に天候起因の短縮・中止が頻発・2027高温予測／曖昧＝日程見直しの具体策は未定（主催者は現状維持姿勢）"
+      "status": "確定＝試験は進行中（1年目は結論なし）。賛否は当事者間で割れている。"
     },
     {
-      "id": "20261229-sam-brand-diabetes",
-      "genre": "beginner",
-      "genreLabel": "BEGINNER",
-      "genreJa": "初中級",
-      "hot": false,
-      "image": "https://cdn.mos.cms.futurecdn.net/bnX6cghUdpUvDSBbpq2U9N.jpg",
-      "headline": "【初中級・自転車の効能／人間ドラマ・12/23】『1型糖尿病はわが人生で最良の出来事』——マン島のサム・ブランドが語る、持病があっても走り・闘える理由",
-      "layer1": "マン島出身のプロ、サム・ブランド（直近10年でMSRに英国人最多出走）を紹介。10歳で1型糖尿病と診断。両親は『できないことは何もない』と活動を後押しし、トライアスロンで英国代表を経てロードへ。『糖尿病はわが人生で最良の出来事』と語る当事者の旗手。",
-      "layer2": "所属は“全員が1型糖尿病”のチーム・ノヴォ（2008年にチーム・タイプ1として発足）。ブランドは10シーズン目で、2027の目標は『1勝すること』（チームのロードUCI勝利は2022年が最後）。血糖管理と高強度運動を両立するプロがいる事実は、『持病や不安があっても自転車は始められる・続けられる』という初中級者への強いメッセージになる。健康効果（有酸素・体重・メンタル）と絡めて記事化しやすい普遍ネタ。",
+      "id": "20261230-retire2026",
+      "genre": "trend", "genreLabel": "TREND", "genreJa": "トレンド", "hot": false,
+      "image": "https://domestique-cycling.b-cdn.net/production/CORVOS_00039435-093.jpg?width=1800&height=945&quality=75&crop=2000,1050,0,141",
+      "headline": "【トレンド・年末総括／12/28】2026年、ペロトンから『500勝超』が去った——キンタナ・S.イェーツ・アラフィリップら46名が引退",
+      "layer1": "年末企画によると、2026年に男女のWT／プロチームから計46名が引退し、合算で『500勝超』がペロトンから消えた（記事タイトルは男子分の集計に相当）。",
+      "layer2": "主な引退：ナイロ・キンタナ（ジロ14・ブエルタ16覇者）、サイモン・イェーツ（25ジロ・18ブエルタ）、ジュリアン・アラフィリップ（2度の世界王者・19MSR）、ユンゲルス（18リエージュ）、モレマ（19ロンバルディア）。女子はムールマン・パシオ（引退女子最多49勝）、スプラット。※一時代の終わりであり、来季は“空いた勝ち星”を誰が拾うかという読み方もできる。",
       "sources": [
-        { "t": "Cycling Weekly", "u": "https://www.cyclingweekly.com/racing/meet-the-manx-rider-who-races-with-diabetes", "d": "2026-12-23" }
+        { "t": "Domestique", "u": "https://www.domestiquecycling.com/en/features/over-500-wins-leave-the-peloton-as-cyclings-stars-retire-in-2026/", "d": "2026-12-28" }
       ],
-      "status": "確定＝1型糖尿病・チーム・ノヴォ所属・2027は1勝が目標／曖昧＝来季の具体的レース日程"
+      "status": "曖昧＝総勝利数は記事内の集計表でもブレており正確な総数は不確か（記事も明記）。引退選手の顔ぶれは確定。"
     },
     {
-      "id": "20261229-figueira-gps-safety",
-      "genre": "trend",
-      "genreLabel": "TREND",
-      "genreJa": "トレンド",
-      "hot": false,
-      "image": "https://cdn.mos.cms.futurecdn.net/P8koYzYiY29sinZkwcRX7m.jpg",
-      "headline": "【トレンド・安全テック／12/22】ポルトガルのプロレースが『全選手・全車両をGPS追跡』——タリング選手の死を受けた“安全第一”システムを導入",
-      "layer1": "ポルトガルのフィゲイラ・チャンピオンズ・クラシック（男子UCI1.Pro・2027年2/13開催）が、選手・バイク・乗用車など隊列の全車両をGPS追跡する『Safety First』システムの導入を発表。主催・治安当局・市民保護からなる管制センターで監視し、沿道の交差点にはボランティアも配置する。",
-      "layer2": "背景にあるのは安全意識の高まり。記事は、8月のツール・ド・ポルトガルで集団後方から千切れた19歳フィンレー・タリングが“レース外の車両”に衝突して亡くなった事故（捜査継続中）に触れる。『車両の位置を常時把握する』発想は、豪ツアー・ダウンアンダーのリアルタイム選手データ導入とも同じ流れ。安全テックは2027の明確なトレンドで、機材・運営の両面で商機にもなる。",
+      "id": "20261230-rose-rockets",
+      "genre": "trend", "genreLabel": "TREND", "genreJa": "トレンド", "hot": false,
+      "image": "https://domestique-cycling.b-cdn.net/production/2026/Men/Unibet-Rose-Rockets/Groenewegen-Kittel.jpg?width=1800&height=945&quality=75&crop=1822,957,0,33",
+      "headline": "【トレンド・チーム経済／12/29】“YouTube発”のチームがWTへ——マルセル・キッテルが語る『ユニベット・ローズ・ロケッツ』1年目、メディア先行の新モデル",
+      "layer1": "元トップスプリンターのマルセル・キッテルがスプリントコーチとして2026年にペロトン復帰。『ユニベット・ローズ・ロケッツ』の1年目を振り返るインタビューが出た。",
+      "layer2": "注目は“成り立ち”——このチームはYouTubeチャンネル発でWTレベルの舞台まで到達し、専属メディアチームが映像を発信する“カメラ先行”の存在だ。1年目の最高はブルッヘでのグルーネウェーゲン初WT勝利、最低はジロ・ナポリの落車。UCIランク22位（6つ上昇）で2027年ツール招待の可能性を高めたが、最終判断はASO。※スポンサー数字は非公開だが、“コンテンツでファンを作り興行価値を上げる”という新しいチーム経済の実例。うちのSNS戦略にも通じる話。",
       "sources": [
-        { "t": "Cycling Weekly", "u": "https://www.cyclingweekly.com/racing/the-safety-of-riders-must-be-a-priority-portuguese-pro-race-to-introduce-gps-tracking-for-all-riders-and-vehicles-in-convoy", "d": "2026-12-22" }
+        { "t": "Domestique", "u": "https://www.domestiquecycling.com/en/news/a-positive-perfect-storm-inside-marcel-kittels-first-year-at-unibet-rose-rockets/", "d": "2026-12-29" }
       ],
-      "status": "確定＝GPS追跡システム導入発表・2027/2/13開催／曖昧＝タリング事故との因果（記事は関連づけるが“それが直接の理由”とは明言せず）"
+      "status": "確定＝インタビュー内容。財務の具体数値は非公開。"
     },
     {
-      "id": "20261229-roubaix-date-clash",
-      "genre": "race",
-      "genreLabel": "RACE",
-      "genreJa": "レース",
-      "hot": false,
-      "image": "https://cdn.mos.cms.futurecdn.net/jkR9QhYRRKJRoQSYELDTgn.jpg",
-      "headline": "【レース・カレンダー／続報12/24】パリ〜ルーベ2027が『仏大統領選と同日』に——ASO『落ち着いて最善策を探す』、前日の土曜開催案も浮上",
-      "layer1": "2027年のパリ〜ルーベ（男女）は当初4/11（日）予定だが、仏がメーデー回避のため大統領選第1回投票を同日に前倒し、日程が衝突。ASOのトゥオー副ディレクターは『落ち着いて最善の解を探す』とし、まだ日程変更は未確定。Sporzaは“前日4/10（土）開催”の可能性を報じた。",
-      "layer2": "簡単には動かせない事情：アムステル・ゴールドのデュムランは『1週間ずらすのは完全に不可能』と、2022年のような玉突き移動を否定。石畳の大一番が“土曜開催”になれば観戦・放送・選手のピーキングにも影響する。12/20に伝えた“衝突の恐れ”からの続報で、解は年明けに持ち越し。エヴェネプールの石畳下見（本日の一本）と合わせ、2027のルーベは話題先行で動き出している。",
+      "id": "20261230-tech-trends-jp",
+      "genre": "market", "genreLabel": "MARKET", "genreJa": "国内市場", "hot": false,
+      "image": "https://bikenewsmag.com/wp-content/uploads/2026/12/devlucasribeiro-techno-9826308.jpg",
+      "headline": "【国内市場・日本語メディアで話題／12/29】Bike News Mag『2026年に置いていきたい“不愉快な”機材トレンド9選』——フックレス・32インチ・電動ミニポンプに辛口",
+      "layer1": "日本語自転車メディアBike News Magが12/29、海外（Cyclingnews）の記事を翻案した『2026年に見送りたい機材トレンド9選』を公開。年末にPVを集めやすい“総括ネタ”だ。",
+      "layer2": "挙がった9つ：①条件不明のエアロ性能主張②過剰にエアロなエンデュランス車③32インチホイール④フックレスリム⑤電動ミニポンプ（電池トラブル）⑥ワイドすぎるフロントフォーク⑦小さすぎるサングラス⑧PFASフリー防水ジャケット（防水性能の妥協）⑨AIスマートグラス。※“新しい＝正義”への反動が年末に表面化。うちの売り場では『枯れて確実な機材（実直な中華カーボン／フックド＋クリンチャー運用）をすすめる』という接客の裏付けに使える。",
       "sources": [
-        { "t": "Cycling Weekly", "u": "https://www.cyclingweekly.com/racing/paris-roubaix-set-for-date-change-in-2027-due-to-french-election-clash", "d": "2026-12-24" }
+        { "t": "Bike News Mag（日本語・元ネタはCyclingnewsの意見記事）", "u": "https://bikenewsmag.com/2026/12/29/nine-cycling-tech-trends-to-leave-behind-in-2026/", "d": "2026-12-29" }
       ],
-      "status": "確定＝4/11が選挙と同日・ASOが検討中・土曜案報道／曖昧＝最終日程は未決定"
+      "status": "曖昧＝元はCyclingnewsの“意見”記事（賛否あり）。9項目の列挙内容は確定。"
     },
     {
-      "id": "20261229-cx-newyear-guide",
-      "genre": "race",
-      "genreLabel": "RACE",
-      "genreJa": "レース",
-      "hot": false,
-      "image": "https://cdn.mos.cms.futurecdn.net/WAyy32wz5oNkmoeGX6DFC6.jpg",
-      "headline": "【レース・CX／年末年始観戦ガイド・12/28更新】年越しCXは『ディーヘム12/30→バール（GPスヴェン・ニス）1/1』——ディーヘムはワウト復帰・マチュー不在、年始は連戦ラッシュ",
-      "layer1": "年末年始のCX日程が確定。12/30ディーヘム（スーパープレスティージュ第7戦）はワウト・ファンアールトが出走する一方、マチュー・ファンデルプールは不在。1/1はCX伝統の“元日レース”バール＝GPスヴェン・ニス（X2Oトロフェー第6戦）。",
-      "layer2": "見どころの整理：マチュー不在のディーヘムは“誰が勝つか”が焦点で、ワウトやニース、デル・グロッソらの一戦。年始は1/2グッレヘム（SP第8戦）、1/3ゾンホーヴェン（世界杯第9戦）と連戦が続き、年越し〜三が日はCXが毎日のように動く。ショート・速報の“ネタの宝庫”期間。放送はSporza（無料）ほかで追える。マチューの年末年始の去就は今季CXの最大の関心事のまま。",
+      "id": "20261230-katayama",
+      "genre": "market", "genreLabel": "MARKET", "genreJa": "国内市場", "hot": false,
+      "image": "https://domestique-cycling.b-cdn.net/production/WhatsApp-Image-2026-12-24-at-12.21.04.jpeg?width=1800&height=945&quality=75&crop=997,523,0,100",
+      "headline": "【国内市場・経営メモ／日本人マネー流入・12/29】バッソ＆コンタドールのチームに『片山右京』が株主参画——1月に“日本でイベント”、アジア資本を呼び込む構想",
+      "layer1": "イヴァン・バッソとアルベルト・コンタドールが運営するプロチーム（旧ポルティ、2027年は『Team Hayf Sports VisitMalta』）が、元F1ドライバー片山右京との提携後、投資家・スポンサーを募集中。片山のウキョウ・コンチネンタルを吸収し、片山が株主になった。",
+      "layer2": "片山はF1を97戦走った日本・アジアで著名な人物。2024年に欧州拠点を設け、今回の提携でアジア〜世界の資本に売り込む計画だ。『1月上旬に日本でイベント』を開き長期構想を公表予定。金融・AI・銀行系やファンドが関心との報も。高級バイクAurum等も擁する。2026年UCIチームランク25位・6勝でGTワイルドカード招待が有力。※欧州チーム×日本人資本という“お金の東進”の具体例で、国内の関心も呼びやすい。",
       "sources": [
-        { "t": "Cyclingnews（CX視聴ガイド・日程）", "u": "https://www.cyclingnews.com/cycling-culture/streaming/how-to-watch-cyclo-cross-live-streams-tv-channels-and-schedule-for-all-races-and-major-championships-during-the-2026-27-season/", "d": "2026-12-28" }
+        { "t": "Domestique", "u": "https://www.domestiquecycling.com/en/news/were-trying-to-build-something-new-and-unique-basso-and-contador-look-for-investors-and-sponsors-after-tie-up-with-ukyo-katayama/", "d": "2026-12-29" }
       ],
-      "status": "確定＝12/30ディーヘム（WvA出走・MvdP不在）・1/1バール・1/2グッレヘム・1/3ゾンホーヴェン／曖昧＝各戦の出走メンバー最終確定"
+      "status": "確定＝提携と片山の株主参画。投資家募集は進行中（詳細は1月の日本イベントで公表予定）。"
+    },
+    {
+      "id": "20261230-mvdp-200km",
+      "genre": "beginner", "genreLabel": "BEGINNER", "genreJa": "初中級", "hot": false,
+      "image": "https://domestique-cycling.b-cdn.net/production/CORVOS_00039548-101.jpg?width=1800&height=945&quality=75&crop=4618,2424,0,327",
+      "headline": "【初中級・トレーニング論／12/28】ファンデルプールが『楽にして』と言った翌日に“200km”——“やりすぎも毒”を体現、年末の過ごし方のヒント",
+      "layer1": "マチュー・ファンデルプールがガヴェレ勝利後に『コーチにもっと楽なスケジュールを頼む』と冗談を言った翌日、グラベルバイクで200km超のトレーニング。仲間が「コーチへの可愛い笑顔だけじゃ休みはもらえなかったか」とストラバで茶化した。",
+      "layer2": "本人は『ガヴェレでキツい練習週の影響が出た。良いものも、ときに多すぎる』。ナミュールW杯を飛ばしたのも年末に長い乗り込み時間を作るため。『レースしすぎず、世界選にピークを合わせたい』と選択的に出走している。※トップ選手でも“詰め込みすぎ＝不調”を避ける。年末年始に距離を欲張る我々アマチュアにも、メリハリ（長く乗る日と休む日を分ける）という同じ原則が効く。復帰は1/3ゾンホーフェン。",
+      "sources": [
+        { "t": "Domestique", "u": "https://www.domestiquecycling.com/en/news/mathieu-van-der-poels-plea-for-a-lighter-workload-ends-with-a-200km-training-ride/", "d": "2026-12-28" }
+      ],
+      "status": "確定＝本人コメント・練習仲間の投稿。"
     }
   ]
 }
