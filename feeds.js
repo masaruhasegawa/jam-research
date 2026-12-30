@@ -1,5 +1,187 @@
 window.LISA_FEEDS = [
   {
+    "date": "2026-12-31",
+    "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、9本。年末でニュースは静かなので、無理に古ネタで埋めず『質で拾う』方針にしました。昨日今日発を主役に。『今日の一本』はファンデルプールが家族のために元日クロスを飛ばす話——祖父はプリドール、1月には第一子誕生予定。あとはブランドの年末独走、ポガチャル＆フォレリングの歴史的“ダブル受賞”、台湾発『業界2027回復』シグナルまで。良い年末を。",
+    "cards": [
+      {
+        "id": "20261231-mvdp-family-newyear",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": true,
+        "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fit/watermark:instagram/width:1920/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/www.indeleiderstrui.nl/images/2026-12/mathieu-van-der-poel-david-van-der-poel-moeder-mama-corinne.png@webp",
+        "headline": "【🔥今日の一本・レース／人間ドラマ・昨日12/30】ファンデルプールが『4年ぶりに元日クロスを飛ばす』——母（プリドールの娘）の誕生日を家族と、1月には第一子誕生予定",
+        "layer1": "マチュー・ファンデルプールは12/29のレースを回避し、母コリンヌの誕生日を兄ダヴィドら家族と祝った。レースが入らない12/29は『2022年以来初めて』。ガヴェレ（12/26）勝利のあと1週間の休養に入っている。",
+        "layer2": "母コリンヌは名選手レイモン・プリドールの娘＝“万年2位の帝王”の血筋。年末年始の予定はこう組まれている——ディーヘム（12/30）とバール（1/1）は欠場、1/3ゾンホーフェンで復帰。その後は婚約者ロクサンヌの『第一子（娘）出産』が1月に控えるため再び中断し、1/23ハム→1/24ホーヘルハイデ（地元）を経て、オーステンデ世界選で王座防衛を狙う。この飛び飛びの日程が『春のクラシック＝ロードシーズンにどう響くか』が早くも論点に。",
+        "sources": [
+          {
+            "t": "IDL ProCycling",
+            "u": "https://www.idlprocycling.com/cycling/van-der-poel-brothers-mathieu-and-david-unite-to-celebrate-mothers-birthday-as-a-family",
+            "d": "2026-12-30"
+          }
+        ],
+        "status": "確定＝12/29回避・年末年始の出走予定（ディーヘム/バール欠場→1/3ゾンホーフェン復帰）／曖昧＝出産に伴う中断の細かい日程は本人申告ベース"
+      },
+      {
+        "id": "20261231-diegem-women-brand",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/AwQafftZbFWDEe2LsSXw6n.jpg",
+        "headline": "【レース・CX女子／ディーヘム・昨日12/30】ルシンダ・ブランドが『年末最後の夜クロスを独走』——ピーテルセに44秒差、2026年を“高音符”で締める",
+        "layer1": "スーパープレスティージュ第50回ディーヘム（夜間）女子は、ルシンダ・ブランドが明確な差で独走優勝。2位プック・ピーテルセ（+44秒）、3位アニーク・ファンアルフェン（+1分29秒）、4位ファンデルハイデン、5位ベツェマ。",
+        "layer2": "ブランドは今季ここまで浮き沈みがあったが、年末ブロックの最後で“らしい”パワー勝ち。次戦は元日のGPスヴェン・ニス（バール）で、ここはファンデルプール不在（1/3ゾンホーフェン復帰）＝ワウト・ファンアールトとブランドが主役、しかもチームは新名『バロワーズ・ゴラッツォ・ライオンズ』の新ジャージで初陣。なお同日の“男子ディーヘム”は現地20時（＝JST翌4時）発走で、本稿執筆時点では結果が未確定（ワウトが最有力・要続報）。",
+        "sources": [
+          {
+            "t": "Cyclingnews（女子リザルト）",
+            "u": "https://www.cyclingnews.com/races/superprestige-diegem-2026/elite-women/results/",
+            "d": "2026-12-30"
+          },
+          {
+            "t": "IDL ProCycling",
+            "u": "https://www.idlprocycling.com/cyclo-cross/brand-ends-the-year-on-high-note-with-dominant-victory-over-pieterse-and-van-alphen-in-diegem",
+            "d": "2026-12-30"
+          }
+        ],
+        "status": "確定＝女子ブランド優勝・ピーテルセ+44秒。男子は20時CET発走で執筆時点未確定（要続報）"
+      },
+      {
+        "id": "20261231-caudell-extension",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/AhVKbXQcUzTcx4qDshRFcT.jpg",
+        "headline": "【レース・人間ドラマ／米国の20歳・12/30】『今年いちばんの勝利は自転車の外にあった』——瀕死の落車から生還したカウデル、ファクターと“2029年まで”契約延長",
+        "layer1": "米国の20歳エズラ・カウデル（ジョージ・ヒンカピーのProTeam＝モダン・アドベンチャー・ファクター）が、3年＝2029年まで契約延長。8/30フィラデルフィアの大落車で顔面・肋骨・頸部骨折、肺損傷、脳・脊髄損傷を負い、1か月入院していた。",
+        "layer2": "多くは回復したが、左腕に神経障害が残り一部の動きが制限される。12月には自転車に復帰しトレーニング＆リハビリ継続中。チームは『プレッシャーも期待もかけず』復帰時期は本人の身体に委ね、復帰レース日程は未設定。標高キャンプ（コロンビア・メデジン）にも招待。ヒンカピー『あと3年、彼と一緒にやれて嬉しい』。結果速報ではなく“競技の外側の勝利”を拾える一本。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/ezra-caudell-extends-with-modern-adventure-factor-racing-through-2029-as-he-focuses-on-healing-process-to-regain-the-use-of-his-body-limbs-and-brain/",
+            "d": "2026-12-30"
+          }
+        ],
+        "status": "確定＝3年契約延長・容体は回復途上（左腕に神経障害残存）"
+      },
+      {
+        "id": "20261231-champions-of-champions",
+        "genre": "race",
+        "genreLabel": "RACE",
+        "genreJa": "レース",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/mYX4RThtpn6RficjwfbZF7.jpg",
+        "headline": "【レース・年間表彰／12/29】ポガチャル＆フォレリングが仏レキップ『年間チャンピオン・オブ・チャンピオンズ』——史上初の“自転車2人同時”受賞、記録ずくめの2026",
+        "layer1": " L'Equipe の2026年“チャンピオン・オブ・チャンピオンズ”に、男子ポガチャル（823点、2年連続）と女子フォレリング（994点、女子自転車選手として初）が選出。同賞で自転車選手が2人同時に選ばれるのは史上初で、仏スポーツ男子賞はセイシャス＝“自転車の総なめ”に。",
+        "layer2": "ポガチャルの根拠：ツール5勝目（最多タイ）、ミラノ〜サンレモ初制覇、ロンド3勝目、リエージュ4勝目、パリ〜ルーベ2年連続2位、スイス/ロマンディ/ストラーデ。男子で同賞を獲った自転車選手は1989年ルモン以来わずか2人目。フォレリング：ロンド/リエージュ/オムロープ/フレーシュ、世界＆欧州ロード二冠、ジロ・ドンネ初制覇、ツール・ド・フランス・ファム“史上初の2勝目”。数字で裏打ちされた“2026の総括”。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/tadej-pogacar-and-demi-vollering-crowned-lequipes-champions-of-champions-for-2026-after-record-breaking-seasons/",
+            "d": "2026-12-29"
+          }
+        ],
+        "status": "確定＝投票結果・受賞理由"
+      },
+      {
+        "id": "20261231-baloise-golazo-lions",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/2dSJ3G5RS7P6NBcFKXfmEc.png",
+        "headline": "【経営メモ・市場／チーム興行の内実・12/30】スヴェン・ニスのCXチームが『土壇場でタイトルスポンサー確保』——清掃会社が撤退、“レース主催会社”ゴラッツォが救済、元日バールから新名に",
+        "layer1": "ティボー・ニース＆ルシンダ・ブランドが所属するスヴェン・ニスのCXチームが、2026年末で共同タイトルスポンサー『Het Poetsbureau（清掃代行）』撤退の穴を、土壇場でゴラッツォ（スポーツマーケ／レース主催会社）が埋めて新名『バロワーズ・ゴラッツォ・ライオンズ』に。新名は金曜から、新ジャージは2027年入りで、初陣は元日のGPスヴェン・ニス。",
+        "layer2": "ゴラッツォは元々は小さなジャージ協賛＆育成チーム（Golazo Young Lions）のタイトル協賛だった。注目点は“UCI CX世界杯のラウンドも運営する主催会社が、トップチームを事実上抱える”構図＝同じ会社が自社開催レースに出る自チームを持つという利益相反の芽。トレック/SRAM/Vermarc/100%は残留、エレクトロ・ローテルスやOmoda-Jaecooも参画。マサル目線では『トップCXチームですら資金は綱渡り＝業界の絞り込みの表れ』。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/new-title-sponsor-found-for-thibau-nys-and-lucinda-brands-cyclo-cross-team-with-new-identity-to-take-hold-on-new-years-day/",
+            "d": "2026-12-30"
+          }
+        ],
+        "status": "確定＝スポンサー確定・新名/新ジャージは元日から"
+      },
+      {
+        "id": "20261231-taiwan-industry-2027",
+        "genre": "market",
+        "genreLabel": "MARKET",
+        "genreJa": "国内市場",
+        "hot": false,
+        "image": "https://images.ctee.com.tw/newsphoto/2026-12-27/1024/A02AA2_PictureItem_Clipping_06_4.jpg",
+        "headline": "【経営メモ・市場／業界の潮目・台湾発12/27】自転車業界は『2027年に回復へ』——欧米の流通在庫が正常化、ジャイアント・メリダ・KMCが“先に恩恵”",
+        "layer1": "台湾・工商時報（12/27）：約3年に及んだ在庫調整を経て、欧米の流通在庫が正常水準へ戻りつつあり、ブランドが発注を再開。完成車・部品の受注が回復基調で、2027年に新たな成長局面入りと予測。恩恵を先に受けるのは二大メーカーの巨大（ジャイアント）・美利達（メリダ）と、チェーン大手の桂盟（KMC）。",
+        "layer2": "数字の裏取り：ジャイアントは1〜11月売上NT$543.8億（前年比−4%、減少幅は四半期ごとに縮小）、米CBPが台湾工場への差止命令（WRO）を12/16解除＝繰り延べ米国受注が2027に戻る見込み。メリダは第3四半期の税引後利益NT$8.2億（−43%）だが欧州は+14%で、“型落ち在庫が新型の足を引っ張らないよう意図的に出荷を絞る”方針。KMCは1〜11月売上+15.35%とメーカーを上回る。マサル向け含意：在庫調整が一巡＝2027は新型が戻り、“型落ち処分は最終局面”。日本の仕入れ値・納期も正常化方向だが、メリダの出荷絞りは“新型価格を守る”意図＝過度な値下げ期待は禁物。",
+        "sources": [
+          {
+            "t": "工商時報（Commercial Times）",
+            "u": "https://www.ctee.com.tw/news/20261227700038-430502",
+            "d": "2026-12-27"
+          }
+        ],
+        "status": "確定＝各社の決算数字・WRO解除（12/16）／曖昧＝2027回復は投資家向けの見通し"
+      },
+      {
+        "id": "20261231-vanrysel-d500",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/kSKgWYDHDDDyU9axuFtH94.jpg",
+        "headline": "【パーツ・コスパ室内トレ／12/22評】デカトロンのヴァンリール『D500』スマートトレーナー——実売5万円級で40/50点、“ERGの死のスパイラル”に注意",
+        "layer1": "ヴァンリール（デカトロン）のダイレクトドライブ型D500は£399.99/$499.99（Zwift Cog & Click同梱）。精度±2.5%、最大1,500W、最大勾配15%、13.6kg、Bluetooth FTMS＋ANT+。Cyclingnewsは40/50点で『とても良くできた一台』、見た目はワフーKICKR Core 2似。",
+        "layer2": "弱点も明記：電源を抜くまで青ランプが点滅し続ける／ERGモードでケイデンスが落ちると“死のスパイラル”に陥る／15%・1,500Wの上限は強い選手には物足りない場合あり。入門のD100は精度が落ち600W止まり。マサル向け：中位機が“実用精度”のまま5万円級まで降りてきた＝室内トレ入門のハードルがさらに低下。年末年始の“寒くて乗れない日”対策の現実解。",
+        "sources": [
+          {
+            "t": "Cyclingnews（レビュー）",
+            "u": "https://www.cyclingnews.com/cycling-tech-components/smart-trainers/cycling-tech-components/smart-trainers/van-rysel-d500-smart-trainer-review/",
+            "d": "2026-12-22"
+          }
+        ],
+        "status": "確定＝価格・スペック・評点（40/50）"
+      },
+      {
+        "id": "20261231-magicshine-monteer-8000s",
+        "genre": "parts",
+        "genreLabel": "PARTS",
+        "genreJa": "パーツ",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/ytszLVkd5FC3JD5kh8545B.jpg",
+        "headline": "【パーツ・冬の夜ライド／12/22評】マジックシャイン『モンティア8000S ギャラクシーV2』——8,000ルーメンで実売約4万円、ただし“リモコンが弱点”",
+        "layer1": "マジックシャインのフロントライト、モンティア8000S ギャラクシーV2は£389.99/$419.99、最大8,000ルーメン。7.2V・10,000mAh・400gのUSB-C充電バッテリーで、フルパワー公称1.5時間。Cyclingnewsは80点（性能9/10）。",
+        "layer2": "弱点はBluetoothリモコン——ハンドルで回ってしまい2度接続が切れた（“問題あり”と評）。フルパワーで実測ほぼ1.5時間（2時間ライドで3段階中2段をほぼ維持）。主用途はMTB／夜間トレイル（広い配光が強み）で、ロードは“トレイルへの往復の低出力”程度の言及。マサル向け：街乗りには明るすぎだが、冬の真っ暗な早朝練・林道混走には“光量で殴る”選択肢として。※ロード常用ライトではない点に注意。",
+        "sources": [
+          {
+            "t": "Cyclingnews（レビュー）",
+            "u": "https://www.cyclingnews.com/cycling-kit-accessories/magicshine-monteer-8000s-galaxy-v2-review/",
+            "d": "2026-12-22"
+          }
+        ],
+        "status": "確定＝価格・光量・評点（80%）／補足＝主用途はMTBナイトライド"
+      },
+      {
+        "id": "20261231-tales-from-the-road",
+        "genre": "trend",
+        "genreLabel": "TREND",
+        "genreJa": "トレンド",
+        "hot": false,
+        "image": "https://cdn.mos.cms.futurecdn.net/feh8TcXBGZFeoEsvoUwZoc.jpg",
+        "headline": "【トレンド・業界の舞台裏／年末読み物・12/30】記者たちの『今年サイトに載らなかった話』——“機材リーク撮影に激怒したメカニック”、3M再生のアルプデュエズ動画",
+        "layer1": "Cyclingnews の年末恒例、記者たちが“2026年にサイトに載せなかった裏話”を語る企画。メディアがどう現場で情報を拾っているかの舞台裏が覗ける。",
+        "layer2": "小ネタ三題：①ジョシュ・クロクストンがレッドブル・ボラの宿でレムコの新型TT『Shiv』をスクープ撮影。整備への礼にビスケットを持参したが、記事が出るとヘッドメカが激怒『ビスケットで全部チャラにできると思うな』。②パトリック・フレッチャーはアルプデュエズでASO職員に取材パスを外されながら、落車のエイネル・ルビオが医療トラックから出る瞬間を約1時間粘って撮影→300万回超再生。③マチルダ・プライスはツール・ファム5周年でZwiftのシルクスカーフを贈られ涙。示唆：機材リークや現場取材の“緊張関係”＝情報がどう出てくるかの裏側は、ショップの発信ネタにも効く。",
+        "sources": [
+          {
+            "t": "Cyclingnews",
+            "u": "https://www.cyclingnews.com/pro-cycling/tales-from-the-road-the-cyclingnews-team-share-the-stories-that-didnt-make-it-onto-the-site-this-year/",
+            "d": "2026-12-30"
+          }
+        ],
+        "status": "確定＝記者本人たちの寄稿"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。年末CXは『ポストMvdP世代』が主役を奪い合う48時間でした——ベルギーで大ブーイングを浴びた選手が、翌々日フランスの泥で笑う。レース・移籍・業界構造・国内マネーまで、新鮮なネタで固めました。",
     "cards": [

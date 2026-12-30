@@ -1,152 +1,115 @@
 {
-  "date": "2026-12-30",
-  "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、12本。年末CXは『ポストMvdP世代』が主役を奪い合う48時間でした——ベルギーで大ブーイングを浴びた選手が、翌々日フランスの泥で笑う。レース・移籍・業界構造・国内マネーまで、新鮮なネタで固めました。",
+  "date": "2026-12-31",
+  "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、9本。年末でニュースは静かなので、無理に古ネタで埋めず『質で拾う』方針にしました。昨日今日発を主役に。『今日の一本』はファンデルプールが家族のために元日クロスを飛ばす話——祖父はプリドール、1月には第一子誕生予定。あとはブランドの年末独走、ポガチャル＆フォレリングの歴史的“ダブル受賞”、台湾発『業界2027回復』シグナルまで。良い年末を。",
   "cards": [
     {
-      "id": "20261230-besancon-men",
+      "id": "20261231-mvdp-family-newyear",
       "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": true,
-      "image": "https://cdn.mos.cms.futurecdn.net/q8aArt7GZdKhJoH9tDj6pj-2000-80.jpg",
-      "headline": "【🔥今日の一本・レース／CX世界杯ブザンソン・昨日12/29】デル・グロッソが『初のエリート世界杯優勝』で総合首位へ——ナミュールで大ブーイングを浴びた翌々日、泥のフランスで笑う。ニースは背中痛で2周リタイア",
-      "layer1": "12/29、UCIシクロクロス世界杯第8戦ブザンソン（仏）で、ティボー・デル・グロッソ（アルペシン）が今季初勝利かつ自身『初のエリート男子世界杯優勝』。ファントーレンハウトを6秒抑え、総合でも203点対199点で首位に立った。",
-      "layer2": "この勝利が効くのは、2日前のナミュール（12/27、ワウト・ファンアールトが772日ぶりCX勝利）で、2位のデル・グロッソが『約1万8千人の大観衆から猛ブーイング』を浴びていたから。本人は「どうやら着ているジャージが間違っていたらしい」と皮肉った（ワウト推し＋地元スパルフェル推しの観客）。その屈辱の翌々日に主役の座を奪い返した格好。一方、ナミュールで落車していたティボー・ニースは背中痛が悪化し6周中2周でリタイア、総合6位→8位に後退。ポストMvdP世代の明暗がくっきり出た年末だ。",
+      "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fit/watermark:instagram/width:1920/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/www.indeleiderstrui.nl/images/2026-12/mathieu-van-der-poel-david-van-der-poel-moeder-mama-corinne.png@webp",
+      "headline": "【🔥今日の一本・レース／人間ドラマ・昨日12/30】ファンデルプールが『4年ぶりに元日クロスを飛ばす』——母（プリドールの娘）の誕生日を家族と、1月には第一子誕生予定",
+      "layer1": "マチュー・ファンデルプールは12/29のレースを回避し、母コリンヌの誕生日を兄ダヴィドら家族と祝った。レースが入らない12/29は『2022年以来初めて』。ガヴェレ（12/26）勝利のあと1週間の休養に入っている。",
+      "layer2": "母コリンヌは名選手レイモン・プリドールの娘＝“万年2位の帝王”の血筋。年末年始の予定はこう組まれている——ディーヘム（12/30）とバール（1/1）は欠場、1/3ゾンホーフェンで復帰。その後は婚約者ロクサンヌの『第一子（娘）出産』が1月に控えるため再び中断し、1/23ハム→1/24ホーヘルハイデ（地元）を経て、オーステンデ世界選で王座防衛を狙う。この飛び飛びの日程が『春のクラシック＝ロードシーズンにどう響くか』が早くも論点に。",
       "sources": [
-        { "t": "Cyclingnews（男子結果）", "u": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-besancon-2026/elite-men/results/", "d": "2026-12-29" },
-        { "t": "Domestique（ニース棄権）", "u": "https://www.domestiquecycling.com/en/news/it-was-quite-a-hit-thibau-nys-abandons-besancon-world-cup-as-namur-crash-takes-its-toll/", "d": "2026-12-29" },
-        { "t": "Domestique（ナミュールのブーイング）", "u": "https://www.domestiquecycling.com/en/news/ive-never-been-booed-that-loudly-tibor-del-grosso-reveals-the-other-side-of-van-aerts-namur-victory/", "d": "2026-12-28" }
+        { "t": "IDL ProCycling", "u": "https://www.idlprocycling.com/cycling/van-der-poel-brothers-mathieu-and-david-unite-to-celebrate-mothers-birthday-as-a-family", "d": "2026-12-30" }
       ],
-      "status": "確定＝デル・グロッソ優勝・総合首位（203対199）・ニースDNF・ブーイングの件は本人コメント。"
+      "status": "確定＝12/29回避・年末年始の出走予定（ディーヘム/バール欠場→1/3ゾンホーフェン復帰）／曖昧＝出産に伴う中断の細かい日程は本人申告ベース"
     },
     {
-      "id": "20261230-besancon-women",
+      "id": "20261231-diegem-women-brand",
       "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
-      "image": "https://cdn.mos.cms.futurecdn.net/eYBLC42RnGVxemc8re52k3.jpg",
-      "headline": "【レース・CX女子／ブザンソン・昨日12/29】ゾーイ・バクステッドが『初のエリート世界杯優勝』——泥まみれの難コースを独走、英国女子3人目のW杯勝者。カサソラは6位でも総合首位は死守",
-      "layer1": "同じブザンソンの女子エリートで、ゾーイ・バクステッド（キャニオン・スラム）が初周から抜け出して独走、47分47秒で自身『初のエリートCX世界杯優勝』。2位ルシンダ・ブランドに34秒差、3位は19歳の仏リゾン・デプレ。",
-      "layer2": "前日までの豪雨でコースは泥沼、本人いわく『泥祭り（mud fest）は本物だった』。周回は4周に短縮された。英国女子のW杯勝利は史上3人目。総合はサラ・カサソラ（伊）が6位でしのぎ首位をキープ、バクステッドが総合3位に浮上。3度のCX世界女王フェム・ファンエンペルは10位（次のカード参照）。",
+      "image": "https://cdn.mos.cms.futurecdn.net/AwQafftZbFWDEe2LsSXw6n.jpg",
+      "headline": "【レース・CX女子／ディーヘム・昨日12/30】ルシンダ・ブランドが『年末最後の夜クロスを独走』——ピーテルセに44秒差、2026年を“高音符”で締める",
+      "layer1": "スーパープレスティージュ第50回ディーヘム（夜間）女子は、ルシンダ・ブランドが明確な差で独走優勝。2位プック・ピーテルセ（+44秒）、3位アニーク・ファンアルフェン（+1分29秒）、4位ファンデルハイデン、5位ベツェマ。",
+      "layer2": "ブランドは今季ここまで浮き沈みがあったが、年末ブロックの最後で“らしい”パワー勝ち。次戦は元日のGPスヴェン・ニス（バール）で、ここはファンデルプール不在（1/3ゾンホーフェン復帰）＝ワウト・ファンアールトとブランドが主役、しかもチームは新名『バロワーズ・ゴラッツォ・ライオンズ』の新ジャージで初陣。なお同日の“男子ディーヘム”は現地20時（＝JST翌4時）発走で、本稿執筆時点では結果が未確定（ワウトが最有力・要続報）。",
       "sources": [
-        { "t": "Cyclingnews（女子結果）", "u": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-besancon-2026/elite-women/results/", "d": "2026-12-29" }
+        { "t": "Cyclingnews（女子リザルト）", "u": "https://www.cyclingnews.com/races/superprestige-diegem-2026/elite-women/results/", "d": "2026-12-30" },
+        { "t": "IDL ProCycling", "u": "https://www.idlprocycling.com/cyclo-cross/brand-ends-the-year-on-high-note-with-dominant-victory-over-pieterse-and-van-alphen-in-diegem", "d": "2026-12-30" }
       ],
-      "status": "確定＝バクステッド優勝・総合はカサソラ首位。"
+      "status": "確定＝女子ブランド優勝・ピーテルセ+44秒。男子は20時CET発走で執筆時点未確定（要続報）"
     },
     {
-      "id": "20261230-vanempel-reds",
+      "id": "20261231-caudell-extension",
       "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
-      "image": "https://cdn.mos.cms.futurecdn.net/6TgKUSGh4MGDVtkgkqum3J-2100-80.jpg",
-      "headline": "【レース・人間ドラマ／女子CX・昨日12/29】フェム・ファンエンペルが告白『7年間、生理が来なかった』——RED-S（相対的エネルギー不足）が“1年の離脱”の正体だった",
-      "layer1": "3度のCX世界女王フェム・ファンエンペルが、YouTubeインタビューで、競技離脱の背景に『RED-S（スポーツにおける相対的エネルギー不足）』の診断があったと明かした。7年間生理が来ず、常に寒く、エネルギーもなかったという。",
-      "layer2": "本人は『自覚のないまま摂取エネルギーが足りていなかった』と説明。当初は「無月経はアスリートではよくあること」と言われたが、RED-S専門の婦人科医が診断。最大の懸念は『長期的な骨の健康』で、今はトレーニングを見直して対応している。2025年にヴィスマを離れメンタル面を理由に休養、現在はスペシャライズドTMRWで復帰（ブザンソン10位）。「この話がRED-Sをもっと広く話すきっかけになれば」。※減量を頑張る初中級〜女性ライダーにそのまま刺さる警鐘。食べて乗る、は基本。",
+      "image": "https://cdn.mos.cms.futurecdn.net/AhVKbXQcUzTcx4qDshRFcT.jpg",
+      "headline": "【レース・人間ドラマ／米国の20歳・12/30】『今年いちばんの勝利は自転車の外にあった』——瀕死の落車から生還したカウデル、ファクターと“2029年まで”契約延長",
+      "layer1": "米国の20歳エズラ・カウデル（ジョージ・ヒンカピーのProTeam＝モダン・アドベンチャー・ファクター）が、3年＝2029年まで契約延長。8/30フィラデルフィアの大落車で顔面・肋骨・頸部骨折、肺損傷、脳・脊髄損傷を負い、1か月入院していた。",
+      "layer2": "多くは回復したが、左腕に神経障害が残り一部の動きが制限される。12月には自転車に復帰しトレーニング＆リハビリ継続中。チームは『プレッシャーも期待もかけず』復帰時期は本人の身体に委ね、復帰レース日程は未設定。標高キャンプ（コロンビア・メデジン）にも招待。ヒンカピー『あと3年、彼と一緒にやれて嬉しい』。結果速報ではなく“競技の外側の勝利”を拾える一本。",
       "sources": [
-        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/i-didnt-have-a-period-for-seven-years-fem-van-empel-reveals-battle-with-red-s-was-behind-her-decision-to-step-away-from-cycling/", "d": "2026-12-29" }
+        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/ezra-caudell-extends-with-modern-adventure-factor-racing-through-2029-as-he-focuses-on-healing-process-to-regain-the-use-of-his-body-limbs-and-brain/", "d": "2026-12-30" }
       ],
-      "status": "確定＝本人が公にインタビューで告白。"
+      "status": "確定＝3年契約延長・容体は回復途上（左腕に神経障害残存）"
     },
     {
-      "id": "20261230-martinez-decathlon",
+      "id": "20261231-champions-of-champions",
       "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
-      "image": "https://domestique-cycling.b-cdn.net/production/CORVOS_00039469-685.jpg?width=1800&height=945&quality=75&crop=2000,1050,0,141",
-      "headline": "【レース・移籍／仏の大型構想・12/28報】レニー・マルティネス、2028年に『バーレーン→デカトロン』か——狙いは20歳セイシャスとの“仏ツール優勝ドリームチーム”",
-      "layer1": "レキップ報道として、レニー・マルティネス（2026ツール総合5位）が2028年からデカトロンCMA CGMへ移籍見込み（3年契約の報）。現契約はバーレーンと2027年末まで、つまり来季1年を残しての“予約”だ。",
-      "layer2": "デカトロン副GMシャルパンティエは『マルティネス＋ポール・セイシャス（20・ツール初出場で4位）』というフランス人GC二枚看板を公言。セイシャスはリース・ア・バイク／UAE／リドル・トレックも争奪中で、デカトロンは大型オファーを提示、決着は『2027年3月末まで』を目標とする。※フランス人によるツール総合制覇を狙う長期プロジェクトで、WTの勢力図を左右する動き。",
+      "image": "https://cdn.mos.cms.futurecdn.net/mYX4RThtpn6RficjwfbZF7.jpg",
+      "headline": "【レース・年間表彰／12/29】ポガチャル＆フォレリングが仏レキップ『年間チャンピオン・オブ・チャンピオンズ』——史上初の“自転車2人同時”受賞、記録ずくめの2026",
+      "layer1": " L'Equipe の2026年“チャンピオン・オブ・チャンピオンズ”に、男子ポガチャル（823点、2年連続）と女子フォレリング（994点、女子自転車選手として初）が選出。同賞で自転車選手が2人同時に選ばれるのは史上初で、仏スポーツ男子賞はセイシャス＝“自転車の総なめ”に。",
+      "layer2": "ポガチャルの根拠：ツール5勝目（最多タイ）、ミラノ〜サンレモ初制覇、ロンド3勝目、リエージュ4勝目、パリ〜ルーベ2年連続2位、スイス/ロマンディ/ストラーデ。男子で同賞を獲った自転車選手は1989年ルモン以来わずか2人目。フォレリング：ロンド/リエージュ/オムロープ/フレーシュ、世界＆欧州ロード二冠、ジロ・ドンネ初制覇、ツール・ド・フランス・ファム“史上初の2勝目”。数字で裏打ちされた“2026の総括”。",
       "sources": [
-        { "t": "Domestique（レキップ報を引用）", "u": "https://www.domestiquecycling.com/en/news/lenny-martinez-set-for-bahrain-exit-as-decathlon-plot-french-tour-de-france-dream-team/", "d": "2026-12-28" }
+        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/tadej-pogacar-and-demi-vollering-crowned-lequipes-champions-of-champions-for-2026-after-record-breaking-seasons/", "d": "2026-12-29" }
       ],
-      "status": "曖昧＝報道段階、両者とも未発表・デカトロンは明言を避けた。金額・年数は報道ベース。※要裏取り。"
+      "status": "確定＝投票結果・受賞理由"
     },
     {
-      "id": "20261230-vuelta2027",
-      "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
-      "image": "https://domestique-cycling.b-cdn.net/production/2026/Men/UAE-Team-Emirates-XRG/CORVOS_00039267-078.jpg?width=1800&height=945&quality=75&crop=6000,3150,0,425",
-      "headline": "【レース・2027設計図／12/29報】ブエルタ2027ルートがほぼ固まる——『山頂フィニッシュ最大10回』、ポガチャルが唯一未制覇のGTを狙う",
-      "layer1": "スペイン紙AS報道として、1/14ルーゴでの発表を前にブエルタ2027のルートが大枠固まった。9/4サンティアゴ・デ・コンポステーラ発〜9/26マドリード着、山頂フィニッシュは『8〜10回（うち2〜3は新規）』、個人＋チームの2つのTT。",
-      "layer2": "舞台はスペイン北部を中心に3か国（西・ポルトガル・仏）18州。ピコン・ブランコが濃厚、トゥールマレー復帰も取り沙汰されるが確定ではない。ポガチャルは『唯一パルマレスに欠けるGT』として意欲を見せるが、間に母国オート＝サヴォワの世界選が挟まり、ツールからの回復はわずか6日。本人は『ツール後に決める。でも目標リストには確実に入っている』。",
-      "sources": [
-        { "t": "Domestique（AS報を引用）", "u": "https://www.domestiquecycling.com/en/news/pogacar-faces-up-to-ten-summit-finishes-as-details-of-2027-vuelta-route-emerge/", "d": "2026-12-29" }
-      ],
-      "status": "曖昧＝正式発表は1/14ルーゴ。ルート詳細・ポガチャル出場は報道/本人の意向ベース。"
-    },
-    {
-      "id": "20261230-verona-f1",
-      "genre": "trend", "genreLabel": "TREND", "genreJa": "トレンド", "hot": false,
-      "image": "https://domestique-cycling.b-cdn.net/production/2026/Men/Lidl-Trek/CORVOS_00038688-210.jpg?width=1800&height=945&quality=75&crop=2000,1050,0,141",
-      "headline": "【トレンド・業界構造／年末インタビュー・12/29】カルロス・ベロナ『自転車界はF1化する』——“2部制の小さなリーグ”へ、巨大ブランドが流入する未来",
-      "layer1": "リドル・トレックのカルロス・ベロナが年末インタビュー（マルカ）で、WTはより少数精鋭・エリート化し『F1のような小さなリーグ』へ向かうと予測した。",
-      "layer2": "具体的には①小規模チームは消えるか別リーグへ、という2部構造②リドル・レッドブル・デカトロン・UAEのような世界的巨大ブランドが資金とインフラを持ち込み、さらに大企業を呼ぶ好循環③UCI任せでなく競技が自ら規律を作るべき（ただし上限＝リミットは必要）、という自己統治論。※“中華ブランドの価格破壊”と“巨大資本の集中”が同時進行する今の業界を読む補助線になる。",
-      "sources": [
-        { "t": "Domestique（マルカを引用）", "u": "https://www.domestiquecycling.com/en/news/everything-evolves-carlos-verona-predicts-that-pro-cycling-will-become-more-like-formula-1/", "d": "2026-12-29" }
-      ],
-      "status": "確定＝本人の見解。ただし“予測”であり既定事実ではない。"
-    },
-    {
-      "id": "20261230-power-passport",
-      "genre": "trend", "genreLabel": "TREND", "genreJa": "トレンド", "hot": false,
-      "image": "https://domestique-cycling.b-cdn.net/production/CORVOS_00039196-110.jpg?width=1800&height=945&quality=75&crop=2000,1050,0,141",
-      "headline": "【トレンド・アンチドーピング／年1総括・12/29】ITAの『パワーデータ・パスポート』試験、1年目の内側——11チーム・約60選手が参加、だが選手会は反対",
-      "layer1": "国際検査機関ITAが進める『縦断的パフォーマンス監視ツール（＝パワーデータ版パスポート）』の2年試験、その1年目の実態が報じられた。2026年に約60名・5チームで開始、その後6チーム加わり計11チームに拡大。",
-      "layer2": "匿名化した過去のパワーデータをケント大／UCLが分析してモデルを構築、将来は機器から自動収集するAPI構想も。1年目はモデル作りが中心で結論は未公表。ITAは『パワーデータはリスク評価と狙い撃ち検査の材料に使うだけで、それ単独で選手を処分しない』と強調。一方で選手会CPA会長アダム・ハンセンは『義務化されれば未提出に制裁が及ぶ』『レースのデータは文脈不足で誤判定を招く』と反対する。2027年に実データ提供へ進み、2027末〜2028完了見込み。",
-      "sources": [
-        { "t": "Domestique", "u": "https://www.domestiquecycling.com/en/news/power-struggle-inside-year-one-of-the-itas-power-data-passport-study/", "d": "2026-12-29" }
-      ],
-      "status": "確定＝試験は進行中（1年目は結論なし）。賛否は当事者間で割れている。"
-    },
-    {
-      "id": "20261230-retire2026",
-      "genre": "trend", "genreLabel": "TREND", "genreJa": "トレンド", "hot": false,
-      "image": "https://domestique-cycling.b-cdn.net/production/CORVOS_00039435-093.jpg?width=1800&height=945&quality=75&crop=2000,1050,0,141",
-      "headline": "【トレンド・年末総括／12/28】2026年、ペロトンから『500勝超』が去った——キンタナ・S.イェーツ・アラフィリップら46名が引退",
-      "layer1": "年末企画によると、2026年に男女のWT／プロチームから計46名が引退し、合算で『500勝超』がペロトンから消えた（記事タイトルは男子分の集計に相当）。",
-      "layer2": "主な引退：ナイロ・キンタナ（ジロ14・ブエルタ16覇者）、サイモン・イェーツ（25ジロ・18ブエルタ）、ジュリアン・アラフィリップ（2度の世界王者・19MSR）、ユンゲルス（18リエージュ）、モレマ（19ロンバルディア）。女子はムールマン・パシオ（引退女子最多49勝）、スプラット。※一時代の終わりであり、来季は“空いた勝ち星”を誰が拾うかという読み方もできる。",
-      "sources": [
-        { "t": "Domestique", "u": "https://www.domestiquecycling.com/en/features/over-500-wins-leave-the-peloton-as-cyclings-stars-retire-in-2026/", "d": "2026-12-28" }
-      ],
-      "status": "曖昧＝総勝利数は記事内の集計表でもブレており正確な総数は不確か（記事も明記）。引退選手の顔ぶれは確定。"
-    },
-    {
-      "id": "20261230-rose-rockets",
-      "genre": "trend", "genreLabel": "TREND", "genreJa": "トレンド", "hot": false,
-      "image": "https://domestique-cycling.b-cdn.net/production/2026/Men/Unibet-Rose-Rockets/Groenewegen-Kittel.jpg?width=1800&height=945&quality=75&crop=1822,957,0,33",
-      "headline": "【トレンド・チーム経済／12/29】“YouTube発”のチームがWTへ——マルセル・キッテルが語る『ユニベット・ローズ・ロケッツ』1年目、メディア先行の新モデル",
-      "layer1": "元トップスプリンターのマルセル・キッテルがスプリントコーチとして2026年にペロトン復帰。『ユニベット・ローズ・ロケッツ』の1年目を振り返るインタビューが出た。",
-      "layer2": "注目は“成り立ち”——このチームはYouTubeチャンネル発でWTレベルの舞台まで到達し、専属メディアチームが映像を発信する“カメラ先行”の存在だ。1年目の最高はブルッヘでのグルーネウェーゲン初WT勝利、最低はジロ・ナポリの落車。UCIランク22位（6つ上昇）で2027年ツール招待の可能性を高めたが、最終判断はASO。※スポンサー数字は非公開だが、“コンテンツでファンを作り興行価値を上げる”という新しいチーム経済の実例。うちのSNS戦略にも通じる話。",
-      "sources": [
-        { "t": "Domestique", "u": "https://www.domestiquecycling.com/en/news/a-positive-perfect-storm-inside-marcel-kittels-first-year-at-unibet-rose-rockets/", "d": "2026-12-29" }
-      ],
-      "status": "確定＝インタビュー内容。財務の具体数値は非公開。"
-    },
-    {
-      "id": "20261230-tech-trends-jp",
+      "id": "20261231-baloise-golazo-lions",
       "genre": "market", "genreLabel": "MARKET", "genreJa": "国内市場", "hot": false,
-      "image": "https://bikenewsmag.com/wp-content/uploads/2026/12/devlucasribeiro-techno-9826308.jpg",
-      "headline": "【国内市場・日本語メディアで話題／12/29】Bike News Mag『2026年に置いていきたい“不愉快な”機材トレンド9選』——フックレス・32インチ・電動ミニポンプに辛口",
-      "layer1": "日本語自転車メディアBike News Magが12/29、海外（Cyclingnews）の記事を翻案した『2026年に見送りたい機材トレンド9選』を公開。年末にPVを集めやすい“総括ネタ”だ。",
-      "layer2": "挙がった9つ：①条件不明のエアロ性能主張②過剰にエアロなエンデュランス車③32インチホイール④フックレスリム⑤電動ミニポンプ（電池トラブル）⑥ワイドすぎるフロントフォーク⑦小さすぎるサングラス⑧PFASフリー防水ジャケット（防水性能の妥協）⑨AIスマートグラス。※“新しい＝正義”への反動が年末に表面化。うちの売り場では『枯れて確実な機材（実直な中華カーボン／フックド＋クリンチャー運用）をすすめる』という接客の裏付けに使える。",
+      "image": "https://cdn.mos.cms.futurecdn.net/2dSJ3G5RS7P6NBcFKXfmEc.png",
+      "headline": "【経営メモ・市場／チーム興行の内実・12/30】スヴェン・ニスのCXチームが『土壇場でタイトルスポンサー確保』——清掃会社が撤退、“レース主催会社”ゴラッツォが救済、元日バールから新名に",
+      "layer1": "ティボー・ニース＆ルシンダ・ブランドが所属するスヴェン・ニスのCXチームが、2026年末で共同タイトルスポンサー『Het Poetsbureau（清掃代行）』撤退の穴を、土壇場でゴラッツォ（スポーツマーケ／レース主催会社）が埋めて新名『バロワーズ・ゴラッツォ・ライオンズ』に。新名は金曜から、新ジャージは2027年入りで、初陣は元日のGPスヴェン・ニス。",
+      "layer2": "ゴラッツォは元々は小さなジャージ協賛＆育成チーム（Golazo Young Lions）のタイトル協賛だった。注目点は“UCI CX世界杯のラウンドも運営する主催会社が、トップチームを事実上抱える”構図＝同じ会社が自社開催レースに出る自チームを持つという利益相反の芽。トレック/SRAM/Vermarc/100%は残留、エレクトロ・ローテルスやOmoda-Jaecooも参画。マサル目線では『トップCXチームですら資金は綱渡り＝業界の絞り込みの表れ』。",
       "sources": [
-        { "t": "Bike News Mag（日本語・元ネタはCyclingnewsの意見記事）", "u": "https://bikenewsmag.com/2026/12/29/nine-cycling-tech-trends-to-leave-behind-in-2026/", "d": "2026-12-29" }
+        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/new-title-sponsor-found-for-thibau-nys-and-lucinda-brands-cyclo-cross-team-with-new-identity-to-take-hold-on-new-years-day/", "d": "2026-12-30" }
       ],
-      "status": "曖昧＝元はCyclingnewsの“意見”記事（賛否あり）。9項目の列挙内容は確定。"
+      "status": "確定＝スポンサー確定・新名/新ジャージは元日から"
     },
     {
-      "id": "20261230-katayama",
+      "id": "20261231-taiwan-industry-2027",
       "genre": "market", "genreLabel": "MARKET", "genreJa": "国内市場", "hot": false,
-      "image": "https://domestique-cycling.b-cdn.net/production/WhatsApp-Image-2026-12-24-at-12.21.04.jpeg?width=1800&height=945&quality=75&crop=997,523,0,100",
-      "headline": "【国内市場・経営メモ／日本人マネー流入・12/29】バッソ＆コンタドールのチームに『片山右京』が株主参画——1月に“日本でイベント”、アジア資本を呼び込む構想",
-      "layer1": "イヴァン・バッソとアルベルト・コンタドールが運営するプロチーム（旧ポルティ、2027年は『Team Hayf Sports VisitMalta』）が、元F1ドライバー片山右京との提携後、投資家・スポンサーを募集中。片山のウキョウ・コンチネンタルを吸収し、片山が株主になった。",
-      "layer2": "片山はF1を97戦走った日本・アジアで著名な人物。2024年に欧州拠点を設け、今回の提携でアジア〜世界の資本に売り込む計画だ。『1月上旬に日本でイベント』を開き長期構想を公表予定。金融・AI・銀行系やファンドが関心との報も。高級バイクAurum等も擁する。2026年UCIチームランク25位・6勝でGTワイルドカード招待が有力。※欧州チーム×日本人資本という“お金の東進”の具体例で、国内の関心も呼びやすい。",
+      "image": "https://images.ctee.com.tw/newsphoto/2026-12-27/1024/A02AA2_PictureItem_Clipping_06_4.jpg",
+      "headline": "【経営メモ・市場／業界の潮目・台湾発12/27】自転車業界は『2027年に回復へ』——欧米の流通在庫が正常化、ジャイアント・メリダ・KMCが“先に恩恵”",
+      "layer1": "台湾・工商時報（12/27）：約3年に及んだ在庫調整を経て、欧米の流通在庫が正常水準へ戻りつつあり、ブランドが発注を再開。完成車・部品の受注が回復基調で、2027年に新たな成長局面入りと予測。恩恵を先に受けるのは二大メーカーの巨大（ジャイアント）・美利達（メリダ）と、チェーン大手の桂盟（KMC）。",
+      "layer2": "数字の裏取り：ジャイアントは1〜11月売上NT$543.8億（前年比−4%、減少幅は四半期ごとに縮小）、米CBPが台湾工場への差止命令（WRO）を12/16解除＝繰り延べ米国受注が2027に戻る見込み。メリダは第3四半期の税引後利益NT$8.2億（−43%）だが欧州は+14%で、“型落ち在庫が新型の足を引っ張らないよう意図的に出荷を絞る”方針。KMCは1〜11月売上+15.35%とメーカーを上回る。マサル向け含意：在庫調整が一巡＝2027は新型が戻り、“型落ち処分は最終局面”。日本の仕入れ値・納期も正常化方向だが、メリダの出荷絞りは“新型価格を守る”意図＝過度な値下げ期待は禁物。",
       "sources": [
-        { "t": "Domestique", "u": "https://www.domestiquecycling.com/en/news/were-trying-to-build-something-new-and-unique-basso-and-contador-look-for-investors-and-sponsors-after-tie-up-with-ukyo-katayama/", "d": "2026-12-29" }
+        { "t": "工商時報（Commercial Times）", "u": "https://www.ctee.com.tw/news/20261227700038-430502", "d": "2026-12-27" }
       ],
-      "status": "確定＝提携と片山の株主参画。投資家募集は進行中（詳細は1月の日本イベントで公表予定）。"
+      "status": "確定＝各社の決算数字・WRO解除（12/16）／曖昧＝2027回復は投資家向けの見通し"
     },
     {
-      "id": "20261230-mvdp-200km",
-      "genre": "beginner", "genreLabel": "BEGINNER", "genreJa": "初中級", "hot": false,
-      "image": "https://domestique-cycling.b-cdn.net/production/CORVOS_00039548-101.jpg?width=1800&height=945&quality=75&crop=4618,2424,0,327",
-      "headline": "【初中級・トレーニング論／12/28】ファンデルプールが『楽にして』と言った翌日に“200km”——“やりすぎも毒”を体現、年末の過ごし方のヒント",
-      "layer1": "マチュー・ファンデルプールがガヴェレ勝利後に『コーチにもっと楽なスケジュールを頼む』と冗談を言った翌日、グラベルバイクで200km超のトレーニング。仲間が「コーチへの可愛い笑顔だけじゃ休みはもらえなかったか」とストラバで茶化した。",
-      "layer2": "本人は『ガヴェレでキツい練習週の影響が出た。良いものも、ときに多すぎる』。ナミュールW杯を飛ばしたのも年末に長い乗り込み時間を作るため。『レースしすぎず、世界選にピークを合わせたい』と選択的に出走している。※トップ選手でも“詰め込みすぎ＝不調”を避ける。年末年始に距離を欲張る我々アマチュアにも、メリハリ（長く乗る日と休む日を分ける）という同じ原則が効く。復帰は1/3ゾンホーフェン。",
+      "id": "20261231-vanrysel-d500",
+      "genre": "parts", "genreLabel": "PARTS", "genreJa": "パーツ", "hot": false,
+      "image": "https://cdn.mos.cms.futurecdn.net/kSKgWYDHDDDyU9axuFtH94.jpg",
+      "headline": "【パーツ・コスパ室内トレ／12/22評】デカトロンのヴァンリール『D500』スマートトレーナー——実売5万円級で40/50点、“ERGの死のスパイラル”に注意",
+      "layer1": "ヴァンリール（デカトロン）のダイレクトドライブ型D500は£399.99/$499.99（Zwift Cog & Click同梱）。精度±2.5%、最大1,500W、最大勾配15%、13.6kg、Bluetooth FTMS＋ANT+。Cyclingnewsは40/50点で『とても良くできた一台』、見た目はワフーKICKR Core 2似。",
+      "layer2": "弱点も明記：電源を抜くまで青ランプが点滅し続ける／ERGモードでケイデンスが落ちると“死のスパイラル”に陥る／15%・1,500Wの上限は強い選手には物足りない場合あり。入門のD100は精度が落ち600W止まり。マサル向け：中位機が“実用精度”のまま5万円級まで降りてきた＝室内トレ入門のハードルがさらに低下。年末年始の“寒くて乗れない日”対策の現実解。",
       "sources": [
-        { "t": "Domestique", "u": "https://www.domestiquecycling.com/en/news/mathieu-van-der-poels-plea-for-a-lighter-workload-ends-with-a-200km-training-ride/", "d": "2026-12-28" }
+        { "t": "Cyclingnews（レビュー）", "u": "https://www.cyclingnews.com/cycling-tech-components/smart-trainers/cycling-tech-components/smart-trainers/van-rysel-d500-smart-trainer-review/", "d": "2026-12-22" }
       ],
-      "status": "確定＝本人コメント・練習仲間の投稿。"
+      "status": "確定＝価格・スペック・評点（40/50）"
+    },
+    {
+      "id": "20261231-magicshine-monteer-8000s",
+      "genre": "parts", "genreLabel": "PARTS", "genreJa": "パーツ", "hot": false,
+      "image": "https://cdn.mos.cms.futurecdn.net/ytszLVkd5FC3JD5kh8545B.jpg",
+      "headline": "【パーツ・冬の夜ライド／12/22評】マジックシャイン『モンティア8000S ギャラクシーV2』——8,000ルーメンで実売約4万円、ただし“リモコンが弱点”",
+      "layer1": "マジックシャインのフロントライト、モンティア8000S ギャラクシーV2は£389.99/$419.99、最大8,000ルーメン。7.2V・10,000mAh・400gのUSB-C充電バッテリーで、フルパワー公称1.5時間。Cyclingnewsは80点（性能9/10）。",
+      "layer2": "弱点はBluetoothリモコン——ハンドルで回ってしまい2度接続が切れた（“問題あり”と評）。フルパワーで実測ほぼ1.5時間（2時間ライドで3段階中2段をほぼ維持）。主用途はMTB／夜間トレイル（広い配光が強み）で、ロードは“トレイルへの往復の低出力”程度の言及。マサル向け：街乗りには明るすぎだが、冬の真っ暗な早朝練・林道混走には“光量で殴る”選択肢として。※ロード常用ライトではない点に注意。",
+      "sources": [
+        { "t": "Cyclingnews（レビュー）", "u": "https://www.cyclingnews.com/cycling-kit-accessories/magicshine-monteer-8000s-galaxy-v2-review/", "d": "2026-12-22" }
+      ],
+      "status": "確定＝価格・光量・評点（80%）／補足＝主用途はMTBナイトライド"
+    },
+    {
+      "id": "20261231-tales-from-the-road",
+      "genre": "trend", "genreLabel": "TREND", "genreJa": "トレンド", "hot": false,
+      "image": "https://cdn.mos.cms.futurecdn.net/feh8TcXBGZFeoEsvoUwZoc.jpg",
+      "headline": "【トレンド・業界の舞台裏／年末読み物・12/30】記者たちの『今年サイトに載らなかった話』——“機材リーク撮影に激怒したメカニック”、3M再生のアルプデュエズ動画",
+      "layer1": "Cyclingnews の年末恒例、記者たちが“2026年にサイトに載せなかった裏話”を語る企画。メディアがどう現場で情報を拾っているかの舞台裏が覗ける。",
+      "layer2": "小ネタ三題：①ジョシュ・クロクストンがレッドブル・ボラの宿でレムコの新型TT『Shiv』をスクープ撮影。整備への礼にビスケットを持参したが、記事が出るとヘッドメカが激怒『ビスケットで全部チャラにできると思うな』。②パトリック・フレッチャーはアルプデュエズでASO職員に取材パスを外されながら、落車のエイネル・ルビオが医療トラックから出る瞬間を約1時間粘って撮影→300万回超再生。③マチルダ・プライスはツール・ファム5周年でZwiftのシルクスカーフを贈られ涙。示唆：機材リークや現場取材の“緊張関係”＝情報がどう出てくるかの裏側は、ショップの発信ネタにも効く。",
+      "sources": [
+        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/pro-cycling/tales-from-the-road-the-cyclingnews-team-share-the-stories-that-didnt-make-it-onto-the-site-this-year/", "d": "2026-12-30" }
+      ],
+      "status": "確定＝記者本人たちの寄稿"
     }
   ]
 }
