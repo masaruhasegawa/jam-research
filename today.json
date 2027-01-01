@@ -1,110 +1,128 @@
 {
-  "date": "2027-01-01",
-  "greeting": "おはようございます、マサルさん！ あけましておめでとうございます。今朝のリサーチ、10本。元日でニュースは静かなので、無理に古ネタで埋めず鮮度重視で絞りました。主役は『今日の一本』——MvdPが「家族と過ごす」から一転、元日バールに電撃参戦。年末CXのクライマックス、ワウトとの今冬4度目の激突が元日に実現しそうです。市場は中華ブランドの『WorldTour公認』とうちの商売の接点、年始の走り始めネタも添えました。本年もよろしくお願いします！",
+  "date": "2027-01-02",
+  "greeting": "おはようございます、マサルさん！ 今朝のリサーチ、10本。元日は泥のバールでマチューが『ゴルフスイング』、ルシンダ・ブランドは通算100勝——新シーズンは今日から、ジャージも勢力図も一新です。",
   "cards": [
     {
-      "id": "20270101-mvdp-baal",
+      "id": "20270102-baal-mvdp",
       "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": true,
-      "image": "https://cdn.mos.cms.futurecdn.net/5sGezaXKa6S84K7hpKbNkm.jpg",
-      "headline": "【🔥今日の一本・レース／CX元日バール・本日1/1】ファンデルプールが一転、元日クロス『バール』に電撃エントリー——軽装スケジュールの隙間を埋め、ワウト＆ティボー・ニースと今冬4度目の激突へ",
-      "layer1": "昨日報じられた「元日は家族と」路線から一転、MvdP（アルペシン）がX2Oトロフィー『GPスヴェン・ニス（バール）』へ当初予定外の参戦を追加した（cyclingnews 12/31）。今冬は出走3戦すべて勝利中。",
-      "layer2": "当初のMvdPの冬プランは『W杯5戦＋1戦未定』の軽装で、ボクシングデーのガヴェレ（勝利）だけの予定だった。バールは元々カレンダーに無かった“サプライズ”。本日の元日バールはワウト・ファンアールト、地元ティボー・ニースが揃い踏みの可能性——MvdP不在で空いていた年末の王座争いが、元日で一気に“本番”に戻る。※結果は本日午後（JST夜）に判明。",
-      "sources": [{ "t": "Cyclingnews（MvdP surprise New Year's start）", "u": "https://www.cyclingnews.com/pro-cycling/racing/mathieu-van-der-poel-adds-surprise-new-years-day-cyclo-cross-appearance-to-schedule/", "d": "2026-12-31" }],
-      "status": "確定＝MvdPがバールにエントリー追加（cyclingnews 12/31）／曖昧＝元日の最終オーダー・結果は当日次第。"
-    },
-    {
-      "id": "20270101-diegem-men",
-      "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
-      "image": "https://cdn.mos.cms.futurecdn.net/SmfWFEhWjvS8zFqM2do8ca.jpg",
-      "headline": "【レース・CX男子／ディーヘム・一昨日12/30】ワウト・ファンアールトが泥のディーヘムで連勝——総合はワイセーレがほぼ当確、クウパース3位",
-      "layer1": "12/30の夜クロス、スーペルプレスティージ・ディーヘム男子はワウト・ファンアールトが独走で連覇。2位ヨラン・ワイセーレ(+34秒)、3位ゲルベン・クウパース(+40秒)。",
-      "layer2": "ナミュール（12/27）で772日ぶりのCX勝利を挙げたワウトが、悪コンディションのディーヘムでも地力を見せ連勝。表彰台圏の2位に入ったワイセーレがスーペルプレスティージ総合を“事実上手中”に——最大の対抗フェリペ・オルツ（エウスカルテル）が逆転の芽をほぼ失った。※シリーズの正式確定は最終戦次第。",
-      "sources": [{ "t": "Cyclingnews（Superprestige Diegem 2026 elite men results）", "u": "https://www.cyclingnews.com/races/superprestige-diegem-2026/elite-men/results/", "d": "2026-12-30" }],
-      "status": "確定＝ディーヘム男子はワウト優勝・ワイセーレ総合ほぼ当確（cyclingnews 12/30）。"
-    },
-    {
-      "id": "20270101-baal-women",
-      "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
-      "image": "https://cdn.mos.cms.futurecdn.net/AwQafftZbFWDEe2LsSXw6n.jpg",
-      "headline": "【レース・CX女子／元日バール・本日1/1】女子は“新年の花火”——ブランド×ピーテルセ×ファンアルフェン、年末ディーヘムの再現なるか",
-      "layer1": "本日1/1のGPスヴェン・ニス（バール）女子は、年末ディーヘムを独走で制したルシンダ・ブランドが軸。ピーテルセ、ファンアルフェンが続く構図（ディーヘム女子表彰台）。",
-      "layer2": "ディーヘム女子（12/30）は 1.ブランド 2.ピーテルセ(+44秒) 3.ファンアルフェン(+1:29)。バールは歴代でフェム・ファンエンペルが最多3勝の“元日女王レース”だが、今季は長期離脱明けで出走は限定的。波に乗るブランドに対し、ピーテルセがどこまで削れるかが見どころ。※スタートリストは当日の公式が正本。",
-      "sources": [{ "t": "Cyclingnews（Superprestige Diegem 2026 elite women results）", "u": "https://www.cyclingnews.com/races/superprestige-diegem-2026/elite-women/results/", "d": "2026-12-30" }],
-      "status": "確定＝ディーヘム女子はブランド優勝（12/30）／曖昧＝バール出走メンバー・結果は当日次第。"
-    },
-    {
-      "id": "20270101-seixas-2028",
-      "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
-      "image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fit/width:1920/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/cyclinguptodatecom/images/2026-05/collage-paulseixasjonasvingegaardtadejpogacar-69f9d6461fb4a.jpg@webp",
-      "headline": "【レース・人間ドラマ／移籍市場の火種（Xでも拡散）】ポール・セイシャス『2028年の去就』が大混戦——UAE電撃署名説・ヴィスマ交渉・ピドコック経由ピナレロも、本人は「決断は保留」",
-      "layer1": "20歳セイシャスの2027年はデカトロンで“確定”だが、2028年の去就が年末最大の火種に。伊紙がUAE（ポガチャル＆デルトロと同僚）への署名を報じ（12/14）、一方でヴィスマは交渉を公言、本人は「複数チームと話している、今は保留」と語る。",
-      "layer2": "整理すると——①2027＝デカトロン確定（本人明言）②2028＝伊ジョルナーレが“UAE署名済み”と報道（各当事者は未確認）③ヴィスマは交渉を認める④ピドコックのいるピナレロ系も興味。デカトロンは「戦略的最優先」として最高額オファーに対抗する“プロジェクト・セイシャス”で引き止めにかかる。フランスのファンは“自国の至宝がポガチャル帝国入り”の報に反発。本人は「シーズン中ずっとこの話に付き合いたくない」と自ら決断期限を設定。※UAE署名は単一の伊報道、要裏取り。",
+      "image": "https://media.delius-klasing.de/dpr_auto,fl_progressive,f_jpg,c_fill,g_face:center,h_675,w_1200/q_auto:eco/tour/gettyimages-2311878501_c690188b3c67892c41a8ee01b0d5b356",
+      "headline": "【🔥今日の一本・レース／CX元日バール・昨日1/1】ファンデルプールが泥のバールを制し“ゴルフスイング”で新年を締め——ワウトはスタート直後のパンク＆落車から5位まで追い上げ",
+      "layer1": "元日恒例 X2Oトロフェー『バール（GPスヴェン・ニス）』男子エリートは、マチュー・ファンデルプール（アルペシン・プレミアテック）が独走勝利。2位フェルストリンゲに34秒差、3位ファントゥーレンハウト（＋1分37秒）。ゴール後は泥まみれのアルカンシエルでゴルフのスイングを披露した。",
+      "layer2": "焦点はワウト・ファンアールト（5位・＋1分55秒）。スタート直後にパンクして独り早々にバイク交換、さらに泥に突っ込んで落車と最悪の年明けながら、そこから4位キャメロン・メイソン（＋1分43秒）に迫る位置まで追い上げたのは地力の証拠。マチューとの『100%同士の対決』は年始も実現せず、ワウトの取りこぼしが続く形になった。",
       "sources": [
-        { "t": "CyclingUpToDate（Seixas, Visma/UAEと接触）", "u": "https://cyclinguptodate.com/cycling/visma-are-one-thats-certain-uae-was-one-paul-seixas-has-been-in-touch-with-rival-teams-but-who-are-they", "d": "2026-12-03" },
-        { "t": "Escape Collective（伊報道＝UAE 2028署名説）", "u": "https://escapecollective.com/new-reporting-suggests-seixas-has-signed-to-race-for-uae-from-2028/", "d": "2026-12-14" },
-        { "t": "IDLProCycling（2026/27移籍・年末の現在地）", "u": "https://www.idlprocycling.com/cycling/cycling-transfers-20262027-heres-where-things-stand-on-the-last-day-of-2026", "d": "2026-12-31" }
+        { "t": "TOUR-magazin（英語版）", "u": "https://www.tour-magazin.de/en/professional-cycling/latest-news/x-o-baal-men-mathieu-van-der-poel-turns-up-wins-and-plays-golf/", "d": "2027-01-01" },
+        { "t": "Yahoo Sports（Cyclingnews配信）", "u": "https://sports.yahoo.com/cycling/articles/x2o-trofee-baal-gp-sven-151830405.html", "d": "2027-01-01" }
       ],
-      "status": "確定＝2027デカトロン・複数チームと交渉中（本人）／未確定＝2028の行き先（UAE署名説は伊報道のみ、※要裏取り）。"
+      "status": "確定＝順位・タイム・ゴール演出（TOUR-magazin）。ワウトのパンク・落車・5位は複数報道で一致。"
     },
     {
-      "id": "20270101-women-2027",
+      "id": "20270102-baal-brand",
+      "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
+      "image": "https://cdn.mos.cms.futurecdn.net/JM7KZmeCxJHT8bdxc8LJDW-2500-80.jpg",
+      "headline": "【レース・CX女子／バール・昨日1/1】ルシンダ・ブランドが“キャリア通算100勝目”を元日に達成——独走でX2Oシリーズ総合も2戦残して確定、ゴールは紙吹雪とお辞儀",
+      "layer1": "女子エリートはルシンダ・ブランド（Baloise-Golazo Lions）が独走勝利。2位アルバラード＋1分35秒、3位ファンエンペル＋2分25秒、4位ベツェマ、5位ウォースト。この1勝がシクロクロス『通算100勝目』の節目で、ゴールでは紙吹雪を打ち上げ観客にお辞儀した。",
+      "layer2": "この勝利でX2Oバドカマーストロフェー総合も残り2戦を前に確定——年末から続く独走力は健在。一方、復帰組のファンエンペルは年末ディーヘムに続き3位と表彰台には戻ったが、ブランドの牙城はまだ崩せていない。女子CXは当面『ブランドを誰が止めるか』が軸になる。",
+      "sources": [
+        { "t": "Cyclingnews（女子エリート結果）", "u": "https://www.cyclingnews.com/races/x2o-trophy-baal-gp-sven-nys-2027/elite-women/results/", "d": "2027-01-01" }
+      ],
+      "status": "確定＝順位・タイム・100勝目・シリーズ確定（Cyclingnews）。"
+    },
+    {
+      "id": "20270102-pogacar-police",
+      "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
+      "image": "https://cdn.mos.cms.futurecdn.net/j2ky76fHfgBMxUG3snT8jF-2560-80.jpg",
+      "headline": "【レース・人間ドラマ／スペイン合宿・12/20〜22】ポガチャルが“練習坂でKOM更新→直後に警察に制止”——流出した警察報告書に『逆走区間を走行・警官の指示を無視』",
+      "layer1": "UAEのスペイン南東部合宿中、ポガチャルが名物の練習坂コル・デ・ラテス（5.5km／6.4%）を11分53秒で走り従来記録を4秒更新。だがその直後に警察が制止。通信社EFEが報じた流出報告書によれば、頂上付近の『逆走区間』を走り、指摘した警官の指示を無視、本人とチームに報告書が作成されたとされる。",
+      "layer2": "確定は上記3点。一方『コーナーでの30km/h超過』『チームカーの追い越し間隔不足』は報道ベースで具体値は未確定、罰金・処分も今のところ未定。背景にはこの坂の“オーバーツーリズム”があり、地元は鋲まきや反サイクリング落書きで抗議——欧州の反自転車ムードと地続きだ。速さの象徴が、摩擦の象徴にもなった一件。",
+      "sources": [
+        { "t": "Cyclingnews（警察に制止）", "u": "https://www.cyclingnews.com/pro-cycling/tadej-pogacar-stopped-by-police-on-coll-de-rates-after-setting-new-strava-record/", "d": "2026-12-20" },
+        { "t": "Cyclingnews（流出報告書）", "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/leaked-police-report-sheds-light-on-tadej-pogacars-transgressions-while-setting-coll-de-rates-climbing-record/", "d": "2026-12-22" }
+      ],
+      "status": "確定＝逆走区間走行・指示無視・報告書作成（流出報告書／EFE）。曖昧＝速度超過の具体値・処分の有無（※要裏取り）。"
+    },
+    {
+      "id": "20270102-ruegg-msr",
+      "genre": "race", "genreLabel": "RACE", "genreJa": "レース", "hot": false,
+      "image": "https://cdn.mos.cms.futurecdn.net/hiWXknUAUSLDhxKU3nb9tK-2100-80.jpg",
+      "headline": "【レース・人間ドラマ／女子ロード・12/20】ノエミ・リュエグ『いちばんの夢はミラノ〜サンレモ優勝』——肩骨折で3か月離脱の“ジェットコースター”な2026を越えて",
+      "layer1": "EFの25歳スイス人、ノエミ・リュエグが2027の最大目標に『ミラノ〜サンレモ優勝』を掲げた。2026はツアー・ダウンアンダー連覇、ブエルタ・フェミニナ開幕勝利（コペッキ＆ニエウィアドマを退ける）、ミラノ〜サンレモ2位と好走する一方、ブエルタで肩を骨折し約3か月離脱した“ジェットコースター”の年だった。",
+      "layer2": "サンレモは2年連続表彰台（ともに2位）で『あと一歩』。ケルボールがSD Worxへ移籍したEFで今季はエースに昇格。狙いはサンレモ／ストラーデ＆トロフェオ・ビンダ／アルデンヌ／グランツール。2027は女子ツール・ド・フランスが英国の丘スタート——パンチャー型の彼女に向く設計だ。UCIランク12位から、初モニュメントを狙う。",
+      "sources": [
+        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/after-rollercoaster-of-a-season-in-2026-noemi-ruegg-aiming-at-biggest-dream-of-milan-san-remo-victory-next-year/", "d": "2026-12-20" }
+      ],
+      "status": "確定＝本人コメント・2026戦績・移籍でエース化（Cyclingnews）。"
+    },
+    {
+      "id": "20270102-2027-kits",
       "genre": "trend", "genreLabel": "TREND", "genreJa": "トレンド", "hot": false,
-      "image": "https://procyclinguk.com/wp-content/uploads/2026/08/20260809TDFFAZ1129-A.S.O.-Billy_Ceusters.jpg",
-      "headline": "【トレンド・2027女子展望／12/19】来季の見どころ総覧——ラボバンクがタイトル復帰、ニエウィアドマがリドル・トレックへ、“両ツールが英国発”",
-      "layer1": "2027年女子ワールドツアーの注目点をprocyclinguk が整理（12/19）。ラボバンクがヴォスを擁しタイトルスポンサー復帰、ニエウィアドマ＝フィニーがキャニオン・SRAMからリドル・トレックへ2年契約、など勢力図が動く。",
-      "layer2": "他の焦点——デカトロンCMA CGMが女子プロチームで本格参入／女子TTTがロンドンで8/1開催（GC選考に影響）／ブエルタ・フェメニーナが10/3-10に移動／ピクニックPostNLの昇格ライセンスは不透明。そして男女とも2027ツールが英国発（男子7/2エディンバラ、女子7/30リーズ）、世界選はオートサヴォワの“スーパー世界選”（8/24-9/5）。女子の商業規模が一段と広がる年。",
-      "sources": [{ "t": "procyclinguk（2027 season storylines to watch）", "u": "https://procyclinguk.com/2027-cycling-season-storylines-to-watch/", "d": "2026-12-19" }],
-      "status": "確定＝各移籍・日程はprocyclinguk 整理（12/19）／曖昧＝ピクニックPostNL昇格は未決。"
+      "image": "https://cdn.mos.cms.futurecdn.net/AhYo8DG7tQU8rhE7t4gX5L.avif",
+      "headline": "【トレンド・新シーズン開幕／元日1/1】“今日から新ジャージ”——ログリッチがNSNサイクリング、ニエウィアドマ＆ガンナがリドル・トレック、2027の勢力図が可視化",
+      "layer1": "移籍が発効する元日に各チームが2027新ジャージを公開。ログリッチ（NSNサイクリング＝旧イスラエル・プレミアテック、カラパス・ブイトラゴと合流）、ニエウィアドマ＝フィニー＆ガンナがリドル・トレック、ジョルジがUAE Team L'IMAD、キャニオン・SRAMは“WeFemmes”継続を披露した。",
+      "layer2": "リドル・トレックの新デザインには、ボルタ・ア・ポルトガルで車にはねられ亡くなった育成選手フィンレイ・ターリングへの追悼が織り込まれた。GCの主役が動いた年——37歳ログリッチがGC再建プロジェクトの核に、ニエウィアドマ抜けのキャニオン・SRAMは新体制へ。ジャージは『今年の力関係』を映す地図でもある。",
+      "sources": [
+        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/pro-cycling/teams-riders/new-years-day-kits-revealed-as-primoz-roglic-shows-off-nsn-cycling-jersey-kasia-niewiadoma-phinney-in-lidl-trek-pfeiffer-georgi-in-uae-team-limad-and-canyon-srams-fresh-look/", "d": "2027-01-01" }
+      ],
+      "status": "確定＝各チーム公開ジャージ・主な移籍（Cyclingnews）。"
     },
     {
-      "id": "20270101-storey-honour",
+      "id": "20270102-gravel-ws",
       "genre": "trend", "genreLabel": "TREND", "genreJa": "トレンド", "hot": false,
-      "image": "https://cdn.mos.cms.futurecdn.net/n8Zi24HArKcdmEYWYiL7pY.jpg",
-      "headline": "【トレンド・人間ドラマ／英新年叙勲・12/31】パラ界の女王サラ・ストーリーが英国最高位の勲章——パラ金19個、“活動的な移動”への貢献で",
-      "layer1": "英国の新年叙勲（12/31）で、パラサイクリングのサラ・ストーリーが女性最高位『デイム・グランド・クロス（GBE）』を受章。“アクティブトラベル（徒歩・自転車移動）”推進への貢献が評価された。",
-      "layer2": "ストーリーはパラリンピック通算30メダル（うち金19）。元は競泳で、2000年代初頭に自転車へ転向し健常者の大会でも戦った。2013年に既にデイム叙勲済みで、今回は騎士・デイムの上位に立つ最高位——女性では史上10人目。現在はグレーター・マンチェスターの“アクティブトラベル長官”として自転車インフラ推進に携わる。競技を超えて“自転車を社会に”という物語。",
-      "sources": [{ "t": "Cyclingnews（Sarah Storey, New Year's Honours）", "u": "https://www.cyclingnews.com/pro-cycling/womens-cycling/paralympian-dame-sarah-storey-awarded-highest-british-honour-in-new-years-honours/", "d": "2026-12-31" }],
-      "status": "確定＝GBE受章・パラ金19個（cyclingnews 12/31）。"
+      "image": "https://cdn.mos.cms.futurecdn.net/VKMS5vgZNx24UvghVLNwRY-2095-80.jpg",
+      "headline": "【トレンド・グラベル拡大／12/22】UCIグラベル世界シリーズ2027、アイルランド・モンゴル・ルクセンブルクが初開催——“数より地理的広がり”で32か国40戦へ",
+      "layer1": "6季目の2026-27 UCIグラベル世界シリーズは32か国40の予選レース。初開催にグラベル・フェスティバル・レミッヒ（ルクセンブルク4/11）、キニッティ（アイルランド4/25）、チンギス・ハーン・グラベル（モンゴル6/26）など。世界選はシャテル＝ポルト・デュ・ソレイユ（仏）8/26-27。",
+      "layer2": "2022年は12戦、前季は45戦でピーク。今季の予選40戦は数としては微減で、伸びは“レース数”より“国の広がり”にある。さらに9〜11月の10戦が2028年アルウラ（サウジ）世界選の予選に。グラベルが『新興国も巻き込む国際競技』へ移行中——国内でグラベル需要が伸びる流れ（別のmarketカード参照）とも符合する。",
+      "sources": [
+        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/pro-cycling/racing/ireland-and-mongolia-among-nations-hosting-debut-events-on-2027-uci-gravel-world-series-calendar/", "d": "2026-12-22" }
+      ],
+      "status": "確定＝カレンダー・初開催国・世界選日程（Cyclingnews）。"
     },
     {
-      "id": "20270101-pinarello-campagnolo",
-      "genre": "parts", "genreLabel": "PARTS", "genreJa": "パーツ", "hot": false,
-      "image": "https://cdn.road.cc/wp-content/uploads/2026/12/2027-Pinarello-Q36.5-Dogma-F-Campagnolo-Super-Record-full-bike-angled-1024x683.jpeg",
-      "headline": "【パーツ・機材勢力図／12/9】イタリアの名門が再結集——ピドコックのQ36.5が2027『カンパニョーロ・スーパーレコード13』採用、ホイールはPartington（SRAM/Zipp離脱）",
-      "layer1": "ピナレロQ36.5（トム・ピドコック在籍）が2027年、ピナレロ・ドグマF＋カンパニョーロ・スーパーレコード13の組み合わせでツール/ジロを走ると発表（road.cc 12/9）。ホイールはPartingtonに切替、SRAM/Zippと決別。",
-      "layer2": "カンパは2024年ツールで“供給チームゼロ”（70年超で初）という屈辱を味わった。コフィディスが使っていたが2026にプロチーム降格。今回は2026年UCIチームランク12位の実力チームがプロトンにカンパを連れ戻す形で、伊資本が株を取得し取締役を刷新した“カンパ再建”（12/23の動きとも連動）がレース現場で具体化した。シマノ/スラムの2強に割って入れるかの試金石。※フレームとコンポは別契約（例：イネオスはドグマF＋シマノ）。",
-      "sources": [{ "t": "road.cc（Pinarello and Campagnolo join forces for 2027）", "u": "https://road.cc/tech-news/italian-brands-reunite-pinarello-and-campagnolo-join-forces-in-the-pro-ranks-for-2027", "d": "2026-12-09" }],
-      "status": "確定＝Q36.5が2027カンパSR13採用・Partingtonホイール（road.cc 12/9）。"
-    },
-    {
-      "id": "20270101-aokippu-jitsumu",
+      "id": "20270102-industry-2026",
       "genre": "market", "genreLabel": "MARKET", "genreJa": "国内市場", "hot": false,
-      "image": "",
-      "headline": "【国内市場・接客メモ／自転車“青切符”の実務】施行9ヶ月、年末年始はローディーも油断禁物——反則金の相場と“現場徴収は詐欺”",
-      "layer1": "2026年4月施行の自転車向け交通反則通告制度（青切符）は対象113種類。年末年始は交通安全運動の時期で取り締まりも増える。ロード客への案内ネタとして実務を整理した。",
-      "layer2": "反則金の相場——スマホ使用12,000円／信号無視・右側通行 各6,000円／ブレーキ（制動）不良5,000円／無灯火5,000円／イヤホン・傘さし5,000円／並進・二人乗り3,000円。対象は16歳以上、警察は原則まず指導警告、悪質・危険なケースで取り締まり。重要な接客ポイント＝『警察官がその場で反則金を現金徴収することは無い』（“警官を装う詐欺”に注意、福岡市が注意喚起）。ロード乗りで引っかかりやすいのは右側通行・一時不停止・無灯火。※制度は継続中で速報ではなく、年始の接客向け整理。",
-      "sources": [{ "t": "警察庁・自転車交通反則通告制度ポータル", "u": "https://www.npa.go.jp/bureau/traffic/bicycle/portal/system.html", "d": "2026-04" }],
-      "status": "確定＝制度内容・反則金相場（警察庁資料）／注記＝速報ではなく年始の接客向け実務整理。"
+      "image": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/049bfbab-1534-41ac-9377-8960ec146e4a/696d4a5f-a517-4d92-a64e-ed5491e4b5a7/thumbnails/f9d02416-d6a4-4baa-ab93-1cea85a0e8c3.jpg?appId=32337f2f-7841-4ef6-a233-d1f001580530&platform=WEB&w=1200",
+      "headline": "【国内市場・経営メモ／年末総括・12/20】英BikeRadar『2026年に業界が間違えた8つ』——値上げの限界・32インチ狂騒・そして“中華ブランドを見くびったこと”",
+      "layer1": "BikeRadarの年末コラムが2026年の業界の“しくじり”を列挙。柱は、①値上げの限界（1万ポンド超が当たり前化、入門アルミでも約10万円で新規参入の壁）②時期尚早な32インチ化③Winspace・Elves・X-Labら中華D2Cの躍進を見くびったこと、の3点だ。",
+      "layer2": "経営目線の肝は③。中華勢は問屋・店舗を飛ばして安く売り、『まだ“欲しさ”では劣る』が、欧米勢に“価格・保証・サービスで応えよ”と迫る、という論調。うちの土俵（8LIEN／CRW／GOOSYNN等）がまさにそこ——値段だけでなく『店で買える安心（保証・対応・セットアップ）』を前面に出せばD2Cとの差別化になる。32インチは当面“様子見”が賢明。",
+      "sources": [
+        { "t": "BikeRadar（意見／年末総括）", "u": "https://www.bikeradar.com/features/opinion/8-things-the-bike-industry-got-wrong-in-2026", "d": "2026-12-20" }
+      ],
+      "status": "確定＝コラムの論点（BikeRadar・意見記事）。中華ブランド躍進は複数媒体の年末総括と一致。"
     },
     {
-      "id": "20270101-china-worldtour",
+      "id": "20270102-jp-offroad",
       "genre": "market", "genreLabel": "MARKET", "genreJa": "国内市場", "hot": false,
-      "image": "https://www.bikeradar.com/resources/content/32337f2f-7841-4ef6-a233-d1f001580530/8bf9adcf-d43f-48a5-91ff-e9baa0fa0e06/fa283a55-7a58-45a7-a776-3841f996e675/Davide-Ballerini_X-LAB-AD9_20250704_SvB_A6300_BR_1515-scaled.jpg?preview=false&platform=WEB",
-      "headline": "【国内市場・経営メモ／2027展望】“中華ブランドのWorldTour公認”が加速——Magene等のプロ供給が信頼を担保、うちの中華カーボン商売に追い風",
-      "layer1": "国内スポーツ車市場は『現在厳しい』（JBPI年間報告）一方、世界では中華ブランドのプロ供給が拡大。MageneがXDS-アスターナにサイコン等を供給、中華サイコン2社がWTに参入、ElitewheelsもUCIプロチームへ、と“安いだけ”から段階を上げている。",
-      "layer2": "経営の読み——『プロが使っている』という事実は、初心者が中華カーボンを選ぶ際の最大の不安（品質・保証）を和らげる最強の販促材料になる。XDS（X-Lab）のWT昇格やMageneのリブランドは、中華が“プロ公認”へ進む流れの象徴。うちの取扱（8LIEN／CRW／GOOSYNN／NEPEST／FARSPORTS／PARTICLE／YOELEO）も、“同じ中華でもプロ供給ブランドに連なる信頼”という文脈で語れる。国内需要が弱含みの今こそ、価格×信頼の両取りで差別化を。※各WT供給は2026シーズンの発表ベース、年始の総括。",
-      "sources": [{ "t": "日本自転車普及協会・2025年度自転車情報総合検討委員会 年間報告", "u": "https://jbpi.or.jp/wp-content/uploads/2026/04/2025%E5%B9%B4%E5%BA%A6%E8%87%AA%E8%BB%A2%E8%BB%8A%E6%83%85%E5%A0%B1%E7%B7%8F%E5%90%88%E6%A4%9C%E8%A8%8E%E5%A7%94%E5%93%A1%E4%BC%9A_%E5%B9%B4%E9%96%93%E5%A0%B1%E5%91%8A.pdf", "d": "2026-04" }],
-      "status": "曖昧＝市場感の総括（一次統計ではなく業界報告・各社発表ベース）／確定＝JBPIは国内スポーツ車市場を『厳しい』と評価。"
+      "image": "https://www.sbaa-bicycle.com/wordpress/wp-content/uploads/2026/12/image-1024x683-1.jpeg",
+      "headline": "【国内市場・日本語メディアで話題／12/30】“今年よく読まれた”のはオフロード——SBAA年末まとめ、青切符後に『街でも使えるグラベル/MTB』需要が浮上",
+      "layer1": "ENJOY SPORTS BICYCLE（SBAA）の2026年まとめ②によると、今年アクセスを集めたのは『SUV的オフロードバイクライフ』系の記事群。①オフロードを街乗りに（6/3）②グラベルのスペック表の読み方（8/5）③積載（9/25）④“○○×自転車”の暮らし（12/16）、が上位に並んだ。",
+      "layer2": "背景は2026年4月の道交法改正で“車道原則”が意識され、太タイヤ＋油圧ディスクで段差や荒れ路面に強いグラベル/MTBが『通勤の現実解』として再評価された、という読み。経営メモ：問い合わせが“レース用ロード一択”から“街でも使える1台”へ広がる兆し。グラベル対応ホイール・太めタイヤ・普段使い提案の在庫と接客トークを用意しておきたい。",
+      "sources": [
+        { "t": "ENJOY SPORTS BICYCLE（SBAA）", "u": "https://www.sbaa-bicycle.com/article/10410", "d": "2026-12-30" }
+      ],
+      "status": "確定＝同サイトの年間アクセス傾向・記事構成（SBAA）。"
     },
     {
-      "id": "20270101-winter-base",
+      "id": "20270102-winter-gear",
       "genre": "beginner", "genreLabel": "BEGINNER", "genreJa": "初中級", "hot": false,
-      "image": "",
-      "headline": "【初中級・年始の走り始め】1月は“ベース作り”の黄金月——寒い・暗い・忙しいを室内トレで越える、新年の目標設定のコツ",
-      "layer1": "走り込みが難しい真冬の1月は、低強度の有酸素ベース作りと、春に向けた目標設定に最適。Zwift等の室内トレは天候・日照・多忙を回避しつつ継続できる手段。",
-      "layer2": "実務——①週の大半は“会話できる強度（Z2）”で土台を作り、週1〜2本だけ高強度を混ぜる②スマートトレーナー＋アプリで短時間でも質を確保（入門機は実売3〜4万円台まで降りてきた）③年始に『春の目標（イベント／距離／FTP）』を1つ決め、逆算で1月の量を設定④屋外は無灯火・右側通行NG（青切符対象、別カード参照）で安全に。“やりすぎも毒”——年末年始に飛ばしすぎず、楽な日をちゃんと作るのがMvdP流。",
-      "sources": [{ "t": "Zwift（Winter Training: How To Get Fitter This Winter）", "u": "https://www.zwift.com/news/33603-winter-training-how-to-get-fitter-and-faster-this-winter", "d": "2025-11" }],
-      "status": "確定＝一般的な冬季トレ理論（普遍ネタ・年始の実践向け）。"
+      "image": "https://cdn.mos.cms.futurecdn.net/cvH5rn5udMCt4VJjyjeV3F-1125-80.jpg",
+      "headline": "【初中級・冬の装備／12/19】“ザラまで”冬ウェアに参入——高い1着より『重ね着の原則』と“末端防御”で1月の走り出しを乗り切る",
+      "layer1": "ファッションのZARAがスポーツ系『Athleticz』で男性向け冬サイクリングウェア（ウインドブレーカー、ジャージ、ジレ、ビブ、ネックウォーマー等、£17.99〜£119）を発売。ロードとグラベル向けをうたい、入門価格帯にブランドがまた一つ増えた。",
+      "layer2": "ただしZARAのジャケットは耐水3,000mm（高級ブランドは20,000mm級）で“小雨のウインドブレーカー”と見るのが無難、と評者。初中級へのコツは高い1着より原則——①汗を逃すベース＋中間＋防風シェルの重ね着②最初に冷えるのは指・つま先なので厚手ソックス／シューズカバー／防風グローブを先に③冬は前後ライト必須。まず手持ちで短時間“どこが冷えるか”を試走して足すのが安上がり。",
+      "sources": [
+        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/cycling-kit-accessories/clothing-shoes/zara-launches-new-mens-only-winter-cycling-apparel-collection-for-road-and-gravel/", "d": "2026-12-19" }
+      ],
+      "status": "確定＝ZARA参入・価格・耐水値（Cyclingnews）。重ね着／末端防御は冬の定石（一般論）。"
+    },
+    {
+      "id": "20270102-campagnolo-ceo",
+      "genre": "parts", "genreLabel": "PARTS", "genreJa": "パーツ", "hot": false,
+      "image": "https://cdn.mos.cms.futurecdn.net/KgsdQACMt2wZQeGFfAL6hC-1024-80.jpg",
+      "headline": "【パーツ・機材勢力図／12/23】カンパニョーロが“脱・家族経営”へ舵——ダヴィデが新CEO、外部人材を登用。SPAC出資がピナレロ×カンパの追い風に",
+      "layer1": "カンパニョーロが取締役会を刷新。ダヴィデ・カンパニョーロが父ヴァレンティーノに代わりCEOに就任（父は取締役へ）、外部からジェームズ氏・タローニ氏が加入した。9月に公表されたチューリヒのSPAC社からの少数出資が背景にあり、過半数支配は維持する。",
+      "layer2": "近年シェアに苦戦してきたカンパは『伝統を“目に見える競争力”に変え、より機敏で結果志向の組織へ』と明言。出資元SPACはピナレロと縁があり、これがピナレロ・Q36.5チームのSRAM→カンパ乗り換えを後押しした。老舗の巻き返しは、SRAM／シマノ2強＋“13速競争”の勢力図にもじわり効いてくる。",
+      "sources": [
+        { "t": "Cyclingnews", "u": "https://www.cyclingnews.com/cycling-tech-components/campagnolo-tweak-board-of-directors-bringing-in-more-talent-from-outside-the-family-companys-core/", "d": "2026-12-23" }
+      ],
+      "status": "確定＝CEO交代・取締役変更・SPAC出資（Cyclingnews）。"
     }
   ]
 }
